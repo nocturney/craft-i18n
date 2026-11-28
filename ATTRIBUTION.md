@@ -516,3 +516,8 @@ Independent native-speaker review, running Hebrew UI/RTL validation and upstream
 ## WordCraft Hebrew: retained Linux font-install guidance (2026-11-28)
 
 One previously submitted translation from craft-i18n#391 by @nocturney with ChatGPT (OpenAI) assistance was consolidated, retaining the literal Linux path and replacing two LRM marks with ordinary punctuation for source readability. Exact WordCraft source checked at `5796c665b9fe9936c9decda2c7ff42930d24b6ad`. No new translation count, independent native-speaker review or installed RTL acceptance claimed.
+
+## WordCraft (he): diagram controls and Markdown save feedback (29 November 2026)
+
+- Contributor: @nocturney; 1 new Hebrew draft translations prepared with ChatGPT (OpenAI) assistance from the English meaning of active translation calls in official storytold/wordcraft commit 5f06b28447e239382e87d0984d0813a423ba3057 (diagram controls and Markdown save feedback).
+- Named placeholders, unique keys, NFC and existing app/shared catalogs and pending Hebrew proposals checked. Independent native-speaker review and installed RTL validation remain pending.
