@@ -498,3 +498,8 @@ Four original Hebrew translations by @nocturney with ChatGPT (OpenAI) assistance
 
 - Contributor: @nocturney; 13 new Hebrew draft translations prepared with ChatGPT (OpenAI) assistance from the English meaning of active translation calls in official storytold/pdfcraft commit 345b5b67cb551ef5532f1b65db5662f37de18d18 (document tabs and tab context menu).
 - No other product localisation consulted. Named placeholders, unique keys, NFC and existing app/shared catalogs and pending Hebrew proposals checked. Independent native-speaker review and installed RTL validation remain pending.
+
+## PdfCraft (he): document confirmation prompts (29 November 2026)
+
+- Contributor: @nocturney; 3 new Hebrew draft translations prepared with ChatGPT (OpenAI) assistance from the English meaning of active translation calls in official storytold/pdfcraft commit 376bc99fd1e4edc6e46c308bbc796cad0dec7b39 (document confirmation prompts).
+- Named placeholders, unique keys, NFC and existing app/shared catalogs and pending Hebrew proposals checked. Independent native-speaker review and installed RTL validation remain pending.
