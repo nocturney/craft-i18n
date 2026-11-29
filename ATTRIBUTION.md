@@ -521,3 +521,8 @@ One previously submitted translation from craft-i18n#391 by @nocturney with Chat
 
 - Contributor: @nocturney; 1 new Hebrew draft translations prepared with ChatGPT (OpenAI) assistance from the English meaning of active translation calls in official storytold/wordcraft commit 5f06b28447e239382e87d0984d0813a423ba3057 (diagram controls and Markdown save feedback).
 - Named placeholders, unique keys, NFC and existing app/shared catalogs and pending Hebrew proposals checked. Independent native-speaker review and installed RTL validation remain pending.
+
+## PhotoCraft (he): keyboard categories and options labels (29 November 2026)
+
+- Contributor: @nocturney; 2 new Hebrew draft translations prepared with ChatGPT (OpenAI) assistance from the English meaning of active translation calls in official storytold/wordcraft commit c6d71b829a97559b5084b87f9d6641a4708f573a (keyboard categories and options labels).
+- Named placeholders, unique keys, NFC and existing app/shared catalogs and pending Hebrew proposals checked. Independent native-speaker review and installed RTL validation remain pending.
