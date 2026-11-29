@@ -586,6 +586,7 @@ Consolidation note: 2 of 2 existing rows from #387 retained verbatim in #473; no
 
 - Contributor: @nocturney; 10 new Hebrew draft translations prepared with ChatGPT (OpenAI) assistance from the English meaning of active translation calls in official storytold/photocraft commit 7199576a936087c52b0febe1b884885e163462e9 (Contact Sheet II dialog and settings labels).
 - Named placeholders, unique keys, NFC and existing app/shared catalogs and pending Hebrew proposals checked. Independent native-speaker review and installed RTL validation remain pending.
+- Four neutral action-noun wording corrections follow @yonatan-langer83's review in PR #473 ([comment](https://github.com/storytold/craft-i18n/pull/473#issuecomment-7251644416)). Original translation credits are retained.
 
 ## PhotoCraft (he): shape task bar and clone source labels (29 November 2026)
 
