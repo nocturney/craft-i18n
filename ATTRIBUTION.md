@@ -586,3 +586,8 @@ Consolidation note: 2 of 2 existing rows from #387 retained verbatim in #473; no
 
 - Contributor: @nocturney; 10 new Hebrew draft translations prepared with ChatGPT (OpenAI) assistance from the English meaning of active translation calls in official storytold/photocraft commit 7199576a936087c52b0febe1b884885e163462e9 (Contact Sheet II dialog and settings labels).
 - Named placeholders, unique keys, NFC and existing app/shared catalogs and pending Hebrew proposals checked. Independent native-speaker review and installed RTL validation remain pending.
+
+## PhotoCraft (he): shape task bar and clone source labels (29 November 2026)
+
+- Contributor: @nocturney; 4 new Hebrew draft translations prepared with ChatGPT (OpenAI) assistance from the English meaning of active translation calls in official storytold/photocraft commit 291f972216be757c492aa62207949fa54345d1bc (shape task bar and clone source labels).
+- Named placeholders, unique keys, NFC and existing app/shared catalogs and pending Hebrew proposals checked. Independent native-speaker review and installed RTL validation remain pending.

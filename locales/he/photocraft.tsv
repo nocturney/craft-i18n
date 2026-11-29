@@ -4628,3 +4628,7 @@ navigator	Zoom	תקריב
 	Use Filename as Caption	השתמש בשם הקובץ ככיתוב
 	too large	גדול מדי
 	Script Alert	התראת סקריפט
+	clone stamp tool	כלי חותמת שכפול
+	Could not use the {tool} because the source is a group.	לא ניתן להשתמש ב־{tool} משום שהמקור הוא קבוצה.
+	Duplicate layer	שכפול שכבה
+	More properties	מאפיינים נוספים
