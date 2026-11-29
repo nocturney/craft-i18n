@@ -971,3 +971,10 @@
 	Same folder as original photo	אותה תיקייה כמו התמונה המקורית
 	An import is running	ייבוא מתבצע כעת
 	The photos are imported once it ends	התמונות ייובאו עם סיומו
+	AI Defringe	הסרת שוליים צבעוניים באמצעות AI
+	Removing fringes… {pct}%	הסרת שוליים צבעוניים… {pct}%
+	Starting AI Defringe…	התחלת הסרת שוליים צבעוניים באמצעות AI…
+	AI Defringe failed: {why}	הסרת שוליים צבעוניים באמצעות AI נכשלה: {why}
+	This build of LightCraft can't run AI models.	גרסה זו של LightCraft אינה יכולה להפעיל מודלי AI.
+	Removes colour fringes of every hue with a trained model. Install one first, in Settings under AI Defringe.	הסרת שוליים צבעוניים בכל גוון בעזרת מודל מאומן. תחילה יש להתקין מודל בהגדרות, תחת הסרת שוליים צבעוניים באמצעות AI.
+	Removes colour fringes of every hue (purple, blue, green) with the installed defringe model, leaving real colours alone. The correction is made once in the background and kept; switching it off and on, or changing Amount, is instant.	הסרת שוליים צבעוניים בכל גוון (סגול, כחול, ירוק) בעזרת המודל המותקן, בלי לשנות את הצבעים האמיתיים. התיקון מתבצע פעם אחת ברקע ונשמר; הכיבוי וההפעלה מחדש או שינוי העוצמה מתבצעים מייד.
