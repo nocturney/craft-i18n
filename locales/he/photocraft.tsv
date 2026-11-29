@@ -4610,3 +4610,11 @@ navigator	Zoom	תקריב
 	Auto Scale Image	התאם אוטומטית את קנה המידה של התמונה
 	Saving	שמירה
 	A command was canceled or stopped during batch processing. Continue with the next file or stop?	פקודה בוטלה או הופסקה במהלך עיבוד אצווה. להמשיך לקובץ הבא או לעצור?
+	Use the mouse to create a new rectangular Frame	יש להשתמש בעכבר כדי ליצור מסגרת מלבנית חדשה
+	Use the mouse to create a new elliptical Frame	יש להשתמש בעכבר כדי ליצור מסגרת אליפטית חדשה
+	Use the mouse to create a new triangular Frame	יש להשתמש בעכבר כדי ליצור מסגרת משולשת חדשה
+	Use the mouse to create a new polygonal Frame	יש להשתמש בעכבר כדי ליצור מסגרת מצולעת חדשה
+	Use the mouse to create a new custom Frame	יש להשתמש בעכבר כדי ליצור מסגרת מותאמת אישית חדשה
+	pixels/inch	פיקסלים לאינץ׳
+	pixels/cm	פיקסלים לס״מ
+	Restore default settings?	לשחזר את הגדרות ברירת המחדל?

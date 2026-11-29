@@ -576,3 +576,8 @@ for exact-key overlap. An independent native-speaker review and a running
 PhotoCraft RTL/visual check have not been performed.
 
 Consolidation note: 2 of 2 existing rows from #387 retained verbatim in #473; no newly authored translations.
+
+## PhotoCraft (he): frame tool and contact sheet labels (29 November 2026)
+
+- Contributor: @nocturney; 8 new Hebrew draft translations prepared with ChatGPT (OpenAI) assistance from the English meaning of active translation calls in official storytold/photocraft commit 7199576a936087c52b0febe1b884885e163462e9 (frame tool and contact sheet labels).
+- Named placeholders, unique keys, NFC and existing app/shared catalogs and pending Hebrew proposals checked. Independent native-speaker review and installed RTL validation remain pending.
