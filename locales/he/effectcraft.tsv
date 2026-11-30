@@ -104,3 +104,16 @@
 	Event	אירוע
 	Label:	תווית:
 	Time:	זמן:
+	A built-in preset has this name	לתבנית מובנית כבר יש שם זה
+	Adaptive Sample Limit:	מגבלת דגימה מסתגלת:
+	Advanced 3D	תלת-ממד מתקדם
+	Anchor:	עוגן:
+	Classic 3D	תלת-ממד קלאסי
+	Frame Rate:	קצב פריימים:
+	Preserve frame rate when nested or in render queue	שמירה על קצב הפריימים בעת קינון או בתור העיבוד
+	Preserve resolution when nested	שמירה על הרזולוציה בעת קינון
+	Renderer:	מנוע עיבוד:
+	Samples Per Frame:	דגימות לכל פריים:
+	Shutter Phase:	מופע תריס:
+	Start Timecode:	קוד זמן התחלתי:
+	frames per second	פריימים לשנייה
