@@ -122,3 +122,51 @@
 	Time Stretch…	מתיחת זמן…
 	Shape…	צורה…
 	Eyedropper: click, then click in the Composition panel	טפטפת: יש ללחוץ כאן, ואז בחלונית הקומפוזיציה
+	16 bits per channel	16 סיביות לערוץ
+	32 bits per channel (float)	32 סיביות לערוץ (נקודה צפה)
+	8 bits per channel	8 סיביות לערוץ
+	3D Reference Axes	צירי ייחוס תלת-ממדיים
+	3D Renderer	מנוע עיבוד תלת-ממד
+	3D View	תצוגת תלת-ממד
+	Active Camera	מצלמה פעילה
+	Adaptive Resolution	רזולוציה מסתגלת
+	Adaptive Resolution Limit	מגבלת רזולוציה מסתגלת
+	Adaptive Sample Limit	מגבלת דגימה מסתגלת
+	Add to Render Queue	הוספה לתור העיבוד
+	Adjust Exposure	התאמת חשיפה
+	Adjustment Layer	שכבת התאמה
+	All Keyframes	כל תמונות המפתח
+	Alpha Expansion:	הרחבת אלפא:
+	Anchor Point	נקודת עיגון
+	Append Bit Depth to File Name	הוספת עומק סיביות לשם הקובץ
+	Assign Profile	הקצאת פרופיל
+	Assume this frame rate	הנחת קצב פריימים זה
+	Attach Point	נקודת הצמדה
+	Audio Hardware	חומרת שמע
+	Audio Output Mapping	מיפוי פלט שמע
+	Auto-zoom graph height	התאמת גובה גרף אוטומטית
+	Automatically Reload Footage	טעינה מחדש אוטומטית של חומר גלם
+	Automatically Save Projects	שמירה אוטומטית של פרויקטים
+	Blend colors using 1.0 gamma	מיזוג צבעים באמצעות גאמה 1.0
+	Blur Level	רמת טשטוש
+	Brush Dynamics	דינמיקת מברשת
+	Cache Before Playback	שמירה במטמון לפני ניגון
+	Cache Frames When Idle	שמירת פריימים במטמון בזמן המתנה
+	Casts Shadows	מטיל צללים
+	Center In View	מרכוז בתצוגה
+	Choose grid and guide options	בחירת אפשרויות רשת וקווי עזר
+	Composition Settings	הגדרות קומפוזיציה
+	Current Settings	הגדרות נוכחיות
+	Custom Resolution	רזולוציה מותאמת אישית
+	Depth of Field	עומק שדה
+	Disk Cache	מטמון כונן
+	Drag to create a guide	גרירה ליצירת קו עזר
+	Effect Controls	בקרי אפקטים
+	Fast Draft	טיוטה מהירה
+	Fast Previews	תצוגות מקדימות מהירות
+	Fit to Comp	התאמה לקומפוזיציה
+	Fit up to 100%	התאמה עד 100%
+	Focus Distance	מרחק מיקוד
+	Freeze Frame	הקפאת פריים
+	Freeze On Last Frame	הקפאה בפריים האחרון
+	Falloff Distance	מרחק דעיכה
