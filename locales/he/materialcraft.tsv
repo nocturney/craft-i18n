@@ -355,3 +355,40 @@
 	packages saved	חבילות נשמרו
 	placeholder node(s) stand in for nodes MaterialCraft doesn't have yet (see the warnings above)	צמתי מציין מקום מחליפים צמתים שעדיין אינם נתמכים ב־MaterialCraft (ראו את האזהרות למעלה)
 	warnings: see the Console	אזהרות: פרטים במסוף
+
+# Function library: retained source translations from MaterialCraft PR #274.
+	And	וגם (And)
+	Arc tangent 2	ארקטנגנס דו-משתני (Atan2)
+	Cast	המרת טיפוס
+	Ceil	עיגול מעלה (Ceil)
+	Cosine	קוסינוס
+	Division	חילוק
+	Equal	שווה
+	Exponential	אקספוננט
+	Floor	עיגול מטה (Floor)
+	Greater	גדול מ
+	Greater or equal	גדול או שווה ל
+	If...Else	אם...אחרת (If...Else)
+	Linear interpolation	אינטרפולציה ליניארית
+	Logarithm	לוגריתם
+	Logical	לוגי
+	Lower	קטן מ
+	Lower or equal	קטן או שווה ל
+	Modulo	שארית (Modulo)
+	Multiplication	כפל
+	Negation	שלילה
+	Not	לא (Not)
+	Not equal	שונה מ
+	Operator	אופרטור
+	Or	או (Or)
+	Samplers	דוגמים
+	Sine	סינוס
+	Square root	שורש ריבועי
+	Subtraction	חיסור
+	Tangent	טנגנס / משיק
+	To Float	לנקודה צפה
+	To Integer	לשלם
+	Vector	וקטור
+	Vector Float2	וקטור Float2
+	Vector Float3	וקטור Float3
+	Vector Float4	וקטור Float4
