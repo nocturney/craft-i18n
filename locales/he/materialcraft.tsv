@@ -392,3 +392,32 @@
 	Vector Float2	וקטור Float2
 	Vector Float3	וקטור Float3
 	Vector Float4	וקטור Float4
+	9 spp	9 דגימות לפיקסל
+	Angle above the horizon	זווית מעל האופק
+	Angle around the scene	זווית סביב הסצנה
+	Automatic Clip Planes	מישורי חיתוך אוטומטיים
+	Axis	צירים
+	Backface culling	הסתרת פאות אחוריות
+	Enable physical size from graph	הפעלת גודל פיזי מהגרף
+	Far Clip Plane	מישור חיתוך רחוק
+	Focal Length (mm)	אורך מוקד (מ"מ)
+	High (16 spp)	גבוהה (16 דגימות לפיקסל)
+	Load State File With Mesh...	טעינת קובץ מצב עם רשת...
+	Load State File...	טעינת קובץ מצב...
+	Low (1 spp)	נמוכה (דגימה אחת לפיקסל)
+	Medium (4 spp)	בינונית (4 דגימות לפיקסל)
+	Misc	שונות
+	Near Clip Plane	מישור חיתוך קרוב
+	Override Render Resolution	עקיפת רזולוציית רינדור
+	Render height	גובה רינדור
+	Render width	רוחב רינדור
+	Reset Environment	איפוס סביבה
+	Reset Lights	איפוס תאורה
+	Reset Position	איפוס מיקום
+	Reset Scene	איפוס סצנה
+	Rotation Angle	זווית סיבוב
+	Scene stats	סטטיסטיקת סצנה
+	Transparency (alpha)	שקיפות (אלפא)
+	Use viewport resolution	שימוש ברזולוציית חלון התצוגה
+	Vertex tangent space	מרחב משיק לקודקוד
+	Wireframe	מסגרת תיל
