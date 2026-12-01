@@ -170,3 +170,33 @@
 	Freeze Frame	הקפאת פריים
 	Freeze On Last Frame	הקפאה בפריים האחרון
 	Falloff Distance	מרחק דעיכה
+	Add Point	הוספת נקודה
+	Add Vertex Tool	כלי הוספת קודקוד
+	All layers	כל השכבות
+	Apply To New Layer	החלה על שכבה חדשה
+	Bring Layer Forward	העברת שכבה קדימה
+	Bring Layer to Front	העברת שכבה לחזית
+	Character Offset	היסט תווים
+	Character Value	ערך תו
+	Contextual Alternates	חלופות הקשריות
+	Create Masks from Text	יצירת מסכות מטקסט
+	Create Shapes from Text	יצירת צורות מטקסט
+	Create Shapes from Vector Layer	יצירת צורות משכבה וקטורית
+	Delete Vertex Tool	כלי מחיקת קודקוד
+	Disable Per-character 3D	השבתת תלת-ממד לכל תו
+	Enable Per-character 3D	הפעלת תלת-ממד לכל תו
+	Guide Layer	שכבת עזר
+	Layer Style Options...	אפשרויות סגנון שכבה...
+	Layer controls	פקדי שכבה
+	Layer:	שכבה:
+	Mask Interpolation	אינטרפולציית מסכה
+	New Mask	מסכה חדשה
+	No audio layer selected	לא נבחרה שכבת שמע
+	No layer selected	לא נבחרה שכבה
+	No unlocked layer selected	לא נבחרה שכבה שאינה נעולה
+	Send Layer Backward	העברת שכבה אחורה
+	Send Layer to Back	העברת שכבה לרקע
+	Shape Layer	שכבת צורה
+	Split Layer	פיצול שכבה
+	Time-Reverse Layer	היפוך זמן שכבה
+	Toggle Mask and Shape Path Visibility	הצגה/הסתרה של נתיבי מסכה וצורה
