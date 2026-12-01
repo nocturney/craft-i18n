@@ -1599,3 +1599,6 @@
 	Tempo (BPM)	קצב (BPM)
 	Dither (TPDF)	דיטר (TPDF)
 	Adds ±1 LSB triangular dither when writing 16- or 24-bit files. Leave it off when the master chain already dithers.	מוסיף רעש דיטר בהתפלגות משולשת בעוצמה של ±1 LSB בעת כתיבת קבצים בעומק 16 או 24 סיביות. יש להשאיר אפשרות זו כבויה אם שרשרת המאסטר כבר מבצעת דיטר.
+	 The file stays on disk.	 הקובץ נשאר בדיסק.
+	 The files stay on disk.	 הקבצים נשארים בדיסק.
+	{question} Your changes will be lost.	{question} השינויים שלא נשמרו יאבדו.
