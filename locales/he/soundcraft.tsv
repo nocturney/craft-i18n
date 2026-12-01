@@ -1624,3 +1624,6 @@
 	Undo steps: {}	צעדי ביטול: {}
 	UI frame time: {:.1} ms	זמן מסגרת ממשק: {:.1} מ"ש
 	Recording at 24-bit uses {per_min:.1} MB per mono track-minute	הקלטה ב-24 סיביות צורכת {per_min:.1} MB לדקת רצועת מונו
+	{} audio clips checked · {} issues	{} קליפי שמע נבדקו · {} בעיות
+	Active audio ends at {seconds:.2} seconds	השמע הפעיל מסתיים ב-{seconds:.2} שניות
+	 (alternate playlist)	 (פלייליסט חלופי)
