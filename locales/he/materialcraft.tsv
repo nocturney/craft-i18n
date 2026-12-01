@@ -500,3 +500,43 @@
 	Mat ball	כדור חומר
 	Sample Color	דגימת צבע
 	Sample Gray	דגימת גוני אפור
+	1024 px	1024 פיקסלים
+	2048 px	2048 פיקסלים
+	256 px	256 פיקסלים
+	512 px	512 פיקסלים
+	ACES sRGB (default)	ACES sRGB (ברירת מחדל)
+	Add Output nodes with usages (base color, normal, ...) to see the material	יש להוסיף צומתי פלט עם ייעודים (צבע בסיס, נורמל, ...) כדי לראות את החומר
+	Binormal	בינורמל
+	Cancel rendering	ביטול רינדור
+	Cloth	בד
+	Coat	ציפוי
+	Copper	נחושת
+	Coral	אלמוג
+	Cylinder	גליל
+	Darkening	הכהיה
+	Dot Product	מכפלה סקלרית
+	Fractional part	חלק שברי
+	Front	חזית
+	Get variable	קבלת משתנה
+	Hollow box	תיבה חלולה
+	Inner box	תיבה פנימית
+	Keep supported controls	שמירת פקדים נתמכים
+	Main toolbar	סרגל כלים ראשי
+	Material graph	גרף חומר
+	Medium dark	כהה בינוני
+	Medium light	בהיר בינוני
+	Mesh Info	פרטי רשת
+	Normalize	נרמול
+	Orthographic	אורתוגרפי
+	Overcast	מעונן
+	Plane	מישור
+	Power	חזקה
+	Side	צד
+	Sphere	כדור
+	Sunset	שקיעה
+	Suspend engine	השהיית מנוע
+	Swizzle	סידור ערוצים (Swizzle)
+	The render could not be encoded	לא ניתן לקודד את הרינדור
+	Torus	טורוס
+	Uniform Color	צבע אחיד
+	Unlit	ללא תאורה
