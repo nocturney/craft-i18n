@@ -1602,3 +1602,5 @@
 	 The file stays on disk.	 הקובץ נשאר בדיסק.
 	 The files stay on disk.	 הקבצים נשארים בדיסק.
 	{question} Your changes will be lost.	{question} השינויים שלא נשמרו יאבדו.
+	{b}-bit	{b} סיביות
+	Value in {suffix}	ערך ביחידות {suffix}
