@@ -546,3 +546,6 @@
 	Right-click or Space to add operations; drag from an output dot to an input; the starred node is the result.	לחיצה ימנית או רווח להוספת פעולות; גרירה מנקודת פלט לכניסה; הצומת המסומן בכוכב הוא התוצאה.
 	Select: click the mesh (Shift+click with any tool)	בחירה: לחיצה על הרשת (Shift+לחיצה עם כל כלי)
 	{format} export isn't available yet	ייצוא {format} עדיין אינו זמין
+	Keep the zoom when the image size changes; off keeps the image's size on screen	שמירת רמת התקריב בעת שינוי גודל התמונה; כשכבוי גודל התמונה על המסך נשמר
+	Output's format	פורמט הפלט
+	Repeat the image to check its tiling	חזור על התמונה כדי לבדוק את הריצוף שלה
