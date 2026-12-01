@@ -540,3 +540,9 @@
 	Torus	טורוס
 	Uniform Color	צבע אחיד
 	Unlit	ללא תאורה
+	Bake every control	אפיית כל פקדי השליטה
+	Camera: drag to orbit, pan and zoom (C)	מצלמה: גרירה לסיבוב סביב המודל, הזזה ותקריב (C)
+	Light: drag to move the first point light, which switches it on (L)	תאורה: גרירה תזיז את אור הנקודה הראשון וגם תדליק אותו (L)
+	Right-click or Space to add operations; drag from an output dot to an input; the starred node is the result.	לחיצה ימנית או רווח להוספת פעולות; גרירה מנקודת פלט לכניסה; הצומת המסומן בכוכב הוא התוצאה.
+	Select: click the mesh (Shift+click with any tool)	בחירה: לחיצה על הרשת (Shift+לחיצה עם כל כלי)
+	{format} export isn't available yet	ייצוא {format} עדיין אינו זמין
