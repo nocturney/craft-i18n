@@ -468,3 +468,35 @@
 	32 bits float	32 סיביות נקודה צפה
 	32 bits per channel float (HDR)	32 סיביות נקודה צפה לערוץ (HDR)
 	8 bits per channel	8 סיביות לערוץ
+	Add Navigation pin	הוספת נעץ ניווט
+	Clear nodes thumbnails	ניקוי תמונות ממוזערות של צמתים
+	Compute nodes thumbnails	חישוב תמונות ממוזערות של צמתים
+	Double-click a node to show it here	לחיצה כפולה על צומת תציג אותו כאן
+	Duplicate selection without link	שכפול בחירה ללא חיבורים
+	Expose as graph input	חשיפה כקלט גרף
+	Frame graph	מסגור הגרף
+	Go to pin	מעבר לנעץ
+	Node creation shortcuts	קיצורים ליצירת צמתים
+	Node search (over the graph)	חיפוש צמתים (מעל הגרף)
+	Open node search	פתיחת חיפוש צמתים
+	Parent graph	גרף אב
+	Relative to input	יחסי לקלט
+	Relative to parent	יחסי לאב
+	Remove function	הסרת פונקציה
+	Set function...	הגדרת פונקציה...
+	Show a checkerboard behind transparent pixels	הצגת לוח משבצות מאחורי פיקסלים שקופים
+	Show the image in the proportions of the graph's physical size	הצגת התמונה בפרופורציות של הגודל הפיזי של הגרף
+	The colors are already multiplied by their alpha	הצבעים כבר מוכפלים בערוץ האלפא שלהם
+	The point lights cast shadows	האורות הנקודתיים מטילים צל
+	The values are sRGB encoded; off shows them as linear light	הערכים מקודדים ב-sRGB; כשכבוי הם מוצגים כאור ליניארי
+	Tiling (H and V)	ריצוף (אופקי ואנכי)
+	Turn the environment	סיבוב הסביבה
+	Studio Backdrop	רקע סטודיו
+	Radius scale	קנה מידה של רדיוס
+	Rounded cube	קובייה מעוגלת פינות
+	Rounded cylinder	גליל מעוגל קצוות
+	Sphere 2 tiles	כדור (2 אריחים)
+	Plane (hi-res)	מישור (רזולוציה גבוהה)
+	Mat ball	כדור חומר
+	Sample Color	דגימת צבע
+	Sample Gray	דגימת גוני אפור
