@@ -200,3 +200,28 @@
 	Split Layer	פיצול שכבה
 	Time-Reverse Layer	היפוך זמן שכבה
 	Toggle Mask and Shape Path Visibility	הצגה/הסתרה של נתיבי מסכה וצורה
+	Add Marker	הוספת סמן
+	All Footage	כל חומרי הגלם
+	All Independently	כולם בנפרד
+	All Transform Properties	כל מאפייני השינוי
+	All the Same	כולם זהים
+	Auto Bezier	בזייה אוטומטי
+	Auto-Orientation	כיוון אוטומטי
+	Continuous Bezier	בזייה רציף
+	Convert selected keyframes to Auto Bezier	המרת פריימי מפתח נבחרים לבזייה אוטומטי
+	Convert selected keyframes to Hold	המרת פריימי מפתח נבחרים להחזקה (Hold)
+	Convert selected keyframes to Linear	המרת פריימי מפתח נבחרים לליניארי
+	Composition - Retain Layer Sizes	קומפוזיציה - שמירה על גדלי השכבות
+	Composition marker bin: drag a marker to the time ruler	סל סמני קומפוזיציה: יש לגרור סמן אל סרגל הזמן
+	Create Camera	יצירת מצלמה
+	Create Layers at Composition Start Time	יצירת שכבות בזמן ההתחלה של הקומפוזיציה
+	Create Markers	יצירת סמנים
+	Create Null and Camera	יצירת אובייקט ריק ומצלמה
+	Create Nulls From Paths	יצירת אובייקטים ריקים מנתיבים
+	Create Shadow Catcher, Camera and Light	יצירת לוכד צל, מצלמה ואור
+	Create Solid and Camera	יצירת שכבה אחידה ומצלמה
+	Create Split Layers Above Original Layer	יצירת שכבות מפוצלות מעל השכבה המקורית
+	Create Text and Camera	יצירת טקסט ומצלמה
+	Create a new Composition	יצירת קומפוזיציה חדשה
+	Current Frame	פריים נוכחי
+	Default Spatial Interpolation to Linear	קביעת אינטרפולציה מרחבית ליניארית כברירת מחדל
