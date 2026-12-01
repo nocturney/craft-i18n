@@ -531,3 +531,7 @@ One previously submitted translation from craft-i18n#391 by @nocturney with Chat
 
 - Contributor: @nocturney; two original Hebrew draft translations prepared with ChatGPT (OpenAI) assistance from the English literals in `storytold/wordcraft@199162f96a915198f3415ee41d95373fb34507a7`, `crates/ui-egui/src/ribbon/review.rs` (WordCraft #7836). Existing catalog terminology was used; no other product's localized wording was copied.
 - Independent native-speaker review and installed RTL validation remain pending.
+
+## WordCraft (he): mail-merge record field (1 December 2026)
+
+- Contributor: @nocturney; one original Hebrew draft translation prepared with ChatGPT (OpenAI) assistance from the English label in `storytold/wordcraft@199162f96a915198f3415ee41d95373fb34507a7`, `crates/ui-egui/src/ribbon/mailings.rs:158`. Existing catalog mail-merge terminology was used; no other product localization was copied. Independent linguistic and installed RTL review remain pending.
