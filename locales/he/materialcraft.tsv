@@ -549,3 +549,6 @@
 	Keep the zoom when the image size changes; off keeps the image's size on screen	שמירת רמת התקריב בעת שינוי גודל התמונה; כשכבוי גודל התמונה על המסך נשמר
 	Output's format	פורמט הפלט
 	Repeat the image to check its tiling	חזור על התמונה כדי לבדוק את הריצוף שלה
+	Disable selection	השבתת הצמתים שנבחרו
+	Frame all / the selection	התאמת התצוגה לכל הגרף / לבחירה
+	Close or confirm	סגירה או אישור
