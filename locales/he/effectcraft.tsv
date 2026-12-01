@@ -225,3 +225,21 @@
 	Create a new Composition	יצירת קומפוזיציה חדשה
 	Current Frame	פריים נוכחי
 	Default Spatial Interpolation to Linear	קביעת אינטרפולציה מרחבית ליניארית כברירת מחדל
+	Analyze backward	ניתוח לאחור
+	Analyze forward	ניתוח קדימה
+	Continue Tracking	המשך מעקב
+	Extrapolate Motion	חיזוי תנועה קדימה
+	Face Tracking	מעקב פנים
+	Motion Path	נתיב תנועה
+	Motion Sketch	שרטוט תנועה
+	Motion Source:	מקור תנועה:
+	Motion Target:	יעד תנועה:
+	Motion Tracker Apply Options	אפשרויות החלת עוקב תנועה
+	Motion Tracker Options	אפשרויות עוקב תנועה
+	No Motion Path	ללא נתיב תנועה
+	Stabilize Motion	ייצוב תנועה
+	Stop Tracking	עצירת מעקב
+	Track Camera	מעקב מצלמה
+	Track Motion	מעקב תנועה
+	Track Type:	סוג מעקב:
+	track point	נקודת מעקב
