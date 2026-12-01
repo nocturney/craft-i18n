@@ -243,3 +243,41 @@
 	Track Motion	מעקב תנועה
 	Track Type:	סוג מעקב:
 	track point	נקודת מעקב
+	Auto-Save	שמירה אוטומטית
+	Auto-complete	השלמה אוטומטית
+	Bracket Matching	התאמת סוגריים
+	Cycle Mask Colors	החלפת צבעי מסכות במחזוריות
+	Database and Cache Folder	תיקיית מסד נתונים ומטמון
+	Default 3D Renderer	מנוע עיבוד תלת-ממד כברירת מחדל
+	Default Figure Style	סגנון ספרות ברירת מחדל
+	Default Output Folder	תיקיית פלט ברירת מחדל
+	Disable Video Output When in Background	השבתת פלט וידאו כשהתוכנה ברקע
+	Disk Cache Folder	תיקיית מטמון כונן
+	Display Color Space	מרחב צבע של התצוגה
+	Empty Disk Cache	ריקון מטמון כונן
+	Enable Disk Cache	הפעלת מטמון כונן
+	Enable JavaScript Debugger	הפעלת מנפה שגיאות של JavaScript
+	Enable Video Preview Output	הפעלת פלט תצוגה מקדימה של וידאו
+	GPU Frames Rendered at Once	פריימי GPU המעובדים בו-זמנית
+	Grids & Guides	רשתות וקווי עזר
+	HDR on SDR displays and outputs	HDR בצגים ובפלטים מסוג SDR
+	Hardware Accelerate Composition, Layer and Footage Panels	האצת חומרה לחלוניות קומפוזיציה, שכבה וחומר גלם
+	Interpret Unlabeled Alpha As	פירוש ערוץ אלפא לא מסומן בתור
+	Labels and Colors	תוויות וצבעים
+	Levels of Undo	רמות ביטול (Undo)
+	Line Numbers	מספרי שורות
+	Line Spacing	ריווח שורות
+	Maximum Disk Cache Size	גודל מרבי למטמון כונן
+	Maximum Project Versions	מספר גרסאות פרויקט מרבי
+	Memory & CPU	זיכרון ומעבד
+	Media Cache	מטמון מדיה
+	Mirror on Computer Monitor	שיקוף בצג המחשב
+	Force alphabetical order	אילוץ סדר אלפביתי
+	Conformed Audio Folder	תיקיית שמע מותאם (Conformed)
+	Application Scripting	סקריפטים ביישום
+	Allow Scripts to Write Files and Access Network	מתן הרשאה לסקריפטים לכתוב קבצים ולגשת לרשת
+	Linearize working space	הפיכת מרחב העבודה לליניארי
+	Match System	התאמה למערכת
+	Menu Bar	שורת תפריטים
+	Frame Rate presets	ערכות קצב פריימים
+	Horizontal ruler	סרגל אופקי
