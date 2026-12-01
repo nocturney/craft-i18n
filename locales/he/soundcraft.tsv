@@ -1615,3 +1615,5 @@
 	 They are used by {users}	 הם בשימוש על ידי {users}
 	 "{name}" is used by {users}	 "{name}" נמצא בשימוש על ידי {users}
 	 {n} of the files are used by {users}	 {n} מהקבצים בשימוש על ידי {users}
+	“{}” already exists. Do you want to replace it?	"{}" כבר קיים. להחליף אותו?
+	Exported {} clip(s) to {}	יוצאו {} קליפים אל {}
