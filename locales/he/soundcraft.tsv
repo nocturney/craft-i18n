@@ -1604,3 +1604,5 @@
 	{question} Your changes will be lost.	{question} השינויים שלא נשמרו יאבדו.
 	{b}-bit	{b} סיביות
 	Value in {suffix}	ערך ביחידות {suffix}
+	Undo {l}	ביטול: {l}
+	Redo {l}	ביצוע חוזר: {l}
