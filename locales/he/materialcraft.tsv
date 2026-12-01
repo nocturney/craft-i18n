@@ -559,3 +559,6 @@
 	Export log...	ייצוא יומן...
 	Amber	ענבר
 	Night	לילה
+	Computed {count} graph(s) in {ms} ms	חושבו {count} גרפים ב-{ms} מ"ש
+	{count} node(s) failed: see the graph	{count} צמתים נכשלו: יש לעיין בגרף
+	New {node} node	צומת {node} חדש
