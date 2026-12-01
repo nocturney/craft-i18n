@@ -1617,3 +1617,10 @@
 	 {n} of the files are used by {users}	 {n} מהקבצים בשימוש על ידי {users}
 	“{}” already exists. Do you want to replace it?	"{}" כבר קיים. להחליף אותו?
 	Exported {} clip(s) to {}	יוצאו {} קליפים אל {}
+	Session file: {p}	קובץ הפעלה: {p}
+	Audio: {}	שמע: {}
+	Active plugin instances: {plugins}	מופעי תוספים פעילים: {plugins}
+	Tracks: {}	רצועות: {}
+	Undo steps: {}	צעדי ביטול: {}
+	UI frame time: {:.1} ms	זמן מסגרת ממשק: {:.1} מ"ש
+	Recording at 24-bit uses {per_min:.1} MB per mono track-minute	הקלטה ב-24 סיביות צורכת {per_min:.1} MB לדקת רצועת מונו
