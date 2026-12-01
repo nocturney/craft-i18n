@@ -421,3 +421,50 @@
 	Use viewport resolution	שימוש ברזולוציית חלון התצוגה
 	Vertex tangent space	מרחב משיק לקודקוד
 	Wireframe	מסגרת תיל
+	Abbe number	מספר אבה
+	Anisotropy	אניזוטרופיה
+	Ambient occlusion	הצללה סביבתית (AO)
+	Diffuse roughness	חספוס פיזור (Diffuse)
+	Dispersion scale	קנה מידה של נפיצה
+	Emission	פליטת אור
+	Metallic Roughness	מתכתיות וחספוס
+	Metallic Roughness - Coated	מתכתיות וחספוס - מצופה
+	Metallic Roughness - SSS	מתכתיות וחספוס - פיזור תת-משטחי
+	Metalness	מתכתיות
+	Parallax Occlusion	חסימת פרלקסה (POM)
+	Height (parallax) depth	עומק גובה (Parallax)
+	Phong tessellation	טסלציית פונג (Phong)
+	Phong tessellation factor	מקדם טסלציית פונג
+	Roughness	חספוס
+	Specular	החזר אור (Specular)
+	Specular Glossiness	החזר אור וחלקות
+	Thin walled	דופן דקה
+	Thin-film	שכבה דקה
+	Transmission	העברת אור
+	Tessellation + Displacement	טסלציה + היסט גאומטרי
+	UV Tile	אריח UV
+	Vertex Color	צבע קודקודים
+	PBR material (outputs only)	חומר PBR (פלטים בלבד)
+	Base color, normal, roughness, metallic, height and ambient occlusion outputs with inputs already connected	פלטי צבע בסיס, נורמל, חספוס, מתכתיות, גובה והצללה סביבתית עם כניסות מחוברות מראש
+	An empty material graph	גרף חומר ריק
+	An empty function graph: a value computed from function nodes	גרף פונקציות ריק: ערך המחושב מצומתי פונקציות
+	A small graph of atomic nodes working together	גרף קטן של צמתים אטומיים הפועלים יחד
+	Brick wall	קיר לבנים
+	Lava rock	סלע לבה
+	Mossy ground	קרקע טחובה
+	Painted metal plates	לוחות מתכת צבועים
+	Perlin noise	רעש פרלין (Perlin)
+	Polished marble	שיש מלוטש
+	Rusty metal	מתכת חלודה
+	Stone tiles	אריחי אבן
+	Weathering	בליה
+	Wicker weave	אריג נצרים
+	Wood planks	קרשי עץ
+	Woven fabric	בד ארוג
+	Texture generators	מחוללי טקסטורות
+	Automatic (16-bit data, 8-bit color)	אוטומטי (16 סיביות לנתונים, 8 סיביות לצבע)
+	16 bits per channel	16 סיביות לערוץ
+	16 bits per channel float (HDR)	16 סיביות נקודה צפה לערוץ (HDR)
+	32 bits float	32 סיביות נקודה צפה
+	32 bits per channel float (HDR)	32 סיביות נקודה צפה לערוץ (HDR)
+	8 bits per channel	8 סיביות לערוץ
