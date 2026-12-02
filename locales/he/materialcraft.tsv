@@ -623,3 +623,7 @@
 	Reset and view outputs in 3D view	איפוס והצגת פלטים בתצוגת תלת־ממד
 	Next pin	הנעץ הבא
 	Previous pin	הנעץ הקודם
+	Open a graph to add this	יש לפתוח גרף כדי להוסיף זאת
+	Open a function graph or a processor's function to add this	יש לפתוח גרף פונקציות או פונקציה של מעבד כדי להוסיף זאת
+	Open an FX-Map to add this	יש לפתוח FX-Map כדי להוסיף זאת
+	This function can't use this node	פונקציה זו אינה יכולה להשתמש בצומת זה
