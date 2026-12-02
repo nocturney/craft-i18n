@@ -605,3 +605,7 @@
 	Changes take effect when the graph input is created.	השינויים ייכנסו לתוקף עם יצירת קלט הגרף.
 	Type / Editor	סוג / עורך
 	Limit values to Min and Max	הגבלת ערכים למינימום ולמקסימום
+	Use letters, digits and underscores for the identifier.	במזהה יש להשתמש באותיות לטיניות, בספרות ובקו תחתון בלבד.
+	An input already uses this identifier.	מזהה זה כבר משמש קלט אחר.
+	Min must not exceed Max.	המינימום אינו יכול להיות גדול מהמקסימום.
+	Step must be greater than zero.	גודל הצעד חייב להיות גדול מאפס.
