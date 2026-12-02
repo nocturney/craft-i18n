@@ -609,3 +609,9 @@
 	An input already uses this identifier.	מזהה זה כבר משמש קלט אחר.
 	Min must not exceed Max.	המינימום אינו יכול להיות גדול מהמקסימום.
 	Step must be greater than zero.	גודל הצעד חייב להיות גדול מאפס.
+	Output node	צומת פלט
+	Missing function operation	פעולת פונקציה חסרה
+	Drag to connect; Alt-click to disconnect	גרירה לחיבור; Alt+לחיצה לניתוק
+	Root node	צומת שורש
+	Select a node to edit its parameters	יש לבחור צומת כדי לערוך את הפרמטרים שלו
+	Drop to apply graph outputs	שחרור להחלת פלטי הגרף
