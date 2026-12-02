@@ -1650,3 +1650,8 @@
 	Couldn't recover “{name}”: {e}	לא ניתן לשחזר את "{name}": {e}
 	{}  (missing)	{}  (חסר)
 	{path}\nnot found	{path}\nלא נמצא
+	unsaved changes and an unfinished recording	שינויים שלא נשמרו והקלטה שלא הסתיימה
+	unsaved changes	שינויים שלא נשמרו
+	“{name}” has {what} from an earlier run, autosaved {age}.	ל-״{name}״ יש {what} מהפעלה קודמת, שנשמר אוטומטית {age}.
+	Main output: {}	יציאה ראשית: {}
+	{} object track(s)	{} רצועות אובייקטים
