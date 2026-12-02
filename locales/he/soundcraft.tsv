@@ -1641,3 +1641,6 @@
 	Bus name: {name}	שם אפיק השמע: {name}
 	{n} ch	{n} ערוצים
 	{} — {} from channel {}	{} — {} מערוץ {}
+	Session media: {} files, {:.1} MB in memory (32-bit float)	מדיית הפעלה: {} קבצים, {:.1} מ״ב בזיכרון (32-bit float)
+	{} @ {} Hz	{} בתדר {} Hz
+	Bouncing {} ({:.0}%)	מייצא {} ({:.0}%)
