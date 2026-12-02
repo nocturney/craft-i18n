@@ -541,12 +541,12 @@
 	Uniform Color	צבע אחיד
 	Unlit	ללא תאורה
 	Bake every control	אפיית כל פקדי השליטה
-	Camera: drag to orbit, pan and zoom (C)	מצלמה: גרירה לסיבוב סביב המודל, הזזה ותקריב (C)
-	Light: drag to move the first point light, which switches it on (L)	תאורה: גרירה תזיז את אור הנקודה הראשון וגם תדליק אותו (L)
+	Camera: drag to orbit, pan and zoom (C)	מצלמה: גרירה להקפה, להזזה ולשינוי מרחק התצוגה (C)
+	Light: drag to move the first point light, which switches it on (L)	תאורה: גרירה להזזת מקור האור הנקודתי הראשון ולהפעלתו (L)
 	Right-click or Space to add operations; drag from an output dot to an input; the starred node is the result.	לחיצה ימנית או רווח להוספת פעולות; גרירה מנקודת פלט לכניסה; הצומת המסומן בכוכב הוא התוצאה.
 	Select: click the mesh (Shift+click with any tool)	בחירה: לחיצה על הרשת (Shift+לחיצה עם כל כלי)
 	{format} export isn't available yet	ייצוא {format} עדיין אינו זמין
-	Keep the zoom when the image size changes; off keeps the image's size on screen	שמירת רמת התקריב בעת שינוי גודל התמונה; כשכבוי גודל התמונה על המסך נשמר
+	Keep the zoom when the image size changes; off keeps the image's size on screen	שמירת מידת ההגדלה כשגודל התמונה משתנה; כשהאפשרות כבויה, גודל התמונה על המסך נשמר
 	Output's format	פורמט הפלט
 	Repeat the image to check its tiling	חזור על התמונה כדי לבדוק את הריצוף שלה
 	Disable selection	השבתת הצמתים שנבחרו
@@ -596,10 +596,10 @@
 	The export package changed. Reopen the Export window	החבילה לייצוא השתנתה. יש לפתוח מחדש את חלון הייצוא
 	Material exported	החומר יוצא
 	Exported without shader connections	יוצא ללא חיבורי שיידר
-	Default 3D view	תצוגה תלת-ממדית ברירת מחדל
+	Default 3D view	תצוגת תלת־ממד כברירת מחדל
 	A saved default is in use	נעשה שימוש בברירת מחדל שמורה
 	The built-in default is in use	נעשה שימוש בברירת המחדל המובנית
-	Default lighting state	מצב תאורה ברירת מחדל
+	Default lighting state	מצב התאורה כברירת מחדל
 	Expose Parameter	חשיפת פרמטר
 	Close expose parameter	סגירת חשיפת פרמטר
 	Changes take effect when the graph input is created.	השינויים ייכנסו לתוקף עם יצירת קלט הגרף.
@@ -616,7 +616,7 @@
 	Select a node to edit its parameters	יש לבחור צומת כדי לערוך את הפרמטרים שלו
 	Drop to apply graph outputs	שחרור להחלת פלטי הגרף
 	Step	צעד
-	Assign an image with View in 3D view, or connect Output nodes with material usages	שייכו תמונה לתצוגת תלת־ממד או חברו צומתי פלט לחומר
+	Assign an image with View in 3D view, or connect Output nodes with material usages	יש לשייך תמונה באמצעות 'הצגה בתצוגת תלת־ממד', או לחבר צומתי פלט בעלי שימושי חומר
 	Clear material assignments	ניקוי שיוכי חומרים
 	Edit node graph	עריכת גרף הצומת
 	View outputs in 3D view	הצגת פלטים בתצוגת תלת־ממד
@@ -630,8 +630,8 @@
 	Choose variable	יש לבחור משתנה
 	No suggested variables	אין משתנים מוצעים
 	Variable name	שם משתנה
-	Connect an input to see its histogram	חבר קלט כדי לראות את ההיסטוגרמה שלו
-	Plot the square root of the counts, so small counts stay visible	הצגת השורש הריבועי של הערכים כדי שספירות קטנות יישארו גלויות
+	Connect an input to see its histogram	יש לחבר קלט כדי להציג את ההיסטוגרמה שלו
+	Plot the square root of the counts, so small counts stay visible	הצגת השורש הריבועי של הספירות בגרף, כדי שגם ספירות קטנות יישארו גלויות
 	Expected output	פלט צפוי
 	Choose an output of the expected type and connect it to a value source, such as a constant or variable input	יש לבחור פלט מהסוג הצפוי ולחבר אותו למקור ערך, כגון קבוע או קלט משתנה
 	Flip normal map Y (DirectX)	היפוך ציר Y במפת הנורמל (DirectX)
