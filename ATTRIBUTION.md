@@ -522,7 +522,11 @@ One previously submitted translation from craft-i18n#391 by @nocturney with Chat
 - Contributor: @nocturney; 1 new Hebrew draft translations prepared with ChatGPT (OpenAI) assistance from the English meaning of active translation calls in official storytold/wordcraft commit 5f06b28447e239382e87d0984d0813a423ba3057 (diagram controls and Markdown save feedback).
 - Named placeholders, unique keys, NFC and existing app/shared catalogs and pending Hebrew proposals checked. Independent native-speaker review and installed RTL validation remain pending.
 
-## PhotoCraft (he): keyboard categories and options labels (29 November 2026)
+## WordCraft (he): keyboard categories and options labels (29 November 2026)
 
 - Contributor: @nocturney; 2 new Hebrew draft translations prepared with ChatGPT (OpenAI) assistance from the English meaning of active translation calls in official storytold/wordcraft commit c6d71b829a97559b5084b87f9d6641a4708f573a (keyboard categories and options labels).
 - Named placeholders, unique keys, NFC and existing app/shared catalogs and pending Hebrew proposals checked. Independent native-speaker review and installed RTL validation remain pending.
+
+## WordCraft (he): bookmark spelling review (2 December 2026)
+
+- Corrected `Bookmark:` to match the existing Hebrew WordCraft catalog, following @vangel76's [source review on PR #480](https://github.com/storytold/craft-i18n/pull/480#discussion_r4729596094). The active English call is in `crates/ui-egui/src/dialogs/dialogs_refs/index.rs:280` (blob `71bafa732104fcd5a0eb3f56708cbe0e3c1c4a60`). No new translation row or new translation authorship is claimed; original attribution retained. Installed RTL validation remains pending.
