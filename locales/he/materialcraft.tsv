@@ -640,3 +640,12 @@
 	Preview limit	מגבלת תצוגה מקדימה
 	Change Preview size while editing in Edit > Preferences. Exports use each node's configured output size.	ניתן לשנות את גודל התצוגה המקדימה בעת עריכה תחת עריכה > העדפות. הייצוא משתמש בגודל הפלט המוגדר בכל צומת.
 	Library preview cache	מטמון תצוגות מקדימות של הספרייה
+	Insert reroute dot	הוספת נקודת ניתוב
+	Delete link	מחיקת חיבור
+	Delete selected links	מחיקת חיבורים נבחרים
+	Swap links	החלפת חיבורים
+	Frame Color	צבע מסגרת
+	Title Visible	הצגת כותרת
+	Manage parameters	ניהול פרמטרים
+	Search functions...	חיפוש פונקציות...
+	View output in 2D view	הצגת הפלט בתצוגת דו־ממד
