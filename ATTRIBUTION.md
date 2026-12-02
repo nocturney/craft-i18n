@@ -596,3 +596,7 @@ Consolidation note: 2 of 2 existing rows from #387 retained verbatim in #473; no
 ## PhotoCraft (he): Contact Sheet subfolder hint review (2 December 2026)
 
 - Terminology correction suggested by @vangel76 in [PR #423 review](https://github.com/storytold/craft-i18n/pull/423#discussion_r4729651051), applied to the consolidated PR #473. Matches the existing Contact Sheet II wording (גיליון מגע). Active source: storytold/photocraft `crates/ui-egui/src/dialogs/contact_sheet_ui.rs:60`; source blob `6b2f259db68acfc19b0b262ead223c59738b97e0`. Original translation contributor and AI-assistance credits retained. No new translation row; installed RTL and full catalog checks remain pending.
+
+## PhotoCraft (he): Contact Sheet II settings error consistency (2 December 2026)
+
+- Independent AI-assisted wording correction by ChatGPT (OpenAI) in the existing @nocturney contribution, following established catalog terminology (גיליון מגע II). Active source: storytold/photocraft commit `234688b3359e83d8c1430072b0cf60248bf33051`, `crates/ui-egui/src/dialogs/contact_sheet_settings_file.rs:155`, blob `3ab8741ecfe258670ebed8a79e227b74fe6ac7a5`. Original contributor credits retained; no new translation row and no claim of reviewer authorship or installed RTL approval.
