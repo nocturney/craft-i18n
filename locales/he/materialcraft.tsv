@@ -600,3 +600,8 @@
 	A saved default is in use	נעשה שימוש בברירת מחדל שמורה
 	The built-in default is in use	נעשה שימוש בברירת המחדל המובנית
 	Default lighting state	מצב תאורה ברירת מחדל
+	Expose Parameter	חשיפת פרמטר
+	Close expose parameter	סגירת חשיפת פרמטר
+	Changes take effect when the graph input is created.	השינויים ייכנסו לתוקף עם יצירת קלט הגרף.
+	Type / Editor	סוג / עורך
+	Limit values to Min and Max	הגבלת ערכים למינימום ולמקסימום
