@@ -615,3 +615,5 @@
 	Root node	צומת שורש
 	Select a node to edit its parameters	יש לבחור צומת כדי לערוך את הפרמטרים שלו
 	Drop to apply graph outputs	שחרור להחלת פלטי הגרף
+	Step	צעד
+	Assign an image with View in 3D view, or connect Output nodes with material usages	שייכו תמונה לתצוגת תלת־ממד או חברו צומתי פלט לחומר
