@@ -1627,3 +1627,7 @@
 	{} audio clips checked · {} issues	{} קליפי שמע נבדקו · {} בעיות
 	Active audio ends at {seconds:.2} seconds	השמע הפעיל מסתיים ב-{seconds:.2} שניות
 	 (alternate playlist)	 (פלייליסט חלופי)
+	The device runs only at {} samples.	ההתקן פועל רק ב-{} דגימות.
+	The device runs at {} samples, not {}.	ההתקן פועל ב-{} דגימות, לא ב-{}.
+	The device allows {}–{} samples; it runs at its default buffer.	ההתקן מאפשר {}–{} דגימות; הוא פועל בגודל חציצת ברירת המחדל שלו.
+	The device did not take {} samples; it runs at its default buffer.	ההתקן לא קיבל {} דגימות; הוא פועל בגודל חציצת ברירת המחדל שלו.
