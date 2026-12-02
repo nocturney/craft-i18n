@@ -1638,3 +1638,6 @@
 	{sr} Hz{note}	{sr} Hz{note}
 	The device allows {}–{} samples; it runs at its default buffer, {} samples.	ההתקן מאפשר {}–{} דגימות; הוא פועל בגודל חציצת ברירת המחדל שלו, {} דגימות.
 	The device did not take {} samples; it runs at its default buffer, {} samples.	ההתקן לא קיבל {} דגימות; הוא פועל בגודל חציצת ברירת המחדל שלו, {} דגימות.
+	Bus name: {name}	שם אפיק השמע: {name}
+	{n} ch	{n} ערוצים
+	{} — {} from channel {}	{} — {} מערוץ {}
