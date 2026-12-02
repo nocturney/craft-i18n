@@ -1717,3 +1717,13 @@
 	Fades	מעברים הדרגתיים
 	Bouncing {name}	מייצא שמע: {name}
 	Shuttle	הרצה קדימה ואחורה (Shuttle)
+	Shuffle is locked ({cmd}-click to unlock)	מצב ערבוב (Shuffle) נעול (לחיצה עם {cmd} לביטול הנעילה)
+	Shuffle mode ({fkey}); {cmd}-click locks it out	מצב ערבוב (Shuffle) ({fkey}); לחיצה עם {cmd} מונעת את הפעלתו
+	Grid mode ({fkey}; again for Relative); Shift-click: Snap to Grid in the other modes	מצב רשת (GRID) ({fkey}; לחיצה נוספת למצב יחסי); לחיצה עם Shift: הצמדה לרשת במצבים האחרים
+	Slip mode ({fkey}); Shift-click adds Snap to Grid	מצב החלקה (Slip) ({fkey}); לחיצה עם Shift מוסיפה הצמדה לרשת
+	Spot mode ({fkey}); Shift-click adds Snap to Grid	מצב מיקום (Spot) ({fkey}); לחיצה עם Shift מוסיפה הצמדה לרשת
+	Follow Main Time Scale	התאמה לסולם הזמן הראשי
+	Imported {name}	הייבוא הושלם: {name}
+	Importing {name}{more}	מייבא: {name}{more}
+	media offline: {why}	מדיה לא מקוונת: {why}
+	media offline: {e}	מדיה לא מקוונת: {e}
