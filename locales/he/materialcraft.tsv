@@ -596,3 +596,7 @@
 	The export package changed. Reopen the Export window	החבילה לייצוא השתנתה. יש לפתוח מחדש את חלון הייצוא
 	Material exported	החומר יוצא
 	Exported without shader connections	יוצא ללא חיבורי שיידר
+	Default 3D view	תצוגה תלת-ממדית ברירת מחדל
+	A saved default is in use	נעשה שימוש בברירת מחדל שמורה
+	The built-in default is in use	נעשה שימוש בברירת המחדל המובנית
+	Default lighting state	מצב תאורה ברירת מחדל
