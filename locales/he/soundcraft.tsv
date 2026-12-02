@@ -1727,3 +1727,7 @@
 	Importing {name}{more}	מייבא: {name}{more}
 	media offline: {why}	מדיה לא מקוונת: {why}
 	media offline: {e}	מדיה לא מקוונת: {e}
+	Cannot record: {err}	לא ניתן להקליט: {err}
+	Cannot record: no MIDI input device is connected (Setup > Playback Engine lists them)	לא ניתן להקליט: לא מחובר התקן קלט MIDI (הגדרות > מנוע ניגון מציג אותם)
+	Cannot record: the audio engine has not finished the previous record pass yet (is the audio device running?)	לא ניתן להקליט: מנוע השמע טרם סיים את מעבר ההקלטה הקודם (האם התקן השמע פועל?)
+	Nothing was recorded: the record-enabled tracks received no input	דבר לא הוקלט: הרצועות המוכנות להקלטה לא קיבלו קלט
