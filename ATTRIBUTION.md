@@ -539,3 +539,7 @@ One previously submitted translation from craft-i18n#391 by @nocturney with Chat
 ## WordCraft (he): bookmark spelling review (1 December 2026)
 
 - Corrected `Bookmark:` to match the existing Hebrew WordCraft catalog, following @vangel76's [source review on PR #480](https://github.com/storytold/craft-i18n/pull/480#discussion_r4729596094). The current English call is in `crates/ui-egui/src/dialogs/dialogs_refs/index.rs:280` (blob `71bafa732104fcd5a0eb3f56708cbe0e3c1c4a60`). No additional translation row or new translation authorship is claimed; original attribution retained. Installed RTL validation remains pending.
+
+## WordCraft (he): author avatar tooltip (2 December 2026)
+
+- Contributor: @nocturney; one original Hebrew draft translation prepared with ChatGPT (OpenAI) assistance from the active English tooltip fragment in `storytold/wordcraft@6c93357f0e5f83450cb30e8a43bd76c03c0f7387`, `crates/ui-egui/src/chrome/title_bar.rs:303` (blob `a92098991e701f58d8646a0d7ea941200d2a161d`). Existing Hebrew File and Options labels retained; independent linguistic review and installed RTL validation remain pending.
