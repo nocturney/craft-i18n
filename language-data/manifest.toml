@@ -2920,6 +2920,41 @@ licence = "MPL-2.0"
 class = "Embeddable"
 
 
+# mr
+[[file]]
+locale = "mr"
+kind = "spelling-aff"
+url = "https://raw.githubusercontent.com/shantanuo/gamabhana/758b1aa6bd073d5cfd728990f673257472e1ad19/usr/share/hunspell/mr_IN.aff"
+commit = "758b1aa6bd073d5cfd728990f673257472e1ad19"
+sha256 = "dfb2f3ac0c4adf434d72719560d78c683e34b6f6cac128bfb306fa410b303f9e"
+size = 30686
+licence = "GPL-3.0-only"
+class = "Download-only"
+name = "मराठी"
+note = "At commit 758b1aa6bd073d5cfd728990f673257472e1ad19, README.md says ‘Libreoffice Spell Checker - for 11 Indian languages like Hindi, Marathi, Bengali, Gujarati etc.’; the root LICENSE says ‘GNU GENERAL PUBLIC LICENSE, Version 3, 29 June 2007’. Neither file gives a file-specific notice or author attribution for usr/share/hunspell/mr_IN.aff, so the evidence is repository-level."
+
+[[file]]
+locale = "mr"
+kind = "spelling-dic"
+url = "https://raw.githubusercontent.com/shantanuo/gamabhana/758b1aa6bd073d5cfd728990f673257472e1ad19/usr/share/hunspell/mr_IN.dic"
+commit = "758b1aa6bd073d5cfd728990f673257472e1ad19"
+sha256 = "c91c6019a24dbb9c54533226761fd25182ac473dc27be096fadda9da3867f65a"
+size = 1048034
+licence = "GPL-3.0-only"
+class = "Download-only"
+note = "At commit 758b1aa6bd073d5cfd728990f673257472e1ad19, README.md says ‘Libreoffice Spell Checker - for 11 Indian languages like Hindi, Marathi, Bengali, Gujarati etc.’; the root LICENSE says ‘GNU GENERAL PUBLIC LICENSE, Version 3, 29 June 2007’. Neither file gives a file-specific notice or author attribution for usr/share/hunspell/mr_IN.dic, so the evidence is repository-level."
+
+[[file]]
+locale = "mr"
+kind = "licence"
+url = "https://raw.githubusercontent.com/shantanuo/gamabhana/758b1aa6bd073d5cfd728990f673257472e1ad19/LICENSE"
+commit = "758b1aa6bd073d5cfd728990f673257472e1ad19"
+sha256 = "3972dc9744f6499f0f9b2dbf76696f2ae7ad8af9b23dde66d6af86c9dfb36986"
+size = 35149
+licence = "GPL-3.0-only"
+class = "Download-only"
+
+
 # nb
 [[file]]
 locale = "nb"
