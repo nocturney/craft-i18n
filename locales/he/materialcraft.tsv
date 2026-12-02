@@ -593,3 +593,6 @@
 	Could not show the package file	לא ניתן להציג את קובץ החבילה
 	Return to parent graph	חזרה לגרף האב
 	Set a node as the root	הגדרת צומת כשורש
+	The export package changed. Reopen the Export window	החבילה לייצוא השתנתה. יש לפתוח מחדש את חלון הייצוא
+	Material exported	החומר יוצא
+	Exported without shader connections	יוצא ללא חיבורי שיידר
