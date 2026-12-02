@@ -1622,7 +1622,7 @@
 	Active plugin instances: {plugins}	מופעי תוספים פעילים: {plugins}
 	Tracks: {}	רצועות: {}
 	Undo steps: {}	צעדי ביטול: {}
-	UI frame time: {:.1} ms	זמן מסגרת ממשק: {:.1} מ"ש
+	UI frame time: {:.1} ms	משך פריים בממשק: {:.1} מ"ש
 	Recording at 24-bit uses {per_min:.1} MB per mono track-minute	הקלטה ב-24 סיביות צורכת {per_min:.1} MB לדקת רצועת מונו
 	{} audio clips checked · {} issues	{} קליפי שמע נבדקו · {} בעיות
 	Active audio ends at {seconds:.2} seconds	השמע הפעיל מסתיים ב-{seconds:.2} שניות
@@ -1665,10 +1665,10 @@
 	UI Theme	ערכת עיצוב
 	Back/Forward Amount	כמות קפיצה אחורה/קדימה
 	Backup Every	גבה כל
-	Clip Indication	אינדיקציית קטיעה
-	Default Crossfade	מעבר הדרגתי ברירת מחדל
-	Default Dynamics	דינמיקה ברירת מחדל
-	Default EQ	אקולייזר ברירת מחדל
+	Clip Indication	חיווי קיטום (Clipping)
+	Default Crossfade	מעבר הדרגתי כברירת מחדל
+	Default Dynamics	דינמיקה כברירת מחדל
+	Default EQ	אקולייזר כברירת מחדל
 	Default Plugin	תוסף ברירת מחדל
 	Default Settings	הגדרות ברירת מחדל
 	Handle Length	אורך שוליים
@@ -1676,8 +1676,8 @@
 	Integration Time	זמן אינטגרציה
 	Master Meters	מוני Master
 	Meter Type	סוג מונה
-	Peak / Clip	שיא / קטיעה
-	Peak Hold	החזקת שיא
+	Peak / Clip	שיא / קיטום
+	Peak Hold	החזקת תצוגת השיא
 	Track and Master Meter Types	סוגי מוני רצועה ו-Master
 	Track Meters	מוני רצועה
 	Compressor/Limiter Only	מדחס/מגביל בלבד
@@ -1719,7 +1719,7 @@
 	Shuttle	הרצה קדימה ואחורה (Shuttle)
 	Shuffle is locked ({cmd}-click to unlock)	מצב ערבוב (Shuffle) נעול (לחיצה עם {cmd} לביטול הנעילה)
 	Shuffle mode ({fkey}); {cmd}-click locks it out	מצב ערבוב (Shuffle) ({fkey}); לחיצה עם {cmd} מונעת את הפעלתו
-	Grid mode ({fkey}; again for Relative); Shift-click: Snap to Grid in the other modes	מצב רשת (GRID) ({fkey}; לחיצה נוספת למצב יחסי); לחיצה עם Shift: הצמדה לרשת במצבים האחרים
+	Grid mode ({fkey}; again for Relative); Shift-click: Snap to Grid in the other modes	מצב רשת (Grid) ({fkey}; לחיצה נוספת למצב יחסי); לחיצה עם Shift: הצמדה לרשת במצבים האחרים
 	Slip mode ({fkey}); Shift-click adds Snap to Grid	מצב החלקה (Slip) ({fkey}); לחיצה עם Shift מוסיפה הצמדה לרשת
 	Spot mode ({fkey}); Shift-click adds Snap to Grid	מצב מיקום (Spot) ({fkey}); לחיצה עם Shift מוסיפה הצמדה לרשת
 	Follow Main Time Scale	התאמה לסולם הזמן הראשי
