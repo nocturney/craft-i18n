@@ -1636,3 +1636,5 @@
 	{} · {} Hz · {} ch	{} · {} Hz · {} ערוצים
 	 (resampled to the device rate)	 (נדגם מחדש לקצב ההתקן)
 	{sr} Hz{note}	{sr} Hz{note}
+	The device allows {}–{} samples; it runs at its default buffer, {} samples.	ההתקן מאפשר {}–{} דגימות; הוא פועל בגודל חציצת ברירת המחדל שלו, {} דגימות.
+	The device did not take {} samples; it runs at its default buffer, {} samples.	ההתקן לא קיבל {} דגימות; הוא פועל בגודל חציצת ברירת המחדל שלו, {} דגימות.
