@@ -632,3 +632,11 @@
 	Variable name	שם משתנה
 	Connect an input to see its histogram	חבר קלט כדי לראות את ההיסטוגרמה שלו
 	Plot the square root of the counts, so small counts stay visible	הצגת השורש הריבועי של הערכים כדי שספירות קטנות יישארו גלויות
+	Expected output	פלט צפוי
+	Choose an output of the expected type and connect it to a value source, such as a constant or variable input	יש לבחור פלט מהסוג הצפוי ולחבר אותו למקור ערך, כגון קבוע או קלט משתנה
+	Flip normal map Y (DirectX)	היפוך ציר Y במפת הנורמל (DirectX)
+	The 3D view has not drawn a mesh yet	טרם הוצגה רשת בתצוגת התלת־ממד
+	Parent size	גודל גרף האב
+	Preview limit	מגבלת תצוגה מקדימה
+	Change Preview size while editing in Edit > Preferences. Exports use each node's configured output size.	ניתן לשנות את גודל התצוגה המקדימה בעת עריכה תחת עריכה > העדפות. הייצוא משתמש בגודל הפלט המוגדר בכל צומת.
+	Library preview cache	מטמון תצוגות מקדימות של הספרייה
