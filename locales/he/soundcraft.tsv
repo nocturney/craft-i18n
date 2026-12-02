@@ -1631,3 +1631,8 @@
 	The device runs at {} samples, not {}.	ההתקן פועל ב-{} דגימות, לא ב-{}.
 	The device allows {}–{} samples; it runs at its default buffer.	ההתקן מאפשר {}–{} דגימות; הוא פועל בגודל חציצת ברירת המחדל שלו.
 	The device did not take {} samples; it runs at its default buffer.	ההתקן לא קיבל {} דגימות; הוא פועל בגודל חציצת ברירת המחדל שלו.
+	{} samples	{} דגימות
+	{} · {} Hz · {} ch · {}	{} · {} Hz · {} ערוצים · {}
+	{} · {} Hz · {} ch	{} · {} Hz · {} ערוצים
+	 (resampled to the device rate)	 (נדגם מחדש לקצב ההתקן)
+	{sr} Hz{note}	{sr} Hz{note}
