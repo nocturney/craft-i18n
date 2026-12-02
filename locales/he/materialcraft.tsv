@@ -617,3 +617,9 @@
 	Drop to apply graph outputs	שחרור להחלת פלטי הגרף
 	Step	צעד
 	Assign an image with View in 3D view, or connect Output nodes with material usages	שייכו תמונה לתצוגת תלת־ממד או חברו צומתי פלט לחומר
+	Clear material assignments	ניקוי שיוכי חומרים
+	Edit node graph	עריכת גרף הצומת
+	View outputs in 3D view	הצגת פלטים בתצוגת תלת־ממד
+	Reset and view outputs in 3D view	איפוס והצגת פלטים בתצוגת תלת־ממד
+	Next pin	הנעץ הבא
+	Previous pin	הנעץ הקודם
