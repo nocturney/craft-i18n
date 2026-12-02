@@ -527,6 +527,10 @@ One previously submitted translation from craft-i18n#391 by @nocturney with Chat
 - Contributor: @nocturney; 2 new Hebrew draft translations prepared with ChatGPT (OpenAI) assistance from the English meaning of active translation calls in official storytold/wordcraft commit c6d71b829a97559b5084b87f9d6641a4708f573a (keyboard categories and options labels).
 - Named placeholders, unique keys, NFC and existing app/shared catalogs and pending Hebrew proposals checked. Independent native-speaker review and installed RTL validation remain pending.
 
+## WordCraft (he): bookmark spelling review (2 December 2026)
+
+- Corrected `Bookmark:` to match the existing Hebrew WordCraft catalog, following @vangel76's [source review on PR #480](https://github.com/storytold/craft-i18n/pull/480#discussion_r4729596094). The active English call is in `crates/ui-egui/src/dialogs/dialogs_refs/index.rs:280` (blob `71bafa732104fcd5a0eb3f56708cbe0e3c1c4a60`). No new translation row or new translation authorship is claimed; original attribution retained. Installed RTL validation remains pending.
+
 ## WordCraft (he): comment deletion menu (1 December 2026)
 
 - Contributor: @nocturney; two original Hebrew draft translations prepared with ChatGPT (OpenAI) assistance from the English literals in `storytold/wordcraft@199162f96a915198f3415ee41d95373fb34507a7`, `crates/ui-egui/src/ribbon/review.rs` (WordCraft #7836). Existing catalog terminology was used; no other product's localized wording was copied.
@@ -535,10 +539,6 @@ One previously submitted translation from craft-i18n#391 by @nocturney with Chat
 ## WordCraft (he): mail-merge record field (1 December 2026)
 
 - Contributor: @nocturney; one original Hebrew draft translation prepared with ChatGPT (OpenAI) assistance from the English label in `storytold/wordcraft@199162f96a915198f3415ee41d95373fb34507a7`, `crates/ui-egui/src/ribbon/mailings.rs:158`. Existing catalog mail-merge terminology was used; no other product localization was copied. Independent linguistic and installed RTL review remain pending.
-
-## WordCraft (he): bookmark spelling review (1 December 2026)
-
-- Corrected `Bookmark:` to match the existing Hebrew WordCraft catalog, following @vangel76's [source review on PR #480](https://github.com/storytold/craft-i18n/pull/480#discussion_r4729596094). The current English call is in `crates/ui-egui/src/dialogs/dialogs_refs/index.rs:280` (blob `71bafa732104fcd5a0eb3f56708cbe0e3c1c4a60`). No additional translation row or new translation authorship is claimed; original attribution retained. Installed RTL validation remains pending.
 
 ## WordCraft (he): author avatar tooltip (2 December 2026)
 
