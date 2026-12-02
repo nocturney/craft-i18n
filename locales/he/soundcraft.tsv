@@ -1647,3 +1647,6 @@
 	Window configuration could not be restored: {error}	לא ניתן לשחזר את תצורת החלון: {error}
 	Default ({default})	ברירת מחדל ({default})
 	{} / {} / {}{}	רצועה: {} / פלייליסט: {} / קליפ: {}{}
+	Couldn't recover “{name}”: {e}	לא ניתן לשחזר את "{name}": {e}
+	{}  (missing)	{}  (חסר)
+	{path}\nnot found	{path}\nלא נמצא
