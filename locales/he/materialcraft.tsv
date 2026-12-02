@@ -589,3 +589,7 @@
 	Expose as new graph input	חשיפה כקלט גרף חדש
 	Empty function	פונקציה ריקה
 	Constant value	ערך קבוע
+	{name}: {count} entries	{name}: {count} רשומות
+	Could not show the package file	לא ניתן להציג את קובץ החבילה
+	Return to parent graph	חזרה לגרף האב
+	Set a node as the root	הגדרת צומת כשורש
