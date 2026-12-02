@@ -1655,3 +1655,9 @@
 	“{name}” has {what} from an earlier run, autosaved {age}.	ל-״{name}״ יש {what} מהפעלה קודמת, שנשמר אוטומטית {age}.
 	Main output: {}	יציאה ראשית: {}
 	{} object track(s)	{} רצועות אובייקטים
+	Track view for {}	תצוגת רצועה עבור {}
+	Automation mode for {}	מצב אוטומציה עבור {}
+	Voice for {}	קולות עבור {}
+	{} for {}	{} עבור {}
+	Comments for {}	הערות עבור {}
+	Input for {}	כניסה עבור {}
