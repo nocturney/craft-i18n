@@ -1644,3 +1644,6 @@
 	Session media: {} files, {:.1} MB in memory (32-bit float)	מדיית הפעלה: {} קבצים, {:.1} מ״ב בזיכרון (32-bit float)
 	{} @ {} Hz	{} בתדר {} Hz
 	Bouncing {} ({:.0}%)	מייצא {} ({:.0}%)
+	Window configuration could not be restored: {error}	לא ניתן לשחזר את תצורת החלון: {error}
+	Default ({default})	ברירת מחדל ({default})
+	{} / {} / {}{}	רצועה: {} / פלייליסט: {} / קליפ: {}{}
