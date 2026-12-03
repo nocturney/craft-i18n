@@ -658,3 +658,7 @@
 	SBS XML Package (*.sbs)	חבילת SBS XML (*.sbs)
 	MaterialCraft Project (*.mcraft)	פרויקט MaterialCraft (*.mcraft)
 	Downloads the SBS and resources together in a ZIP.	הורדת קובץ ה-SBS והמשאבים יחד בארכיון ZIP.
+	Function Graph	גרף פונקציות
+	Set as output node	הגדרה כצומת פלט
+	Set as root	הגדרה כשורש
+	Cooker	מנוע חישוב
