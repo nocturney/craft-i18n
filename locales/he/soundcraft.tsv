@@ -1746,3 +1746,10 @@
 	Meter numerator	מונה המשקל
 	Meter denominator	מכנה המשקל
 	Time (seconds)	זמן (שניות)
+	Input trim (dB)	כוונון כניסה (dB)
+	MIDI input	כניסת MIDI
+	No MIDI input device found	לא נמצא התקן קלט MIDI
+	{name} (not connected)	{name} (לא מחובר)
+	Send {which} level for {track}	עוצמת שליחה {which} עבור {track}
+	Send {which}	שליחה {which}
+	Send {which} · Choose destination	שליחה {which} · בחירת יעד
