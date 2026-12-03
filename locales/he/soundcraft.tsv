@@ -1753,3 +1753,6 @@
 	Send {which} level for {track}	עוצמת שליחה {which} עבור {track}
 	Send {which}	שליחה {which}
 	Send {which} · Choose destination	שליחה {which} · בחירת יעד
+	{name} · Send {letter}	{name} · שליחה {letter}
+	Send level fader	פיידר עוצמת שליחה
+	{name} send level	עוצמת שליחה של {name}
