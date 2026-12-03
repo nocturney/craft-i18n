@@ -1759,3 +1759,9 @@
 	No audio input: {e}	אין כניסת שמע: {e}
 	The disk is too slow: this take has lost {lost} ms of input so far.	הכונן איטי מדי: טייק זה איבד עד כה {lost} מ״ש של קלט.
 	{name} loaded into the sampler	{name} נטען לדוגם
+	stop recording before changing the audio device	יש לעצור את ההקלטה לפני שינוי התקן השמע
+	Recording stopped: {cause} The take is kept up to there. {then}	ההקלטה נעצרה: {cause} הטייק נשמר עד נקודה זו. {then}
+	Playback stopped: {cause} {then}	ההשמעה נעצרה: {cause} {then}
+	Audio output: {cause} {then}	יציאת שמע: {cause} {then}
+	Recording stopped: {what} The take is kept up to there. {then}	ההקלטה נעצרה: {what} הטייק נשמר עד נקודה זו. {then}
+	Audio input: {what} {then}	כניסת שמע: {what} {then}
