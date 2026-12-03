@@ -1767,3 +1767,11 @@
 	Audio input: {what} {then}	כניסת שמע: {what} {then}
 	Starting Number	מספר התחלה
 	Number of Places	מספר ספרות
+	Output for {}	יציאה עבור {}
+	auto {}	אוטומציה: {}
+	Group for {}	קבוצה עבור {}
+	Input monitoring for {}	ניטור כניסה עבור {}
+	Record enable for {}	דריכה להקלטה עבור {}
+	Solo for {}	סולו עבור {}
+	Mute for {}	השתקה עבור {}
+	{} volume	עוצמת שמע של {}
