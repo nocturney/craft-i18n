@@ -1756,3 +1756,6 @@
 	{name} · Send {letter}	{name} · שליחה {letter}
 	Send level fader	פיידר עוצמת שליחה
 	{name} send level	עוצמת שליחה של {name}
+	No audio input: {e}	אין כניסת שמע: {e}
+	The disk is too slow: this take has lost {lost} ms of input so far.	הכונן איטי מדי: טייק זה איבד עד כה {lost} מ״ש של קלט.
+	{name} loaded into the sampler	{name} נטען לדוגם
