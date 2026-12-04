@@ -65,14 +65,14 @@
 	Pan Camera POI Tool	כלי הזזה לפי נקודת העניין של המצלמה
 	Dolly to Cursor Tool	כלי התקרבות עד הסמן
 	Dolly to Camera POI Tool	כלי התקרבות עד נקודת העניין של המצלמה
-	Gradient Editor	עורך מעברי צבע
+	Gradient Editor	עורך מעברי צבעים
 	Search project	חיפוש בפרויקט
 	(missing)	(חסר)
 	Notify	התראה
 	Log:	יומן:
 	Output To:	פלט אל:
 	Delete Preset	מחיקת תבנית
-	Pixel Aspect Ratio:	יחס ממדי פיקסל:
+	Pixel Aspect Ratio:	יחס גובה-רוחב של פיקסל:
 	Duration:	משך:
 	Background Color:	צבע רקע:
 	Motion Blur	טשטוש תנועה
@@ -104,7 +104,7 @@
 	Event	אירוע
 	Label:	תווית:
 	Time:	זמן:
-	A built-in preset has this name	לתבנית מובנית כבר יש שם זה
+	A built-in preset has this name	קיימת תבנית מובנית בשם זה
 	Adaptive Sample Limit:	מגבלת דגימה מסתגלת:
 	Advanced 3D	תלת-ממד מתקדם
 	Anchor:	עוגן:
@@ -137,10 +137,10 @@
 	Adjustment Layer	שכבת התאמה
 	All Keyframes	כל תמונות המפתח
 	Alpha Expansion:	הרחבת אלפא:
-	Anchor Point	נקודת עיגון
+	Anchor Point	נקודת עוגן
 	Append Bit Depth to File Name	הוספת עומק סיביות לשם הקובץ
 	Assign Profile	הקצאת פרופיל
-	Assume this frame rate	הנחת קצב פריימים זה
+	Assume this frame rate	שימוש בקצב פריימים זה
 	Attach Point	נקודת הצמדה
 	Audio Hardware	חומרת שמע
 	Audio Output Mapping	מיפוי פלט שמע
@@ -161,7 +161,7 @@
 	Depth of Field	עומק שדה
 	Disk Cache	מטמון כונן
 	Drag to create a guide	גרירה ליצירת קו עזר
-	Effect Controls	בקרי אפקטים
+	Effect Controls	פקדי אפקטים
 	Fast Draft	טיוטה מהירה
 	Fast Previews	תצוגות מקדימות מהירות
 	Fit to Comp	התאמה לקומפוזיציה
@@ -195,22 +195,22 @@
 	No layer selected	לא נבחרה שכבה
 	No unlocked layer selected	לא נבחרה שכבה שאינה נעולה
 	Send Layer Backward	העברת שכבה אחורה
-	Send Layer to Back	העברת שכבה לרקע
+	Send Layer to Back	העברת שכבה לתחתית סדר השכבות
 	Shape Layer	שכבת צורה
 	Split Layer	פיצול שכבה
-	Time-Reverse Layer	היפוך זמן שכבה
+	Time-Reverse Layer	היפוך כיוון הזמן של השכבה
 	Toggle Mask and Shape Path Visibility	הצגה/הסתרה של נתיבי מסכה וצורה
 	Add Marker	הוספת סמן
 	All Footage	כל חומרי הגלם
 	All Independently	כולם בנפרד
-	All Transform Properties	כל מאפייני השינוי
+	All Transform Properties	כל מאפייני הטרנספורמציה
 	All the Same	כולם זהים
 	Auto Bezier	בזייה אוטומטי
 	Auto-Orientation	כיוון אוטומטי
 	Continuous Bezier	בזייה רציף
-	Convert selected keyframes to Auto Bezier	המרת פריימי מפתח נבחרים לבזייה אוטומטי
-	Convert selected keyframes to Hold	המרת פריימי מפתח נבחרים להחזקה (Hold)
-	Convert selected keyframes to Linear	המרת פריימי מפתח נבחרים לליניארי
+	Convert selected keyframes to Auto Bezier	המרת תמונות המפתח שנבחרו לבזייה אוטומטי
+	Convert selected keyframes to Hold	המרת תמונות המפתח שנבחרו למצב השהיה (Hold)
+	Convert selected keyframes to Linear	המרת תמונות המפתח שנבחרו למצב ליניארי
 	Composition - Retain Layer Sizes	קומפוזיציה - שמירה על גדלי השכבות
 	Composition marker bin: drag a marker to the time ruler	סל סמני קומפוזיציה: יש לגרור סמן אל סרגל הזמן
 	Create Camera	יצירת מצלמה
@@ -219,7 +219,7 @@
 	Create Null and Camera	יצירת אובייקט ריק ומצלמה
 	Create Nulls From Paths	יצירת אובייקטים ריקים מנתיבים
 	Create Shadow Catcher, Camera and Light	יצירת לוכד צל, מצלמה ואור
-	Create Solid and Camera	יצירת שכבה אחידה ומצלמה
+	Create Solid and Camera	יצירת שכבת צבע אחיד ומצלמה
 	Create Split Layers Above Original Layer	יצירת שכבות מפוצלות מעל השכבה המקורית
 	Create Text and Camera	יצירת טקסט ומצלמה
 	Create a new Composition	יצירת קומפוזיציה חדשה
@@ -231,11 +231,11 @@
 	Extrapolate Motion	חיזוי תנועה קדימה
 	Face Tracking	מעקב פנים
 	Motion Path	נתיב תנועה
-	Motion Sketch	שרטוט תנועה
+	Motion Sketch	רישום תנועה
 	Motion Source:	מקור תנועה:
 	Motion Target:	יעד תנועה:
-	Motion Tracker Apply Options	אפשרויות החלת עוקב תנועה
-	Motion Tracker Options	אפשרויות עוקב תנועה
+	Motion Tracker Apply Options	אפשרויות החלת נתוני מעקב התנועה
+	Motion Tracker Options	אפשרויות מעקב תנועה
 	No Motion Path	ללא נתיב תנועה
 	Stabilize Motion	ייצוב תנועה
 	Stop Tracking	עצירת מעקב
@@ -249,7 +249,7 @@
 	Cycle Mask Colors	החלפת צבעי מסכות במחזוריות
 	Database and Cache Folder	תיקיית מסד נתונים ומטמון
 	Default 3D Renderer	מנוע עיבוד תלת-ממד כברירת מחדל
-	Default Figure Style	סגנון ספרות ברירת מחדל
+	Default Figure Style	סגנון ספרות כברירת מחדל
 	Default Output Folder	תיקיית פלט ברירת מחדל
 	Disable Video Output When in Background	השבתת פלט וידאו כשהתוכנה ברקע
 	Disk Cache Folder	תיקיית מטמון כונן
@@ -258,7 +258,7 @@
 	Enable Disk Cache	הפעלת מטמון כונן
 	Enable JavaScript Debugger	הפעלת מנפה שגיאות של JavaScript
 	Enable Video Preview Output	הפעלת פלט תצוגה מקדימה של וידאו
-	GPU Frames Rendered at Once	פריימי GPU המעובדים בו-זמנית
+	GPU Frames Rendered at Once	מספר הפריימים המעובדים בו-זמנית ב-GPU
 	Grids & Guides	רשתות וקווי עזר
 	HDR on SDR displays and outputs	HDR בצגים ובפלטים מסוג SDR
 	Hardware Accelerate Composition, Layer and Footage Panels	האצת חומרה לחלוניות קומפוזיציה, שכבה וחומר גלם
