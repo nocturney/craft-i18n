@@ -329,15 +329,15 @@
 	Select text to apply a condition	יש לבחור טקסט להחלת תנאי
 	Show / hide text with this condition	הצגה או הסתרה של טקסט עם תנאי זה
 	Split Note	פיצול הערה
-	Left-aligned tab	טאב מיושר לשמאל
-	Centered tab	טאב ממורכז
-	Right-aligned tab	טאב מיושר לימין
-	Tab aligned on a character	טאב מיושר לפי תו
+	Left-aligned tab	עצירת טאב מיושרת לשמאל
+	Centered tab	עצירת טאב ממורכזת
+	Right-aligned tab	עצירת טאב מיושרת לימין
+	Tab aligned on a character	עצירת טאב מיושרת לפי תו
 	Leader:	תו מילוי:
 	Align On:	יישור לפי:
 	Position panel above text frame	מיקום החלונית מעל מסגרת הטקסט
-	Delete Tab	מחיקת טאב
-	Repeat Tab	חזרה על טאב
+	Delete Tab	מחיקת עצירת טאב
+	Repeat Tab	שכפול עצירת טאב במרווחים קבועים
 	Reset Indents	איפוס כניסות
 	Select text or a text frame.	יש לבחור טקסט או מסגרת טקסט.
 	No data source	אין מקור נתונים
