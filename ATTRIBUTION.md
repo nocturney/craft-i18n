@@ -400,3 +400,7 @@ review and live RTL verification have not been recorded.
 ## DesignCraft: Hebrew document, page, table and style controls (existing catalog migration)
 
 Migrates 155 previously authored Hebrew rows from [DesignCraft #2670](https://github.com/storytold/designcraft/pull/2670) (head `8176a860ac0dd0fd5dfca40c6242fbccc8f0489f`, @nocturney, AI-assisted), retaining only exact key/value agreements with [DesignCraft #3006](https://github.com/storytold/designcraft/pull/3006) (head `b35df080d747d0f33fa76547063555478d36ae7c`, @hrb9). English keys corroborated in current German and Arabic source tables at `37fac22e965b72896f4c29f47a102c6c20dd2d45`. Shared catalog and pending shared proposals excluded. This is a migration, not new translations; independent native-speaker and live RTL review remain pending.
+
+## DesignCraft: Hebrew typography and paragraph controls (existing catalog migration)
+
+Migrates 41 Hebrew rows from [DesignCraft #3006](https://github.com/storytold/designcraft/pull/3006) (@hrb9, head 3666f253d356324cf0523bb2cd385209a4505d55); 29 verbatim, 12 terminology or clarity refinements with ChatGPT assistance. English keys corroborated in current German and Arabic source tables at 48f8430dcdd0738dc1355e66dfa9a7a8f7380830. Existing app and shared/pending shared rows excluded. New rows listed as Drafts; no independent native-speaker or live RTL review recorded. No other product localization consulted or copied.
