@@ -226,3 +226,20 @@
 	unused	לא בשימוש
 	Relink to Folder	קישור מחדש לתיקייה
 	Link status is unavailable.	מצב הקישור אינו זמין.
+	Packaged {count} files into {dir}	קבצים שנארזו בתיקייה {dir}: {count}
+	Colors and Inks	צבעים וסוגי דיו
+	Colors and Inks: {process} process, {spot} spot	צבעים וסוגי דיו: {process} צבעי פרוצס, {spot} צבעי ספוט
+	Create Printing Instructions	יצירת הוראות הדפסה
+	Embedded images: {embedded}	תמונות מוטמעות: {embedded}
+	Entire Publication	הפרסום כולו
+	Fonts: {used} in use, {missing} unavailable	גופנים: {used} בשימוש, {missing} לא זמינים
+	Include IDML	הכללת IDML
+	Include PDF (Print)	הכללת PDF (לדפוס)
+	Links and Images	קישורים ותמונות
+	PDF Preset:	ערכת הגדרות PDF:
+	Printing Instructions	הוראות הדפסה
+	Process Black	שחור פרוצס
+	Process Cyan	ציאן פרוצס
+	Process Magenta	מג׳נטה פרוצס
+	Process Yellow	צהוב פרוצס
+	Show Problems Only	הצגת בעיות בלבד

@@ -52,3 +52,20 @@
 	unused
 	Relink to Folder
 	Link status is unavailable.
+	Packaged {count} files into {dir}
+	Colors and Inks
+	Colors and Inks: {process} process, {spot} spot
+	Create Printing Instructions
+	Embedded images: {embedded}
+	Entire Publication
+	Fonts: {used} in use, {missing} unavailable
+	Include IDML
+	Include PDF (Print)
+	Links and Images
+	PDF Preset:
+	Printing Instructions
+	Process Black
+	Process Cyan
+	Process Magenta
+	Process Yellow
+	Show Problems Only
