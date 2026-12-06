@@ -360,12 +360,12 @@
 	Insert field	הוספת שדה
 	Pass csv, rows, or bytes from the control channel.	יש להעביר נתוני CSV, שורות או בתים דרך ערוץ הבקרה.
 	Conveyor	מסוע תוכן
-	Collect objects with the Content Collector (B); place them with the Content Placer.	יש לאסוף אובייקטים באמצעות כלי איסוף התוכן (B) ולמקם אותם באמצעות כלי מיקום התוכן.
+	Collect objects with the Content Collector (B); place them with the Content Placer.	יש לאסוף אובייקטים באמצעות כלי איסוף התוכן (B) ולהציב אותם באמצעות כלי הצבת התוכן.
 	New Library…	ספרייה חדשה…
 	No library open.	אין ספרייה פתוחה.
 	Add Selection	הוספת הפריטים שנבחרו
 	The library is empty. Select objects and Add Selection.	הספרייה ריקה. יש לבחור אובייקטים וללחוץ על הוספת הפריטים שנבחרו.
-	Place	מיקום
+	Place	הצבה
 	Hyperlink from the selected text or frames	היפר-קישור מהטקסט או מהמסגרות שנבחרו
 	No hyperlinks. Select text or a frame, type a URL and click New.	אין היפר-קישורים. יש לבחור טקסט או מסגרת, להקליד כתובת URL וללחוץ על חדש.
 	New Bookmark for This Page	סימנייה חדשה לעמוד זה

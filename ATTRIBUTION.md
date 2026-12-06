@@ -460,3 +460,7 @@ Six AI-assisted corrections to existing draft rows, consistent with the Hebrew W
 ## DesignCraft: Hebrew paragraph keep options
 
 Eight source-backed draft rows for paragraph pagination controls, from official DesignCraft 4a5e9218db501dd73e190808c2d6a20947680612, crates/ui-egui/src/dialogs/paragraph_forms.rs. Four labels reused verbatim from @hrb9 DesignCraft #3006 (6e59caeb39f3ae36bacc5d69fb32bd7515963ed2); three AI-assisted refinements and one new translation (Keep with Previous). Keep with Next sets how many lines are kept with the next paragraph, not the next lines; Keep with Previous keeps the paragraph with the preceding paragraph. Shared and pending shared rows excluded. Independent native-speaker and live RTL review pending.
+
+## DesignCraft: clarify object placement terminology
+
+Two AI-assisted refinements of existing draft rows. Official DesignCraft 4a5e9218db501dd73e190808c2d6a20947680612, crates/ui-egui/src/panels/library.rs, shows that Place inserts the chosen library object into the active document through library.place; the regression test checks the added item and undo. Hebrew distinguishes the placement action from a location and uses consistent wording for the Content Placer hint. No new keys or draft status changes. Independent native-speaker and live RTL review remain pending.
