@@ -192,3 +192,10 @@
 	Add Selection
 	The library is empty. Select objects and Add Selection.
 	Place
+	Hyperlink from the selected text or frames
+	No hyperlinks. Select text or a frame, type a URL and click New.
+	New Bookmark for This Page
+	No bookmarks. They become the PDF outline.
+	New Article from Selection
+	No articles: exports follow page order.
+	Include when exporting

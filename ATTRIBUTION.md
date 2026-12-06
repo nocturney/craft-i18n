@@ -448,3 +448,7 @@ Migrates 19 Hebrew labels from [DesignCraft #3006](https://github.com/storytold/
 ## DesignCraft: Hebrew object library and content conveyor controls
 
 Migrates seven Hebrew labels from [DesignCraft #3006](https://github.com/storytold/designcraft/pull/3006) (@hrb9, head 6e59caeb39f3ae36bacc5d69fb32bd7515963ed2), four verbatim and three AI-assisted wording refinements. Exact callsites checked in official DesignCraft b5b5019509f6078e40a7c873d24c96151137ebf6, crates/ui-egui/src/panels/library.rs. The empty-library hint uses the same label as the Add Selection button. Shared and pending shared keys excluded. Drafts pending independent native-speaker and live RTL review. No other product localization consulted or copied.
+
+## DesignCraft: Hebrew hyperlink, bookmark and article panels
+
+Migrates seven Hebrew labels from [DesignCraft #3006](https://github.com/storytold/designcraft/pull/3006) (@hrb9, head 6e59caeb39f3ae36bacc5d69fb32bd7515963ed2), four verbatim and three AI-assisted refinements. The official DesignCraft source b5b5019509f6078e40a7c873d24c96151137ebf6, crates/ui-egui/src/panels/interactive.rs, establishes that PDF outline refers to the bookmark tree and articles are created from selected objects. Shared and pending shared keys excluded. Drafts pending independent native-speaker and live RTL review. No other product localization consulted or copied.

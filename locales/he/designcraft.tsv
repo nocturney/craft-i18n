@@ -366,3 +366,10 @@
 	Add Selection	הוספת הפריטים שנבחרו
 	The library is empty. Select objects and Add Selection.	הספרייה ריקה. יש לבחור אובייקטים וללחוץ על הוספת הפריטים שנבחרו.
 	Place	מיקום
+	Hyperlink from the selected text or frames	היפר-קישור מהטקסט או מהמסגרות שנבחרו
+	No hyperlinks. Select text or a frame, type a URL and click New.	אין היפר-קישורים. יש לבחור טקסט או מסגרת, להקליד כתובת URL וללחוץ על חדש.
+	New Bookmark for This Page	סימנייה חדשה לעמוד זה
+	No bookmarks. They become the PDF outline.	אין סימניות. הסימניות יופיעו בעץ הסימניות בקובץ PDF.
+	New Article from Selection	מאמר חדש מהאובייקטים שנבחרו
+	No articles: exports follow page order.	אין מאמרים: הייצוא יתבצע לפי סדר העמודים.
+	Include when exporting	הכללה בעת ייצוא
