@@ -1725,8 +1725,8 @@
 	Follow Main Time Scale	התאמה לסולם הזמן הראשי
 	Imported {name}	הייבוא הושלם: {name}
 	Importing {name}{more}	מייבא: {name}{more}
-	media offline: {why}	מדיה לא מקוונת: {why}
-	media offline: {e}	מדיה לא מקוונת: {e}
+	media offline: {why}	המדיה אינה זמינה: {why}
+	media offline: {e}	המדיה אינה זמינה: {e}
 	Cannot record: {err}	לא ניתן להקליט: {err}
 	Cannot record: no MIDI input device is connected (Setup > Playback Engine lists them)	לא ניתן להקליט: לא מחובר התקן קלט MIDI (הגדרות > מנוע ניגון מציג אותם)
 	Cannot record: the audio engine has not finished the previous record pass yet (is the audio device running?)	לא ניתן להקליט: מנוע השמע טרם סיים את מעבר ההקלטה הקודם (האם התקן השמע פועל?)
@@ -1740,7 +1740,7 @@
 	Track kind	סוג רצועה
 	Timebase	בסיס זמן
 	Remove this row	הסרת שורה זו
-	Identify beat bars	תיבות לזיהוי קצב
+	Identify beat bars	מספר התיבות לזיהוי קצב
 	Start tempo (BPM)	קצב התחלה (BPM)
 	End tempo (BPM)	קצב סיום (BPM)
 	Meter numerator	מונה המשקל
