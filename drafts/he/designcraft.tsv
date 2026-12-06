@@ -128,3 +128,14 @@
 	Search: character or U+code
 	Recently Used
 	{count} glyphs — click to insert at the text cursor
+	Select; drag to move the selection to another layer
+	Move Selection Here
+	Active Layer
+	Merge into Active Layer
+	Delete Unused Layers
+	Create New Layer
+	Layer Options for "{name}"…
+	Duplicate Layer "{name}"
+	Lock Others
+	Show All Layers
+	Unlock All Layers

@@ -428,3 +428,7 @@ Migrates two unchanged Hebrew labels from [DesignCraft #3006](https://github.com
 ## DesignCraft: Hebrew glyph panel controls (existing catalog migration)
 
 Migrates four Hebrew labels from [DesignCraft #3006](https://github.com/storytold/designcraft/pull/3006) (@hrb9, head 6e59caeb39f3ae36bacc5d69fb32bd7515963ed2); two verbatim and two AI-assisted refinements for Unicode search and the glyph count/insertion hint. The count wording works for zero, one and multiple glyphs without changing the placeholder. Exact source callsites verified in official DesignCraft e02e95cba94c12a172b79f175b1a0e6d655848f3, crates/ui-egui/src/panels/glyphs.rs. Shared Insert and pending shared Glyphs excluded. Drafts pending independent native-speaker and live RTL review. No other product localization consulted or copied.
+
+## DesignCraft: Hebrew Layers panel controls
+
+Adds 11 source-backed Hebrew labels for the layer selection, context menu and footer controls, checked in official DesignCraft be6a20731e3a3dc825e795c1652bbc02f099c2e2, crates/ui-egui/src/panels/layers.rs. From @hrb9 DesignCraft #3006 (6e59caeb39f3ae36bacc5d69fb32bd7515963ed2): 6 verbatim and 4 AI-assisted refinements; 1 new AI-assisted translations from English. Shared and pending shared keys excluded. Drafts pending independent native-speaker and live RTL review. No other product localization consulted or copied.

@@ -302,3 +302,14 @@
 	Search: character or U+code	חיפוש לפי תו או קוד U+
 	Recently Used	בשימוש לאחרונה
 	{count} glyphs — click to insert at the text cursor	גליפים בתצוגה: {count} — לחיצה להוספה במיקום סמן הטקסט
+	Select; drag to move the selection to another layer	בחירה; גרירה להעברת הפריטים שנבחרו לשכבה אחרת
+	Move Selection Here	העברת הבחירה לכאן
+	Active Layer	שכבה פעילה
+	Merge into Active Layer	מיזוג לשכבה הפעילה
+	Delete Unused Layers	מחיקת שכבות שאינן בשימוש
+	Create New Layer	יצירת שכבה חדשה
+	Layer Options for "{name}"…	אפשרויות השכבה "{name}"…
+	Duplicate Layer "{name}"	שכפול השכבה "{name}"
+	Lock Others	נעילת יתר השכבות
+	Show All Layers	הצגת כל השכבות
+	Unlock All Layers	ביטול נעילת כל השכבות
