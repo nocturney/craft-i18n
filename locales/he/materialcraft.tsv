@@ -79,7 +79,7 @@
 	Delete input	מחיקת קלט
 	Delete preset	מחיקת הגדרה קבועה מראש
 	Delete selection	מחיקת הבחירה
-	Displacement scale	קנה מידה של היסט
+	Displacement scale	מקדם הסטת פני השטח
 	Distribute horizontally	פיזור אופקי
 	Distribute vertically	פיזור אנכי
 	Documentation	תיעוד
@@ -103,12 +103,12 @@
 	Exposed parameters	פרמטרים חשופים
 	File names	שמות קבצים
 	Filters	מסננים
-	Float	מספר עשרוני
-	Float2	וקטור עשרוני 2
-	Float3	וקטור עשרוני 3
-	Float4	וקטור עשרוני 4
+	Float	מספר בנקודה צפה
+	Float2	וקטור נקודה צפה (2 רכיבים)
+	Float3	וקטור נקודה צפה (3 רכיבים)
+	Float4	וקטור נקודה צפה (4 רכיבים)
 	Format	פורמט קובץ
-	Frame all	הצגת הכול במסגרת
+	Frame all	התאמת התצוגה לכל הצמתים
 	Frame all (F)	התאמת התצוגה לכל הצמתים (F)
 	From graph	מהגרף
 	Full size	גודל מלא
@@ -391,9 +391,9 @@
 	To Float	המרה למספר נקודה צפה
 	To Integer	המרה למספר שלם
 	Vector	וקטור
-	Vector Float2	וקטור עשרוני 2
-	Vector Float3	וקטור עשרוני 3
-	Vector Float4	וקטור עשרוני 4
+	Vector Float2	וקטור נקודה צפה (2 רכיבים)
+	Vector Float3	וקטור נקודה צפה (3 רכיבים)
+	Vector Float4	וקטור נקודה צפה (4 רכיבים)
 	9 spp	9 דגימות לפיקסל
 	Angle above the horizon	זווית מעל האופק
 	Angle around the scene	זווית סביב הסצנה

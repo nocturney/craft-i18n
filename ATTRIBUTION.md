@@ -458,3 +458,7 @@ Reference sources: [Microsoft comparison operators](https://support.microsoft.co
 Contextual limitation: the `Tangent` key remains `טנגנס / משיק` because MaterialCraft reuses the same English key for both the mathematical `tan` function and the mesh tangent field. One shared catalog value cannot be fully context-specific; resolving this requires context-specific source keys upstream, not a migration-only translation edit.
 
 Scope preserved: to keep the previously reviewed 344 rows byte-for-byte unchanged, this pass did not revise legacy entries such as Displacement scale or the existing Float / Float2 / Float3 / Float4 rows. The new Vector Float2/3/4 entries were aligned with those existing type labels.
+
+## MaterialCraft: legacy technical terminology corrections (PR #495)
+
+Nine existing values refined with ChatGPT assistance, independently from the English source: Float and six Float/Vector Float component labels use floating-point terminology rather than decimal notation; Displacement scale names the surface-displacement multiplier; Frame all fits all graph nodes rather than creating a frame. Source: storytold/materialcraft at `5713239e4ccdb86cf21529fd844f1fd7b810c645`, crates/core/src/value.rs, crates/ui-egui/src/export/material_tab.rs, crates/ui-egui/src/pattern/context_menu.rs and the official Arabic key inventory (English keys only). All 527 keys, other Hebrew values and prior attribution preserved. Nine revised values listed as drafts pending independent Hebrew review. No runtime or installed RTL review.
