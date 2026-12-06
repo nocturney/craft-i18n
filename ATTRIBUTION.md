@@ -424,3 +424,7 @@ Migrates 28 Hebrew rows from [DesignCraft #3006](https://github.com/storytold/de
 ## DesignCraft: Hebrew separations preview controls
 
 Migrates two unchanged Hebrew labels from [DesignCraft #3006](https://github.com/storytold/designcraft/pull/3006) (@hrb9, head 6e59caeb39f3ae36bacc5d69fb32bd7515963ed2) and adds six AI-assisted Hebrew translations from the English source in official DesignCraft e02e95cba94c12a172b79f175b1a0e6d655848f3, crates/ui-egui/src/panels/separations.rs. Existing app, shared and pending shared keys excluded. Drafts pending independent native-speaker and live RTL review. No other product localization consulted or copied.
+
+## DesignCraft: Hebrew glyph panel controls (existing catalog migration)
+
+Migrates four Hebrew labels from [DesignCraft #3006](https://github.com/storytold/designcraft/pull/3006) (@hrb9, head 6e59caeb39f3ae36bacc5d69fb32bd7515963ed2); two verbatim and two AI-assisted refinements for Unicode search and the glyph count/insertion hint. The count wording works for zero, one and multiple glyphs without changing the placeholder. Exact source callsites verified in official DesignCraft e02e95cba94c12a172b79f175b1a0e6d655848f3, crates/ui-egui/src/panels/glyphs.rs. Shared Insert and pending shared Glyphs excluded. Drafts pending independent native-speaker and live RTL review. No other product localization consulted or copied.
