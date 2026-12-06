@@ -340,3 +340,22 @@
 	Repeat Tab	חזרה על טאב
 	Reset Indents	איפוס כניסות
 	Select text or a text frame.	יש לבחור טקסט או מסגרת טקסט.
+	No data source	אין מקור נתונים
+	Select Data Source…	בחירת מקור נתונים…
+	Record	רשומה
+	Merge options	אפשרויות מיזוג
+	All records	כל הרשומות
+	One record	רשומה אחת
+	Records per page	רשומות לעמוד
+	Single record	רשומה יחידה
+	Multiple records	רשומות מרובות
+	Column spacing	מרווח בין עמודות
+	Row spacing	מרווח בין שורות
+	Fit proportionally	התאמה תוך שמירה על יחס הממדים
+	Fill proportionally	מילוי תוך שמירה על יחס הממדים
+	Fit content to frame	התאמת תוכן למסגרת
+	Center in frame	מרכוז במסגרת
+	Link images	קישור תמונות
+	Bind to frame	שיוך למסגרת
+	Insert field	הוספת שדה
+	Pass csv, rows, or bytes from the control channel.	יש להעביר נתוני CSV, שורות או בתים דרך ערוץ הבקרה.

@@ -440,3 +440,7 @@ Adds 16 source-backed Hebrew labels: 11 verbatim from [DesignCraft #3006](https:
 ## DesignCraft: Hebrew tab stop panel controls
 
 Migrates 11 Hebrew labels from [DesignCraft #3006](https://github.com/storytold/designcraft/pull/3006) (@hrb9, head 6e59caeb39f3ae36bacc5d69fb32bd7515963ed2); ten verbatim and one AI-assisted refinement for the leader (repeated fill character), based on official DesignCraft 58aadea52b8bdef5a4210dd139354fbe34e84a24, crates/ui-egui/src/panels/tabs.rs. Shared and pending shared keys excluded; unchanged X: left to the English fallback. Drafts pending independent native-speaker and live RTL review. No other product localization consulted or copied.
+
+## DesignCraft: Hebrew data merge controls (existing catalog migration)
+
+Migrates 19 Hebrew labels from [DesignCraft #3006](https://github.com/storytold/designcraft/pull/3006) (@hrb9, head 6e59caeb39f3ae36bacc5d69fb32bd7515963ed2); 11 verbatim and eight AI-assisted wording refinements. Exact English keys checked against official DesignCraft 58aadea52b8bdef5a4210dd139354fbe34e84a24, crates/ui-egui/src/panels/datamerge.rs. Image fitting refers to preserving aspect ratio; spacing follows existing Hebrew catalogs. Shared and pending shared rows excluded. Drafts pending independent native-speaker and live RTL review. No other product localization consulted or copied.
