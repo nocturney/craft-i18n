@@ -978,3 +978,37 @@
 	This build of LightCraft can't run AI models.	גרסה זו של LightCraft אינה יכולה להפעיל מודלי AI.
 	Removes colour fringes of every hue with a trained model. Install one first, in Settings under AI Defringe.	הסרת שוליים צבעוניים בכל גוון בעזרת מודל מאומן. תחילה יש להתקין מודל בהגדרות, תחת הסרת שוליים צבעוניים באמצעות AI.
 	Removes colour fringes of every hue (purple, blue, green) with the installed defringe model, leaving real colours alone. The correction is made once in the background and kept; switching it off and on, or changing Amount, is instant.	הסרת שוליים צבעוניים בכל גוון (סגול, כחול, ירוק) בעזרת המודל המותקן, בלי לשנות את הצבעים האמיתיים. התיקון מתבצע פעם אחת ברקע ונשמר; הכיבוי וההפעלה מחדש או שינוי העוצמה מתבצעים מייד.
+	AI Denoise	הפחתת רעש באמצעות AI
+	Automatic uses the graphics card where it is faster than the processor: both are timed on this computer the first time a photo is made.	במצב אוטומטי נעשה שימוש בכרטיס המסך אם הוא מהיר מהמעבד. בעת עיבוד תמונה בפעם הראשונה נמדד זמן העיבוד של שניהם במחשב זה.
+	Built-in	מובנה
+	Cache	מטמון
+	Checking and installing the model…	בדיקת המודל והתקנתו…
+	Clear cache	ניקוי מטמון
+	Downloaded and checked. Installing…	ההורדה הושלמה ונבדקה. התקנה…
+	Graphics card	כרטיס מסך
+	I have read these terms and accept them for my own use	קראתי את התנאים האלה, והם מקובלים עליי לצורך השימוש האישי שלי
+	Install from file…	התקנה מקובץ…
+	Its denoised picture is not made yet, and pictures are not made on their own (Settings, AI Denoise).	טרם נוצרה גרסה של התמונה לאחר הפחתת רעש. יצירה אוטומטית של גרסאות כאלה אינה מופעלת (הגדרות, הפחתת רעש באמצעות AI).
+	LightCraft does not know this model, so it assumed:	LightCraft אינו מכיר מודל זה, ולכן הניח:
+	Limit	מגבלה
+	Make it now	יצירה עכשיו
+	Make the denoised picture of the photos I am looking at	יצירה אוטומטית של גרסאות לאחר הפחתת רעש לתמונות המוצגות כעת
+	Next up for AI Denoise…	הבאה בתור להפחתת רעש באמצעות AI…
+	Nothing is fetched until you accept. The model is kept on this computer only; LightCraft never uploads or shares it.	לא תתבצע הורדה עד לאישור התנאים. המודל נשמר במחשב זה בלבד; LightCraft לעולם אינו מעלה אותו או משתף אותו.
+	Only photos whose AI Denoise amount is above 0 are made. Exports always make theirs if it is missing.	גרסאות לאחר הפחתת רעש נוצרות רק לתמונות שבהן עוצמת הפחתת הרעש באמצעות AI גדולה מ־0. בעת ייצוא תיווצר גרסה כזו אם היא עדיין חסרה.
+	Open page	פתיחת דף
+	Open the model's page	פתיחת דף המודל
+	Opens the model's own page in your browser, to read about it or get the file yourself.	פתיחת הדף של המודל בדפדפן, כדי לקרוא עליו או להשיג את הקובץ באופן עצמאי.
+	Processor	מעבד
+	Starting…	מתחיל…
+	Tested and works on this computer	נבדק ועובד במחשב זה
+	The graphics card is set up when the next photo is made.	כרטיס המסך יוגדר בעת יצירת התמונה הבאה.
+	The model is kept on this computer only. LightCraft never uploads or shares it.	המודל נשמר במחשב זה בלבד. LightCraft לעולם אינו מעלה או משתף אותו.
+	The processor does the work.	המעבד מבצע את העבודה.
+	There is no model file to install	אין קובץ מודל להתקנה
+	Tick the box to accept the model's terms first	יש לסמן תחילה את התיבה כדי לאשר את תנאי המודל
+	Waiting to start…	המתנה להתחלה…
+	Works on raw files from cameras with a standard (Bayer) sensor. Other files keep their normal noise reduction.	פועל על קובצי RAW ממצלמות בעלות חיישן רגיל (Bayer). בקבצים אחרים נשמרת הפחתת הרעש הרגילה.
+	installed	מותקן
+	the graphics card	כרטיס המסך
+	the graphics card is not used	כרטיס המסך אינו בשימוש
