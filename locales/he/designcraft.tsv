@@ -262,3 +262,31 @@
 	+ Add Version	+ הוספת גרסה
 	Choose at least one layout.	יש לבחור פריסה אחת לפחות.
 	Printer's Marks	סימני דפוס
+	Swatch Options	אפשרויות דוגמית צבע
+	Swatch Options…	אפשרויות דוגמית צבע…
+	Swatch Name:	שם דוגמית צבע:
+	Name with Color Value	שם לפי ערך הצבע
+	Color Type:	סוג צבע:
+	Process	צבע פרוצס
+	Spot	צבע ספוט
+	Color Mode:	מצב צבע:
+	Base Color:	צבע בסיס:
+	Tint:	גוון:
+	Edit the gradient's stops in the Gradient panel.	ניתן לערוך את נקודות מעבר הצבע בחלונית מעבר הצבע.
+	This swatch can't be edited.	לא ניתן לערוך דוגמית צבע זו.
+	All Spots to Process	המרת כל צבעי הספוט לצבעי פרוצס
+	No spot inks	אין סוגי דיו של צבעי ספוט
+	Ink Manager	מנהל סוגי הדיו
+	Load Swatches…	טעינת דוגמיות צבע…
+	Save Swatches for Exchange…	שמירת דוגמיות צבע לשיתוף…
+	Apply to Stroke	החלה על קו מתאר
+	Delete Swatch	מחיקת דוגמית צבע
+	Move to Color Group	העברה לקבוצת צבעים
+	New Color Group	קבוצת צבעים חדשה
+	New Color Group with Swatch	קבוצת צבעים חדשה עם דוגמית צבע
+	Ungroup Color Group	פירוק קבוצת צבעים
+	Color Group Options	אפשרויות קבוצת צבעים
+	Color Group Options…	אפשרויות קבוצת צבעים…
+	New Swatch	דוגמית צבע חדשה
+	Reverse the gradient	היפוך מעבר הצבע
+	Stop Color:	צבע נקודת מעבר:
