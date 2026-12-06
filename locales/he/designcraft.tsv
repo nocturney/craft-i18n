@@ -381,3 +381,12 @@
 	In Next Column	בטור הבא
 	In Next Frame	במסגרת הבאה
 	On Next Odd Page	בעמוד האי־זוגי הבא
+paragraphLayout	Single Column	טור יחיד
+paragraphLayout	Span Columns	פריסה לרוחב טורים
+paragraphLayout	Split Column	פיצול טור
+	Space Before Span:	רווח לפני פריסה לרוחב טורים:
+	Space After Span:	רווח אחרי פריסה לרוחב טורים:
+	Space Before Split:	רווח לפני פיצול:
+	Space After Split:	רווח אחרי פיצול:
+	Inside Gutter:	מרווח פנימי בין טורים:
+	Outside Gutter:	מרווח חיצוני:

@@ -207,3 +207,12 @@
 	In Next Column
 	In Next Frame
 	On Next Odd Page
+paragraphLayout	Single Column
+paragraphLayout	Span Columns
+paragraphLayout	Split Column
+	Space Before Span:
+	Space After Span:
+	Space Before Split:
+	Space After Split:
+	Inside Gutter:
+	Outside Gutter:

@@ -464,3 +464,7 @@ Eight source-backed draft rows for paragraph pagination controls, from official 
 ## DesignCraft: clarify object placement terminology
 
 Two AI-assisted refinements of existing draft rows. Official DesignCraft 4a5e9218db501dd73e190808c2d6a20947680612, crates/ui-egui/src/panels/library.rs, shows that Place inserts the chosen library object into the active document through library.place; the regression test checks the added item and undo. Hebrew distinguishes the placement action from a location and uses consistent wording for the Content Placer hint. No new keys or draft status changes. Independent native-speaker and live RTL review remain pending.
+
+## DesignCraft: Hebrew paragraph column span and split options
+
+Nine source-backed draft rows migrated from [DesignCraft #3006](https://github.com/storytold/designcraft/pull/3006) (@hrb9, head 6e59caeb39f3ae36bacc5d69fb32bd7515963ed2): eight existing translations and one AI-assisted refinement (Outside Gutter, distinct from the spacing between the split columns). Official DesignCraft 4a5e9218db501dd73e190808c2d6a20947680612, crates/ui-egui/src/dialogs/paragraph_forms.rs, uses the paragraphLayout context for the three layout choices and context-free spacing labels. Shared and pending shared keys excluded. Independent native-speaker and live RTL review pending. No other product localization consulted or copied.
