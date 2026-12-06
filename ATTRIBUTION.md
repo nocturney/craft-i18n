@@ -444,3 +444,7 @@ Migrates 11 Hebrew labels from [DesignCraft #3006](https://github.com/storytold/
 ## DesignCraft: Hebrew data merge controls (existing catalog migration)
 
 Migrates 19 Hebrew labels from [DesignCraft #3006](https://github.com/storytold/designcraft/pull/3006) (@hrb9, head 6e59caeb39f3ae36bacc5d69fb32bd7515963ed2); 11 verbatim and eight AI-assisted wording refinements. Exact English keys checked against official DesignCraft 58aadea52b8bdef5a4210dd139354fbe34e84a24, crates/ui-egui/src/panels/datamerge.rs. Image fitting refers to preserving aspect ratio; spacing follows existing Hebrew catalogs. Shared and pending shared rows excluded. Drafts pending independent native-speaker and live RTL review. No other product localization consulted or copied.
+
+## DesignCraft: Hebrew object library and content conveyor controls
+
+Migrates seven Hebrew labels from [DesignCraft #3006](https://github.com/storytold/designcraft/pull/3006) (@hrb9, head 6e59caeb39f3ae36bacc5d69fb32bd7515963ed2), four verbatim and three AI-assisted wording refinements. Exact callsites checked in official DesignCraft b5b5019509f6078e40a7c873d24c96151137ebf6, crates/ui-egui/src/panels/library.rs. The empty-library hint uses the same label as the Add Selection button. Shared and pending shared keys excluded. Drafts pending independent native-speaker and live RTL review. No other product localization consulted or copied.

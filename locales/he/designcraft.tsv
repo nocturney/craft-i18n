@@ -359,3 +359,10 @@
 	Bind to frame	שיוך למסגרת
 	Insert field	הוספת שדה
 	Pass csv, rows, or bytes from the control channel.	יש להעביר נתוני CSV, שורות או בתים דרך ערוץ הבקרה.
+	Conveyor	מסוע תוכן
+	Collect objects with the Content Collector (B); place them with the Content Placer.	יש לאסוף אובייקטים באמצעות כלי איסוף התוכן (B) ולמקם אותם באמצעות כלי מיקום התוכן.
+	New Library…	ספרייה חדשה…
+	No library open.	אין ספרייה פתוחה.
+	Add Selection	הוספת הפריטים שנבחרו
+	The library is empty. Select objects and Add Selection.	הספרייה ריקה. יש לבחור אובייקטים וללחוץ על הוספת הפריטים שנבחרו.
+	Place	מיקום
