@@ -419,7 +419,7 @@ Migrates 19 Hebrew rows from [DesignCraft #3006](https://github.com/storytold/de
 
 ## DesignCraft: Hebrew swatches and ink controls (existing catalog migration)
 
-Migrates 28 Hebrew rows from [DesignCraft #3006](https://github.com/storytold/designcraft/pull/3006) (@hrb9, head 6e59caeb39f3ae36bacc5d69fb32bd7515963ed2); 21 verbatim, 7 AI-assisted wording refinements. Exact English keys verified in official DesignCraft e02e95cba94c12a172b79f175b1a0e6d655848f3, crates/ui-egui/src/panels/swatches.rs and dialogs/color_forms.rs. Shared and pending shared rows excluded. Drafts pending independent native-speaker and live RTL review. No other product localization consulted or copied.
+Migrates 28 Hebrew rows from [DesignCraft #3006](https://github.com/storytold/designcraft/pull/3006) (@hrb9, head 6e59caeb39f3ae36bacc5d69fb32bd7515963ed2); 21 verbatim, 7 AI-assisted wording refinements. Exact English keys verified in official DesignCraft e02e95cba94c12a172b79f175b1a0e6d655848f3, crates/ui-egui/src/panels/swatches.rs and dialogs/color_forms.rs. Tint: wording corrected with ChatGPT assistance from the source 0–100 percent slider, rather than a hue label. Shared and pending shared rows excluded. Drafts pending independent native-speaker and live RTL review. No other product localization consulted or copied.
 
 ## DesignCraft: Hebrew separations preview controls
 
