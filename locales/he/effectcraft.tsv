@@ -911,7 +911,7 @@ window.panel	Effects & Presets	אפקטים ותבניות
 	Keyboard Shortcuts...	קיצורי מקלדת...
 	Keyframe Assistant	עוזר תמונות מפתח
 	Keyframe Interpolation...	אינטרפולציית תמונות מפתח...
-	Keyframe Rate:	קצב פריימי מפתח:
+	Keyframe Rate:	קצב תמונות מפתח:
 	Keyframe Velocity...	מהירות תמונות מפתח...
 	Keyframes	תמונות מפתח
 	Keying	חיתוך צבע
@@ -1063,7 +1063,7 @@ window.panel	Effects & Presets	אפקטים ותבניות
 	Multiple Compositions	מספר קומפוזיציות
 	Multiple Files...	מספר קבצים...
 	Multiply	הכפלה
-	Mute Keyframes	השתקת פריימי מפתח
+	Mute Keyframes	השתקת תמונות מפתח
 	My Custom RGB	ה-RGB המותאם שלי
 	My Custom RGB...	ה-RGB המותאם שלי...
 	NAME	שם
@@ -1092,7 +1092,7 @@ window.panel	Effects & Presets	אפקטים ותבניות
 	No effects. Drag one from Effects & Presets.	אין אפקטים. ניתן לגרור אפקט מ־'אפקטים ותבניות'.
 	No matching effects or presets	לא נמצאו אפקטים או תבניות תואמים
 	No model credits were built into this copy.	קרדיטים של מודלים לא נכללו בעותק זה.
-	No More Than (Keyframes)	לא יותר מ- (תמונות מפתח)
+	No More Than (Keyframes)	לכל היותר (תמונות מפתח)
 	No More Than (Seconds)	לא יותר מ- (שניות)
 	No Output Simulation	ללא הדמיית פלט
 	No recent files match the filter	אין קבצים אחרונים התואמים לסינון
@@ -1186,7 +1186,7 @@ layer.newNull	Null Object	אובייקט Null
 	Paint Beads	טיפות צבע
 	Paint Bucket	דלי צבע
 	Palette Map	מיפוי פלטת צבע
-	Pan Behind (Anchor Point) Tool	כלי הזזת נקודת עיגון
+	Pan Behind (Anchor Point) Tool	כלי הזזת נקודת עוגן
 	Pan Under Cursor Tool	כלי הזזה מתחת לסמן
 	Panel Background Color	צבע רקע של החלונית
 	Panels are always drawn by the GPU (wgpu).	החלוניות מצוירות תמיד על ידי המעבד הגרפי (wgpu).
@@ -1209,7 +1209,7 @@ layer.newNull	Null Object	אובייקט Null
 	Photoshop Layers...	שכבות Photoshop...
 	Pin Light	אור נקודתי
 	Pink	ורוד
-	Pixel Aspect Ratio	יחס ממדי פיקסל
+	Pixel Aspect Ratio	יחס גובה-רוחב של פיקסל
 	Pixel Motion	תנועת פיקסלים
 	Pixel Motion Blur	טשטוש תנועת פיקסלים
 	Pixel Scatter	פיזור פיקסלים
@@ -1515,7 +1515,7 @@ window.panel	Render Queue	תור העיבוד
 	Show Rulers	הצגת סרגלים
 	Show Snapshot (hold)	הצגת תמונת מצב (החזקה)
 	Show Tool Tips	הצגת תיאורי כלים (Tooltips)
-	Show Transform Box when multiple keys are selected	הצגת תיבת שינוי כשנבחרים מספר פריימי מפתח
+	Show Transform Box when multiple keys are selected	הצגת תיבת טרנספורמציה כשנבחרות כמה תמונות מפתח
 	Show:	הצגה:
 	Shutter Angle	זווית תריס
 	Shutter Phase	מופע תריס
@@ -1730,7 +1730,7 @@ menu	Track Matte	מסכת מעקב
 	Unlink {}	ביטול קישור של {}
 	Unlock All Layers	ביטול נעילת כל השכבות
 	Unlock All Masks	ביטול נעילת כל המסכות
-	Unmute Keyframes	ביטול השתקת פריימי מפתח
+	Unmute Keyframes	ביטול השתקת תמונות מפתח
 	Unsharp Mask	מסכת חידוד (Unsharp Mask)
 	Update check is not supported in the web browser.	בדיקת עדכונים אינה נתמכת בדפדפן.
 	Update Markers From Source	עדכון סמנים מהמקור
