@@ -404,3 +404,7 @@ Migrates 155 previously authored Hebrew rows from [DesignCraft #2670](https://gi
 ## DesignCraft: Hebrew typography and paragraph controls (existing catalog migration)
 
 Migrates 41 Hebrew rows from [DesignCraft #3006](https://github.com/storytold/designcraft/pull/3006) (@hrb9, head 3666f253d356324cf0523bb2cd385209a4505d55); 29 verbatim, 12 terminology or clarity refinements with ChatGPT assistance. English keys corroborated in current German and Arabic source tables at 48f8430dcdd0738dc1355e66dfa9a7a8f7380830. Existing app and shared/pending shared rows excluded. New rows listed as Drafts; no independent native-speaker or live RTL review recorded. No other product localization consulted or copied.
+
+## DesignCraft: Hebrew Links panel controls (existing catalog migration)
+
+Migrates 12 Hebrew rows from [DesignCraft #3006](https://github.com/storytold/designcraft/pull/3006) (@hrb9, head 3666f253d356324cf0523bb2cd385209a4505d55); seven verbatim and five AI-assisted wording refinements for linked text flows, relinking and placed graphics. Exact English keys verified in the current official source at b216db5047b0161b4a3ab6830048fd4532af1727 (crates/ui-egui/src/panels/properties/links.rs) and prior German inventory. Existing app and shared/pending shared rows excluded. Rows are Drafts; independent native-speaker and live RTL review remain pending. No other product localization consulted or copied.
