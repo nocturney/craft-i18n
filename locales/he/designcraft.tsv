@@ -313,3 +313,19 @@
 	Lock Others	נעילת יתר השכבות
 	Show All Layers	הצגת כל השכבות
 	Unlock All Layers	ביטול נעילת כל השכבות
+	Conditional Text	טקסט מותנה
+	Convert to Text	המרה לטקסט
+	Delete Condition	מחיקת תנאי
+	New Note at Cursor	הערה חדשה במיקום הסמן
+	New condition name	שם תנאי חדש
+	No conditions. Create one, then select text and click it to apply.	אין תנאים. יש ליצור תנאי, לבחור טקסט וללחוץ על התנאי כדי להחיל אותו.
+	No notes in this document.	אין הערות במסמך זה.
+	Note	הערה
+	Note text	טקסט הערה
+	Notes	הערות
+	Optical Margin Alignment	יישור שוליים אופטי
+	Optical Margin Size	גודל גופן ליישור שוליים אופטי
+	Remove Conditions from Selection	הסרת תנאים מהטקסט הנבחר
+	Select text to apply a condition	יש לבחור טקסט להחלת תנאי
+	Show / hide text with this condition	הצגה או הסתרה של טקסט עם תנאי זה
+	Split Note	פיצול הערה

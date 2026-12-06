@@ -432,3 +432,7 @@ Migrates four Hebrew labels from [DesignCraft #3006](https://github.com/storytol
 ## DesignCraft: Hebrew Layers panel controls
 
 Adds 11 source-backed Hebrew labels for the layer selection, context menu and footer controls, checked in official DesignCraft be6a20731e3a3dc825e795c1652bbc02f099c2e2, crates/ui-egui/src/panels/layers.rs. From @hrb9 DesignCraft #3006 (6e59caeb39f3ae36bacc5d69fb32bd7515963ed2): 6 verbatim and 4 AI-assisted refinements; 1 new AI-assisted translations from English. Shared and pending shared keys excluded. Drafts pending independent native-speaker and live RTL review. No other product localization consulted or copied.
+
+## DesignCraft: Hebrew conditional text, notes and optical margin controls
+
+Adds 16 source-backed Hebrew labels: 11 verbatim from [DesignCraft #3006](https://github.com/storytold/designcraft/pull/3006) (@hrb9, head 6e59caeb39f3ae36bacc5d69fb32bd7515963ed2), four AI-assisted refinements and one AI-assisted English-source translation (Note, consistent with the existing Hebrew PdfCraft catalog). Exact English source callsites checked in official DesignCraft 58aadea52b8bdef5a4210dd139354fbe34e84a24, crates/ui-egui/src/panels/conditions.rs, notes.rs and story.rs. Optical Margin Size denotes the type size used for hanging punctuation, not the margin width. Shared and pending shared keys excluded. Drafts pending independent native-speaker and live RTL review. No other product localization consulted or copied.
