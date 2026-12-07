@@ -389,3 +389,5 @@ These are original Hebrew translations drafted from the English interface meanin
 ChatGPT assistance and existing Hebrew catalog terminology, not copied from another
 product's locale. Independent native-speaker review and installed in-app RTL/visual QA
 have not yet been performed; maintainers should review the wording before release.
+
+- Follow-up (2026-12-07): corrected the identification notice to say only the conformance identification was written back, not merely that it happened automatically. English source and behavior: https://github.com/storytold/pdfcraft/blob/d7d898c8e0a8f1f04849a905b6439fd64c4310fa/crates/redact/src/identification.rs#L1-L10 and the corresponding identification test. AI-assisted original Hebrew correction by @nocturney; independent review and installed RTL QA pending.

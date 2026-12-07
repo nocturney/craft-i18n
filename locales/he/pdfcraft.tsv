@@ -1155,7 +1155,7 @@ certificate	Issuer	מנפיק
 	Its script also reads fields whose names it builds as it runs, so those reads can't be checked.	הסקריפט שלו קורא גם שדות ששמותיהם נוצרים במהלך ההרצה, ולכן אי אפשר לבדוק את הקריאות האלה.
 	Its security settings don't allow copying pages	הגדרות האבטחה שלו אינן מאפשרות להעתיק עמודים
 	Its {standard} identification couldn't be kept, so the file no longer says it conforms to {standard}.	לא ניתן היה לשמר את הזיהוי של הקובץ כ־{standard}, ולכן הקובץ כבר אינו מצהיר על תאימות ל־{standard}.
-	Its {standard} identification was written back on its own.	הזיהוי של הקובץ כ־{standard} נכתב מחדש באופן אוטומטי.
+	Its {standard} identification was written back on its own.	נכתבו מחדש רק פרטי הזיהוי של הקובץ כ־{standard}.
 	January	ינואר
 calendar date	January	ינואר
 	JavaScript	JavaScript
