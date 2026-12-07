@@ -389,10 +389,10 @@ paragraphLayout	Split Column	פיצול טור
 	Space Before Split:	רווח לפני פיצול:
 	Space After Split:	רווח אחרי פיצול:
 	Inside Gutter:	מרווח פנימי בין טורים:
-	Outside Gutter:	מרווח חיצוני:
+	Outside Gutter:	מרווח משולי הטור:
 	Gap Color:	צבע המרווחים:
 	Gap Tint:	אחוז צבע במרווחים:
-	Overprint Gap	הדפסת־על של המרווחים
+	Overprint Gap	הדפסת־על של צבע המרווחים
 	Em Box Top	הקצה העליון של תיבת em
 	Em Box Bottom	הקצה התחתון של תיבת em
 	Merge Consecutive Borders and Shading	מיזוג גבולות והצללות של פסקאות רצופות

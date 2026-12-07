@@ -484,3 +484,7 @@ One AI-assisted refinement of an existing Hebrew draft row. Official DesignCraft
 ## DesignCraft: consolidated Hebrew draft wording proposals
 
 Five AI-assisted draft refinements from official DesignCraft commit 4a5e9218db501dd73e190808c2d6a20947680612: crates/compose/src/hyphen.rs (initial-uppercase predicate), crates/ui-egui/src/panels/properties/links.rs (folder searched for missing graphics), crates/ui-egui/src/package_dialog.rs (count and directory substitutions), and crates/ui-egui/src/panels/swatches.rs (empty spot-ink list). Paragraph Return was checked against crates/ui-egui/src/menus/tables.rs and retained. No new keys or draft status changes; independent native-speaker and live RTL review pending. No other product localization consulted or copied.
+
+## DesignCraft: clarify split-column inset and border gap overprint
+
+Two AI-assisted refinements of existing Hebrew drafts, retaining the original contributor credit. Official DesignCraft 7c24d9ee3d40d0087d606b9fe04f8401c0561eda, crates/doc/src/attrs/para_attrs.rs:85–87 and 178–182, explicitly defines the outside gutter as the inset from the column edges and the overprint option as overprinting the gap colour, not the empty gap. The controls are in crates/ui-egui/src/dialogs/paragraph_forms.rs:169–172 and 840–848. No new keys or draft status changes. Independent native-speaker and live RTL review remain pending. No other product localization consulted or copied.
