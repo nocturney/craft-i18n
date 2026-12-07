@@ -1,0 +1,10 @@
+# AI-assisted wording corrections pending independent native-speaker review.
+	SHUFFLE
+	SLIP
+	Shuffle Lock
+@msg	leave Shuffle mode before locking it
+@msg	Shuffle is locked
+	Shuffle is locked ({cmd}-click to unlock)
+	Shuffle mode ({fkey}); {cmd}-click locks it out
+	Slip mode ({fkey}); Shift-click adds Snap to Grid
+	Follow Session Settings

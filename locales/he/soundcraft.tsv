@@ -693,9 +693,9 @@
 	SC HPF Freq	תדר HPF לצד-שרשרת
 	SENDS A-E	שליחות A-E
 	SENDS F-J	שליחות F-J
-	SHUFFLE	ערבוב
+	SHUFFLE	דחיפה
 	SIP (Solo In Place)	SIP (סולו במקומו)
-	SLIP	החלקה
+	SLIP	חופשי
 	SPOT	מיקום
 	Sample Rate	קצב דגימה
 	Sample Start	תחילת דגימה
@@ -791,7 +791,7 @@
 	Show in the Mix window	הצגה בחלון המיקס
 	Show track names	הצגת שמות רצועות
 	Show volume automation	הצגת אוטומציית עוצמה
-	Shuffle Lock	נעילת מצב ערבוב (Shuffle)
+	Shuffle Lock	נעילת מצב דחיפה (Shuffle)
 	Sign In	התחברות
 	Signal Generator	מחולל אות
 	Sketch to Front	הבאת Sketch לחזית
@@ -1191,7 +1191,7 @@
 @msg	index out of range	האינדקס מחוץ לטווח
 @msg	internal error in `{c}`: {why}	שגיאה פנימית ב-`{c}`: {why}
 @msg	journal entry cap	הושגה מגבלת רשומות היומן
-@msg	leave Shuffle mode before locking it	יש לצאת ממצב ערבוב לפני נעילתו
+@msg	leave Shuffle mode before locking it	יש לצאת ממצב דחיפה (Shuffle) לפני נעילתו
 @msg	length must be a positive sample count	האורך חייב להיות מספר חיובי של דגימות
 @msg	make a timeline selection first	יש לבצע בחירה בציר הזמן תחילה
 @msg	MIDI file: more than {n} meter changes	קובץ MIDI: יותר מ-{n} שינויי משקל
@@ -1252,7 +1252,7 @@
 @msg	select two or more clips	יש לבחור שני קליפים או יותר
 @msg	selection is empty	הבחירה ריקה
 @msg	shape must be linear|equal power|s-curve|exponential|logarithmic	הצורה חייבת להיות linear|equal power|s-curve|exponential|logarithmic
-@msg	Shuffle is locked	מצב ערבוב נעול
+@msg	Shuffle is locked	מצב דחיפה (Shuffle) נעול
 @msg	side must be in or out	הצד חייב להיות in או out
 @msg	slot out of range	החריץ מחוץ לטווח
 @msg	source channel unavailable	ערוץ המקור אינו זמין
@@ -1548,7 +1548,7 @@
 	DSP Management	ניהול DSP
 	Expander/Gate Only	מרחיב/שער בלבד
 	Factory Default	ברירת מחדל של היצרן
-	Follow Session Settings	עקיבה אחר הגדרות ההפעלה
+	Follow Session Settings	לפי הגדרות ההפעלה
 	General Color	צבע כללי
 	Highest	הגבוה ביותר
 	Infinite	אינסופי
@@ -1717,10 +1717,10 @@
 	Fades	מעברים הדרגתיים
 	Bouncing {name}	מייצא שמע: {name}
 	Shuttle	הרצה קדימה ואחורה (Shuttle)
-	Shuffle is locked ({cmd}-click to unlock)	מצב ערבוב (Shuffle) נעול (לחיצה עם {cmd} לביטול הנעילה)
-	Shuffle mode ({fkey}); {cmd}-click locks it out	מצב ערבוב (Shuffle) ({fkey}); לחיצה עם {cmd} מונעת את הפעלתו
+	Shuffle is locked ({cmd}-click to unlock)	מצב דחיפה (Shuffle) נעול (לחיצה עם {cmd} לביטול הנעילה)
+	Shuffle mode ({fkey}); {cmd}-click locks it out	מצב דחיפה (Shuffle) ({fkey}); לחיצה עם {cmd} מונעת את הפעלתו
 	Grid mode ({fkey}; again for Relative); Shift-click: Snap to Grid in the other modes	מצב רשת (Grid) ({fkey}; לחיצה נוספת למצב יחסי); לחיצה עם Shift: הצמדה לרשת במצבים האחרים
-	Slip mode ({fkey}); Shift-click adds Snap to Grid	מצב החלקה (Slip) ({fkey}); לחיצה עם Shift מוסיפה הצמדה לרשת
+	Slip mode ({fkey}); Shift-click adds Snap to Grid	מצב עריכה חופשית (Slip) ({fkey}); לחיצה עם Shift מוסיפה הצמדה לרשת
 	Spot mode ({fkey}); Shift-click adds Snap to Grid	מצב מיקום (Spot) ({fkey}); לחיצה עם Shift מוסיפה הצמדה לרשת
 	Follow Main Time Scale	התאמה לסולם הזמן הראשי
 	Imported {name}	הייבוא הושלם: {name}
