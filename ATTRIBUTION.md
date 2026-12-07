@@ -480,3 +480,7 @@ Two AI-assisted refinements of existing Hebrew draft rows. Official DesignCraft 
 ## DesignCraft: clarify Unicode glyph search syntax
 
 One AI-assisted refinement of an existing Hebrew draft row. Official DesignCraft 4a5e9218db501dd73e190808c2d6a20947680612, crates/ui-egui/src/panels/glyphs.rs (grid_model and glyph query fixture), explicitly accepts a character or a hexadecimal code prefixed with U+ or u+. The Hebrew label now gives the actual accepted example U+0041 instead of leaving the incomplete prefix at the end of the phrase. The same key is used in the paragraph bullet glyph picker in crates/ui-egui/src/dialogs/paragraph_forms.rs. No new keys, directional controls or draft status changes. Independent native-speaker and live RTL review remain pending.
+
+## DesignCraft: consolidated Hebrew draft wording proposals
+
+Five AI-assisted draft refinements from official DesignCraft commit 4a5e9218db501dd73e190808c2d6a20947680612: crates/compose/src/hyphen.rs (initial-uppercase predicate), crates/ui-egui/src/panels/properties/links.rs (folder searched for missing graphics), crates/ui-egui/src/package_dialog.rs (count and directory substitutions), and crates/ui-egui/src/panels/swatches.rs (empty spot-ink list). Paragraph Return was checked against crates/ui-egui/src/menus/tables.rs and retained. No new keys or draft status changes; independent native-speaker and live RTL review pending. No other product localization consulted or copied.

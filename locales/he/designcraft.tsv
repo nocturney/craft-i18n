@@ -177,7 +177,7 @@
 	Hyphenation…	מיקוף…
 	Hyphenation Settings	הגדרות מיקוף
 	Hyphenation Zone:	אזור מיקוף:
-	Hyphenate Capitalized Words	מיקוף מילים באותיות רישיות
+	Hyphenate Capitalized Words	מיקוף מילים הפותחות באות רישית
 	Hyphenate Last Word	מיקוף המילה האחרונה
 	Hyphenate Across Column	מיקוף במעבר בין טורים
 	Align to baseline grid	יישור לרשת קווי בסיס
@@ -215,7 +215,7 @@
 	Single Word Justification:	יישור שורה המכילה מילה אחת:
 	Show/Hide Paragraph Break Marks	הצגת/הסתרת סימני סוף פסקה
 	Go To	מעבר אל
-	Relink to Folder…	קישור מחדש לתיקייה…
+	Relink to Folder…	קישור מחדש מתוך תיקייה…
 	Relink…	קישור מחדש…
 	Linked Stories	רצפי טקסט מקושרים
 	Unlink	ביטול קישור
@@ -224,9 +224,9 @@
 	Page · PPI	עמוד · PPI
 	⚠ out of date	⚠ לא מעודכן
 	unused	לא בשימוש
-	Relink to Folder	קישור מחדש לתיקייה
+	Relink to Folder	קישור מחדש מתוך תיקייה
 	Link status is unavailable.	מצב הקישור אינו זמין.
-	Packaged {count} files into {dir}	קבצים שנארזו בתיקייה {dir}: {count}
+	Packaged {count} files into {dir}	מספר הקבצים שנארזו: {count} — תיקיית היעד: {dir}
 	Colors and Inks	צבעים וסוגי דיו
 	Colors and Inks: {process} process, {spot} spot	צבעים וסוגי דיו: {process} צבעי פרוצס, {spot} צבעי ספוט
 	Create Printing Instructions	יצירת הוראות הדפסה
@@ -275,7 +275,7 @@
 	Edit the gradient's stops in the Gradient panel.	ניתן לערוך את נקודות מעבר הצבע בחלונית מעבר הצבע.
 	This swatch can't be edited.	לא ניתן לערוך דוגמית צבע זו.
 	All Spots to Process	המרת כל צבעי הספוט לצבעי פרוצס
-	No spot inks	אין סוגי דיו של צבעי ספוט
+	No spot inks	אין צבעי ספוט
 	Ink Manager	מנהל סוגי הדיו
 	Load Swatches…	טעינת דוגמיות צבע…
 	Save Swatches for Exchange…	שמירת דוגמיות צבע לשיתוף…
