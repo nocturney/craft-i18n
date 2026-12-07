@@ -1097,7 +1097,7 @@ window.panel	Effects & Presets	אפקטים ותבניות
 	No Output Simulation	ללא הדמיית פלט
 	No recent files match the filter	אין קבצים אחרונים התואמים לסינון
 	No shortcut	ללא קיצור מקלדת
-	No Track Matte	ללא מסכת מעקב
+	No Track Matte	ללא מסכה משכבה
 	No video	ללא וידאו
 	Noise	רעש
 	Noise & Grain	רעש וגרעיניות
@@ -1696,9 +1696,9 @@ menu	Text Animation Presets	תבניות הנפשת טקסט
 	Track	מעקב
 	Track Mask	מעקב אחר מסכה
 	Track Mask:	מסכת מעקב:
-	Track Matte	מסכת מעקב (Track Matte)
-menu	Track Matte	מסכת מעקב
-	Track Matte pick whip: drag onto a layer	בורר מסכת ערוץ: יש לגרור אל שכבה
+	Track Matte	מסכה משכבה (Track Matte)
+menu	Track Matte	מסכה משכבה
+	Track Matte pick whip: drag onto a layer	בורר שכבת מסכה: יש לגרור אל שכבה
 	Track Name	שם מסלול
 	Track Name:	שם מעקב:
 	Track this Property	מעקב אחר מאפיין זה
