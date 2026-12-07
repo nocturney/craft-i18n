@@ -2725,5 +2725,5 @@ calendar weekday	We	ד׳
 	{why} ({n})	{why} ({n})
 	Not replaced: {why}	לא בוצעה החלפה: {why}
 	Nothing replaced	לא הוחלף דבר
-	Replaced {n} on {pages}	הוחלפו {n} מופעים ב־{pages}
-	{k} skipped: {why}	דולגו {k} התאמות: {why}
+	Replaced {n} on {pages}	מספר ההחלפות: {n} ב־{pages}
+	{k} skipped: {why}	מספר הדילוגים: {k} ({why})

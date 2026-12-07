@@ -387,3 +387,7 @@ Translations were written from the English source meaning by @nocturney with Cha
 placeholders and the count/reason formatting were retained. Independent Hebrew
 native-speaker review, real right-to-left UI testing, and installation are pending.
 The contributor fork is only the PR head; the target is storytold/craft-i18n.
+
+## PdfCraft Hebrew: grammatical count feedback (7 December 2026)
+
+Two existing AI-assisted Hebrew values were corrected after @vangel76’s source review of PR #421 (discussion_r4729651121 and discussion_r4729651124). The official PdfCraft source blob 498677f71398fb3520ca6837daacaf68dbaf6adb, crates/ui-egui/src/tools/replace_ui.rs:63–91, formats raw counts including one and a separately pluralized page phrase. Count-neutral labels preserve all placeholders and existing attribution; no new catalog keys. Both changes remain drafts pending independent language review; installed RTL is unverified.
