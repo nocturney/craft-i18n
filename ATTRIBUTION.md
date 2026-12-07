@@ -352,3 +352,7 @@ ko, nl, pl, pt-br, ru, sr-latn, tr, uk, vi, zh-hans and zh-hant (sr.tsv became s
 They were written with a coding agent from the plain meaning of the English (the tool was
 not recorded); no native-speaker review has been recorded. Other locales have no rows for
 these keys yet.
+
+## PdfCraft Hebrew: reconciliation of reviewed meanings (7 December 2026)
+
+Three existing draft meanings in PR #299 were corrected after the comparison documented by @yonatan-langer83 in PR #220 (saved settings, printing condition, and searching for form fields); credit for those corrections is shared with that contributor. The fourth existing value, the replacement count, takes the corrected wording of @nocturney’s ChatGPT-assisted PR #421 at 688ec39b (official PdfCraft source 1c13cd68, crates/ui-egui/src/tools/replace_ui.rs:63–91). The existing art/trim/bleed box wording is retained because it already describes the three distinct page boundaries. No new keys. ChatGPT-assisted edits, not independently native-reviewed; four updated values are listed as drafts.

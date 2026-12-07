@@ -3053,7 +3053,7 @@ calendar weekday	We	ד׳
 	Duplicate pages — 1 field renamed	שכפול עמודים — שם של שדה אחד שונה
 	Duplicate pages — fields renamed	שכפול עמודים — שמות השדות שונו
 	Field: {field}	שדה: {field}
-	Find form fields	זהה שדות טופס
+	Find form fields	חיפוש שדות טופס
 	Finding fields… page {d} of {t}	מזהה שדות… עמוד {d} מתוך {t}
 	Form field advice	המלצות לשדות הטופס
 	Form field detection is already running	זיהוי שדות הטופס כבר פועל
@@ -3077,7 +3077,7 @@ calendar weekday	We	ד׳
 	Replace ({key})	החלפה ({key})
 	Replace all	החלפת הכול
 	Replace with	החלפה בטקסט הבא
-	Replaced {n} on {pages}	בוצעו {n} החלפות ב־{pages}
+	Replaced {n} on {pages}	מספר ההחלפות: {n} ב־{pages}
 	Replace…	החלפה…
 	Search a folder	חיפוש בתיקייה
 	Search a folder…	חיפוש בתיקייה…
@@ -3190,7 +3190,7 @@ calendar weekday	We	ד׳
 	No tools are shown. Choose them in Preferences.	לא מוצגים כלים. בחרו אותם בהעדפות.
 	Hidden tools stay available from the menus, the mode tabs and keyboard shortcuts.	כלים מוסתרים נשארים זמינים בתפריטים, בכרטיסיות המצבים ובקיצורי המקשים.
 	Save Settings	שמירת הגדרות
-	Saved Settings	ההגדרות נשמרו
+	Saved Settings	הגדרות שמורות
 	Delete Settings	מחיקת הגדרות
 	Open default app settings	פתיחת הגדרות אפליקציות ברירת המחדל
 	Couldn't open Windows default app settings: {error}	לא ניתן לפתוח את הגדרות אפליקציות ברירת המחדל של Windows: {error}
@@ -3514,7 +3514,7 @@ calendar weekday	We	ד׳
 	Manual duplex needs one reverse side for each front.	בהדפסה דו־צדדית ידנית נדרש צד אחורי אחד לכל צד קדמי.
 	Pages that use Type 3 fonts print as images, because Windows can close PdfCraft while printing them. The other pages print as usual.	עמודים הכוללים גופנים מסוג Type 3 יודפסו כתמונות, משום ש־Windows עלול לסגור את PdfCraft בזמן הדפסתם. יתר העמודים יודפסו כרגיל.
 	Print area…	אזור הדפסה…
-	Printing condition:	מצב ההדפסה:
+	Printing condition:	תנאי הדפסה:
 	Simulate overprinting	הדמיית הדפסת יתר
 	Show art, trim and bleed boxes	הצגת מסגרות אזור התוכן, החיתוך והגלישה
 	This printer does not take a copies setting.	מדפסת זו אינה תומכת בהגדרת מספר העותקים.
