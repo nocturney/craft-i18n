@@ -299,7 +299,7 @@
 	All Inks	כל סוגי הדיו
 	not separated	ללא הפרדת צבע
 	Font Style	סגנון גופן
-	Search: character or U+code	חיפוש לפי תו או קוד U+
+	Search: character or U+code	חיפוש: תו או קוד יוניקוד כגון U+0041
 	Recently Used	בשימוש לאחרונה
 	{count} glyphs — click to insert at the text cursor	גליפים בתצוגה: {count} — לחיצה להוספה במיקום סמן הטקסט
 	Select; drag to move the selection to another layer	בחירה; גרירה להעברת הפריטים שנבחרו לשכבה אחרת
