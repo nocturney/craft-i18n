@@ -543,3 +543,13 @@ existing row is unchanged; the rows by Hagai Baram (@hrb9) and the other contrib
 their wording. AI assistance is not stated for these rows, and no native-speaker review of them is recorded.
 2,372 of them are listed in `drafts/he/vectorcraft.tsv`; the other 16 are strings that other locales hold in
 their `common.tsv`, and a draft list cannot name an override of a shared string.
+
+## VectorCraft: Hebrew terminology and UI wording review (2026-12-10)
+
+23 existing interface translations introduced by @dotCooCoo in
+[craft-i18n#720](https://github.com/storytold/craft-i18n/pull/720) were refined by
+@nocturney with ChatGPT assistance from the official English source and existing Hebrew
+catalog terminology (VectorCraft source `8a87aaac39870eb7779b4199013e817dc8d8e9ed`).
+The original clean-room contribution and credit are retained. This is a wording correction,
+not new coverage; all source/context keys and existing draft entries are unchanged.
+Independent native-speaker and live RTL review are pending.

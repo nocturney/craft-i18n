@@ -1806,7 +1806,7 @@ swatch	Amber	ענבר
 	Angular Guides	קווי עזר זוויתיים
 	Animated Zoom	התקרבות מונפשת
 	Animated Zoom works only while this is on; off, Animated Zoom is dimmed and zooming does not animate.	תקריב מונפש פועל רק כאשר אפשרות זו מופעלת; כשכבוי, תקריב מונפש עמום והתקריב אינו מונפש.
-	Another edit was canceled. The stop is selected again.	עריכה אחרת בוטלה. נקודת העצירה נבחרה שוב.
+	Another edit was canceled. The stop is selected again.	עריכה אחרת בוטלה. תחנת מעבר הצבע נבחרה שוב.
 	Anti Alias	החלקת קצוות
 	Anti-Alias	החלקת קצוות
 	Anti-alias	החלקת קצוות
@@ -2409,8 +2409,8 @@ swatch	Brown	חום
 @msg	can't write the file's copyright: {why}	לא ניתן לכתוב את זכויות היוצרים של הקובץ: {why}
 @msg	can't write the file's modification date: {why}	לא ניתן לכתוב את תאריך השינוי של הקובץ: {why}
 @msg	can't write the pages' user units: {why}	לא ניתן לכתוב את יחידות המשתמש של העמודים: {why}
-	Cancel Concept to Vector	ביטול Concept to Vector
-	Cancel Concept to Vector Job	ביטול משימת Concept to Vector
+	Cancel Concept to Vector	ביטול 'מרעיון לווקטור'
+	Cancel Concept to Vector Job	ביטול משימת 'מרעיון לווקטור'
 	Cancel Export	ביטול ייצוא
 	Cancel Font Search	ביטול חיפוש גופנים
 	Cancel Image Trace	ביטול עקיבת תמונה
@@ -3122,7 +3122,7 @@ swatch	Copper	נחושת
 	Create from Selection	יצירה מהבחירה
 @msg	Create from Selection: the selection has no area	יצירה מהבחירה: לבחירה אין שטח
 	Create From:	יצירה מתוך:
-	Create Gradient Mesh	יצירת רשת מעבר צבעים
+	Create Gradient Mesh	יצירת רשת מעבר צבע
 	Create Gradient Mesh…	יצירת רשת מעבר צבע…
 	Create Graph	יצירת תרשים
 @msg	Create needs fills, strokes or both	יצירה דורשת מילויים, קווי מתאר או שניהם
@@ -3554,7 +3554,7 @@ digits	Devanagari	דוונאגרי
 	Distribute Spacing	פיזור מרווחים
 	Distribute Spacing:	פיזור מרווחים:
 	Dither	פיזור גוונים (Dither)
-	Dither Amount:	כמות דיתור:
+	Dither Amount:	עוצמת פיזור גוונים:
 	Dither:	פיזור גוונים:
 	Divide Horizontally Into	חלוקה אופקית ל-
 @msg	divide into 1 to {MAX_PIECES} slices	יש לחלק ל-1 עד {MAX_PIECES} חיתוכים
@@ -3645,7 +3645,7 @@ digits	Devanagari	דוונאגרי
 	Downloaded {what}	ההורדה של {what} הושלמה
 @msg	Downloaded {what}	ההורדה של {what} הושלמה
 	Downloaded {} file(s)	הורדו {} קבצים
-	Downloading is off. Install or Refresh List turns it on, for every Craft app.	ההורדה כבויה. התקנה או רענון רשימה מפעילים אותה, עבור כל אפליקציות Craft.
+	Downloading is off. Install or Refresh List turns it on, for every Craft app.	ההורדה כבויה. 'התקנה' או 'רענון הרשימה' מפעילים אותה בכל יישומי Craft.
 	Drag	גרירה
 	Drag a face, an edge or the ring to rotate. Shift turns about one screen axis.	יש לגרור פאה, צלע או את הטבעת כדי לסובב. Shift מסובב סביב ציר מסך אחד.
 	Drag a handle	גרירת ידית
@@ -4259,7 +4259,7 @@ arrowhead	Feather	נוצה
 	Fill New Type Objects With Placeholder Text	מילוי אובייקטי טקסט חדשים בטקסט ממלא מקום
 @msg	fill on a symbol instance must be a solid color or none	מילוי במופע סמל חייב להיות צבע אחיד או none
 	Fill Rule	כלל מילוי
-	Fill the Artboard	מילוי משטח היצירה
+	Fill the Artboard	מילוי משטח היצירה בעותקים
 	Fill with Placeholder Text	מילוי בטקסט ממלא מקום
 	Fill: click for swatches, Shift-click for the color mixer	מילוי: לחיצה לדוגמיות צבע, Shift+לחיצה למערבל הצבעים
 	Filling in form fields and signing	מילוי שדות טופס וחתימה
@@ -4373,7 +4373,7 @@ arrowhead	Feather	נוצה
 @msg	Flatten Transparency: {e}	שיטוח שקיפות: {e}
 	Flatten Transparency…	שיטוח שקיפות…
 @msg	flattener must be an object of flattener options, not {v}	flattener חייב להיות אובייקט של אפשרויות שיטוח, לא {v}
-	Flattener options	אפשרויות משטח שקיפות
+	Flattener options	אפשרויות שיטוח שקיפות
 	Flattener Preset	הגדרה קבועה מראש למשטח שקיפות
 	Flattener preset:	הגדרה קבועה מראש למשטח שקיפות:
 	Flattener presets	הגדרות קבועות מראש למשטח שקיפות
@@ -4399,8 +4399,8 @@ file-filter	Flattener presets	הגדרות קבועות מראש למשטח שק
 	Float Panel	הצפת חלונית
 	Float Tool Group	הצפת קבוצת כלים
 	Float Toolbar	הצף סרגל כלים
-	Flood Fill Artboards	מילוי משטחי יצירה
-	Flood Fill Artboards…	מילוי משטחי יצירה…
+	Flood Fill Artboards	מילוי מלא של משטחי יצירה
+	Flood Fill Artboards…	מילוי מלא של משטחי יצירה…
 	Flower	פרח
 	Focal Fill	מילוי מוקדי
 	Focal Stroke	קו מתאר מוקדי
@@ -4546,7 +4546,7 @@ file-filter	Flattener presets	הגדרות קבועות מראש למשטח שק
 	General › Thumbnails	כללי › תמונות ממוזערות
 	Generate	יצירה
 	Generate Art	יצירת איור
-	Generate Concept to Vector Styles	יצירת סגנונות וקטוריים מקונספט
+	Generate Concept to Vector Styles	יצירת סגנונות של 'מרעיון לווקטור'
 	Generate CSS	יצירת CSS
 	Generate CSS: the whole document's CSS while nothing is selected	יצירת CSS: קוד ה-CSS של המסמך כולו כשדבר אינו נבחר
 	Generated Art Info	מידע על איור שנוצר
@@ -4730,8 +4730,8 @@ breakText	Glyphs	גליפים
 	Gradient across stroke	מעבר צבע לרוחב קו המתאר
 	Gradient along stroke	מעבר צבע לאורך קו המתאר
 	Gradient and Mesh Resolution:	רזולוציית מעבר צבע ורשת:
-	Gradient Fill	מילוי מעבר צבעים
-	Gradient Fill: click to apply	מילוי מעבר צבעים: לחיצה להחלה
+	Gradient Fill	מילוי מעבר צבע
+	Gradient Fill: click to apply	מילוי מעבר צבע: לחיצה להחלה
 	Gradient Fill: click to apply, drag onto art	מילוי מעבר צבע: לחיצה להחלה, גרירה על גרפיקה
 	Gradient Finishes	גימורי מעבר צבע
 	Gradient Mesh	רשת מעבר צבע
@@ -5792,7 +5792,7 @@ variable-kind	Linked File	קובץ מקושר
 	Load PDF into Clipboard	טעינת PDF ללוח
 	Load Place Cursor	טעינת סמן מיקום
 	Load Profile…	טעינת פרופיל…
-	Load Proof Setup…	טעינת הגדרת הגהה…
+	Load Proof Setup…	טעינת הגדרת הדמיית הדפסה…
 	Load SVG into Clipboard	טעינת SVG ללוח
 	Load Text into Clipboard	טעינת טקסט ללוח
 	Load Texture…	טעינת מרקם…
@@ -5891,7 +5891,7 @@ swatch	Magenta	מג׳נטה
 	Makes a series of steps between two or more objects.	יוצר סדרת שלבים בין שני אובייקטים או יותר.
 	Makes the document tabs taller and their names larger.	מגדיל את גובה לשוניות המסמכים ואת גודל שמותיהן.
 	Makes the interface larger or smaller; art on the canvas keeps its size at the same zoom.	מגדיל או מקטין את הממשק; הגרפיקה על בד הציור שומרת על גודלה באותו תקריב.
-	Making the Concept to Vector styles	יוצר את הסגנונות של Concept to Vector
+	Making the Concept to Vector styles	מתבצעת יצירת סגנונות של 'מרעיון לווקטור'
 	Malayalam	מליאלאם
 digits	Malayalam	מליאלאם
 	Mana Glow	זוהר מאנה
@@ -8055,7 +8055,7 @@ swatch	Radial White, Black	מעגלי לבן, שחור
 	Rearrange All Artboards	סידור מחדש של כל משטחי היצירה
 	Rearrange All Artboards…	סידור מחדש של כל משטחי היצירה…
 	Rearrange Artboards	סידור משטחי יצירה מחדש
-	Rearrange Artboards can only change the document where it was opened.	סידור מחדש של משטחי היצירה יכול לשנות רק את המסמך שבו הוא נפתח.
+	Rearrange Artboards can only change the document where it was opened.	הפקודה 'סידור משטחי יצירה מחדש' יכולה לשנות רק את המסמך שבו נפתחה תיבת הדו-שיח שלה.
 	Rearrange…	סידור מחדש…
 	Recall Selection	אחזור בחירה
 	RECENT	אחרונים
@@ -8689,7 +8689,7 @@ swatch	Sand	חול
 	Save Preset	שמירת ערכה מוגדרת מראש
 	Save Print Preset	שמירת ערכת הדפסה מוגדרת מראש
 	Save Prominent Colors	שמירת צבעים בולטים
-	Save Proof Setup…	שמירת הגדרת הגהה…
+	Save Proof Setup…	שמירת הגדרת הדמיית הדפסה…
 	Save Recovery Data	שמירת נתוני שחזור
 	Save Save for Web Preset	שמירת ערכה של שמירה לאינטרנט
 	Save selected colors as swatches	שמירת צבעים נבחרים כדוגמיות
@@ -8725,7 +8725,7 @@ swatch	Sand	חול
 	SAVED	נשמר
 	Saved names can only be edited in the document this dialog was opened for.	ניתן לערוך שמות שמורים רק במסמך שעבורו נפתחה תיבת דו-שיח זו.
 @msg	saved panel layout is invalid; reset the workspace first	פריסת החלוניות השמורה אינה תקינה; יש לאפס תחילה את סביבת העבודה
-	Saved Proof Setups	הגדרות הגהה שמורות
+	Saved Proof Setups	הגדרות הדמיית הדפסה שמורות
 @msg	saved proof setups need the preferences folder, which this run doesn't have	הגדרות הגהה שמורות דורשות את תיקיית ההעדפות, שאינה זמינה בהפעלה זו
 	Saved recovery data for {title}	נשמרו נתוני שחזור עבור {title}
 @msg	Saved recovery data for {title}	נשמרו נתוני שחזור עבור {title}
@@ -10520,7 +10520,7 @@ file-filter	Templates	תבניות
 @msg	The link is inside a symbol, graph design, pattern or opacity mask and has no place on the canvas	הקישור נמצא בתוך סמל, עיצוב תרשים, תבנית או מסכת אטימות ואין לו מיקום על משטח העבודה
 @msg	the linked image shows its preview: embed or relink it first	התמונה המקושרת מציגה את התצוגה המקדימה שלה: הטמע אותה או קשר אותה מחדש תחילה
 @msg	the list of Language packs hasn't been fetched	רשימת חבילות השפה לא נטענה
-	The list of Language packs hasn't been fetched yet: Refresh List gets it.	רשימת חבילות השפה עדיין לא נטענה: 'רענון רשימה' טוען אותה.
+	The list of Language packs hasn't been fetched yet: Refresh List gets it.	רשימת חבילות השפה עדיין לא נטענה: 'רענון הרשימה' טוען אותה.
 @msg	the list {_1} has no item {k}	ברשימה {_1} אין פריט {k}
 @msg	the main script engine is new for each run and is never kept, so it cannot be dropped	מנוע הסקריפטים הראשי חדש לכל הרצה ואינו נשמר לעולם, לכן לא ניתן להשמיט אותו
 @msg	the manifest in the `{MANIFEST_SECTION}` custom section must give `abi` as {ABI_VERSION}, the ABI version this host implements	המניפסט במקטע המותאם `{MANIFEST_SECTION}` חייב לציין `abi` כ-{ABI_VERSION}, גרסת ה-ABI שהמארח מממש
@@ -10860,7 +10860,7 @@ file-filter	Templates	תבניות
 	The step for baseline shift: in horizontal type, Alt and Shift with the Up or Down Arrow move the baseline by one step, or five with Cmd/Ctrl.	הצעד להזזת קו הבסיס: בטקסט אופקי, Alt ו-Shift עם חץ למעלה או למטה מזיזים את קו הבסיס בצעד אחד, או בחמישה צעדים עם Cmd/Ctrl.
 	The step for tracking and kerning, in thousandths of an em: in horizontal type, Alt with the Left or Right Arrow changes the kerning at the caret or the tracking of the selected text by one step, or five with Cmd/Ctrl.	הצעד למרווח תווים וצימוד אותיות, באלפיות em: בטקסט אופקי, Alt עם חץ שמאלה או ימינה משנה את צימוד האותיות בסמן או את מרווח התווים של הטקסט הנבחר בצעד אחד, או בחמישה צעדים עם Cmd/Ctrl.
 	The step for type size and leading: Cmd/Ctrl+Shift+. and Cmd/Ctrl+Shift+, change the size by one step, or five with Alt too; in horizontal type, Alt with the Up or Down Arrow changes the leading by one step, or five with Cmd/Ctrl.	הצעד לגודל טקסט ומרווח שורות: Cmd/Ctrl+Shift+. ו-Cmd/Ctrl+Shift+, משנים את הגודל בצעד אחד, או בחמישה צעדים גם עם Alt; בטקסט אופקי, Alt עם חץ למעלה או למטה משנה את מרווח השורות בצעד אחד, או בחמישה צעדים עם Cmd/Ctrl.
-	The stop was changed by another edit. No stop is selected.	תחנת הצבע שונתה על ידי עריכה אחרת. לא נבחרה תחנת צבע.
+	The stop was changed by another edit. No stop is selected.	תחנת מעבר הצבע שונתה בעריכה אחרת. לא נבחרה תחנת מעבר צבע.
 @msg	the stroke has no weight	לקו המתאר אין עובי
 	The stroke's brush keeps its own size, so a width profile does not change it. Remove the brush to use a profile.	המברשת של קו המתאר שומרת על הגודל שלה, כך שפרופיל רוחב אינו משנה אותו. יש להסיר את המברשת כדי להשתמש בפרופיל.
 @msg	The stroke's brush keeps its own size, so a width profile does not change it. Remove the brush to use a profile.	המברשת של קו המתאר שומרת על הגודל שלה, ולכן פרופיל רוחב אינו משנה אותו. יש להסיר את המברשת כדי להשתמש בפרופיל.
@@ -11035,7 +11035,7 @@ file-filter	Templates	תבניות
 @msg	there is no script palette {id}	אין לוח סקריפט {id}
 @msg	there is no window to ask in	אין חלון שבו אפשר לשאול
 	There is no window to show New Document in.	אין חלון להצגת 'מסמך חדש'.
-	There is no window to show Proof Setup in.	אין חלון להצגת 'הגדרת הגהה'.
+	There is no window to show Proof Setup in.	אין חלון להצגת 'הגדרת הדמיית הדפסה'.
 	There is no window to show the dialog in	אין חלון להצגת תיבת הדו-שיח
 @msg	There is no window to show the dialog in.	אין חלון להצגת תיבת הדו-שיח.
 	These changes belong to the document this dialog was opened for.	שינויים אלה שייכים למסמך שעבורו נפתחה תיבת דו-שיח זו.
@@ -11347,8 +11347,8 @@ file-filter	Tracing presets	הגדרות קבועות מראש לעקיבה
 	Transform Tools	כלי שינוי צורה
 	Transforms	שינויי צורה
 	Transform…	שינוי צורה…
-	Transparency Dither Amount:	כמות ריצוד שקיפות:
-	Transparency Dither:	ריצוד שקיפות:
+	Transparency Dither Amount:	עוצמת פיזור גוונים בשקיפות:
+	Transparency Dither:	פיזור גוונים בשקיפות:
 	Transparency Flattener Presets	ערכות מוגדרות מראש להשטחת שקיפות
 	Transparency Flattener Presets…	ערכות מוגדרות מראש להשטחת שקיפות…
 	Transparency Grid	רשת שקיפות
