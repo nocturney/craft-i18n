@@ -361,7 +361,7 @@ swatch	[Registration]	[רישום (Registration)]
 @msg	`dimImages` is a percentage or false	`dimImages` הוא ערך באחוזים או false
 @msg	`direction` must be "auto", "leftToRight" or "rightToLeft"	`direction` חייב להיות "auto", "leftToRight" או "rightToLeft"
 @msg	`direction` must be row or column	`direction` חייב להיות row או column
-@msg	`dither` applies to gradient fills	`dither` חל על מילויי מעבר צבעים
+@msg	`dither` applies to gradient fills	`dither` חל על מילויים של מעבר צבע
 @msg	`dither` applies to gradient fills (paint.setFill)	`dither` חל על מילויי מעבר צבע (paint.setFill)
 @msg	`dither` applies to gradient fills (stroke: false)	`dither` חל על מילויי מעבר צבע (stroke: false)
 @msg	`dither` must be true or false	`dither` חייב להיות true או false
@@ -830,7 +830,7 @@ swatch	[Registration]	[רישום (Registration)]
 @msg	`{_1}` is built in and always listed	`{_1}` מובנה ומופיע תמיד ברשימה
 @msg	`{_1}` is damaged: it ends inside an RTF group	`{_1}` פגום: הוא מסתיים בתוך קבוצת RTF
 @msg	`{_1}` is no save command	`{_1}` אינה פקודת שמירה
-@msg	`{_1}` is not a device to simulate: a custom proof setup simulates workingCmyk, cmyk:<profile> or rgb:<profile>	`{_1}` אינו התקן להדמיה: הגדרת הגהה מותאמת אישית מדמה workingCmyk, cmyk:<profile> או rgb:<profile>
+@msg	`{_1}` is not a device to simulate: a custom proof setup simulates workingCmyk, cmyk:<profile> or rgb:<profile>	`{_1}` אינו התקן להדמיה: הגדרת הדמיית הדפסה מותאמת אישית מדמה workingCmyk, cmyk:<profile> או rgb:<profile>
 @msg	`{_1}` is not a font file the last text.findFontFiles search found	`{_1}` אינו קובץ גופן שמצא החיפוש האחרון של text.findFontFiles
 @msg	`{_1}` is the name of an installed font	`{_1}` הוא שם של גופן מותקן
 @msg	`{_1}` would be overwritten by the package: choose a different folder or name	`{_1}` יידרס על ידי האריזה: יש לבחור תיקייה או שם אחר
@@ -1233,7 +1233,7 @@ swatch	[Registration]	[רישום (Registration)]
 @msg	a heavy filter runs in the background, so it can't declare `commands`	מסנן כבד פועל ברקע, ולכן אינו יכול להצהיר על `commands`
 @msg	a hold shortcut is a key that types a character, alone or with Shift ({shown} has Cmd, Ctrl or Alt)	קיצור דרך להחזקה הוא מקש שמקליד תו, לבדו או עם Shift ({shown} כולל Cmd, Ctrl או Alt)
 @msg	a host function returned a Symbol in a realm without Symbol	פונקציית מארח החזירה Symbol בתחום (realm) שאין בו Symbol
-@msg	a host function waited for its result where the run cannot pause	פונקציית מארח המתינה לתוצאה שלה במקום שבו ההרצה אינה יכולה להשהות
+@msg	a host function waited for its result where the run cannot pause	פונקציית מארח המתינה לתוצאה שלה במקום שבו לא ניתן להשהות את ההרצה
 @msg	a host value has too many entries	לערך מארח יש יותר מדי רשומות
 @msg	a host value is nested too deep	ערך מארח מקונן עמוק מדי
 @msg	a host value names an object of a host class wrongly	ערך מארח מציין באופן שגוי אובייקט של מחלקת מארח
@@ -1394,7 +1394,7 @@ swatch	[Registration]	[רישום (Registration)]
 @msg	a ruler guide goes only directly in a layer or sublayer	קו עזר מסרגל יכול להימצא רק ישירות בתוך שכבה או תת-שכבה
 @msg	a run makes at most {MAX_PENDING} placed items with PlacedItems.add	הפעלה יוצרת לכל היותר {MAX_PENDING} פריטים ממוקמים באמצעות PlacedItems.add
 @msg	a run must be {{"text", "style", "inline"?}}	מקטע חייב להיות {{"text", "style", "inline"?}}
-@msg	a run traces a tracing again at most {MAX_RETRACES} times	הפעלה מבצעת מעקב חוזר אחר תוצאת מעקב לכל היותר {MAX_RETRACES} פעמים
+@msg	a run traces a tracing again at most {MAX_RETRACES} times	ניתן לבצע עקיבת תמונה מחדש לכל היותר {MAX_RETRACES} פעמים בהרצה אחת
 	A saved copy of the selected preset	עותק שמור של ההגדרה הקבועה מראש שנבחרה
 	A script can change the open documents and can write files through the commands it runs. Run only scripts you trust.	סקריפט יכול לשנות את המסמכים הפתוחים ולכתוב קבצים באמצעות הפקודות שהוא מפעיל. יש להפעיל רק סקריפטים מהימנים.
 @msg	a script can hold at most {MAX_HANDLES} {what} objects in one run	סקריפט יכול להחזיק לכל היותר {MAX_HANDLES} אובייקטי {what} בהפעלה אחת
@@ -1465,7 +1465,7 @@ swatch	[Registration]	[רישום (Registration)]
 @msg	a theme is already called {name} (replace: "{name}" overwrites it)	ערכת נושא כבר נקראת {name} (replace: "{name}" מחליף אותה)
 @msg	a toolbar holds at most {MAX_COMMANDS} commands	סרגל כלים מכיל לכל היותר {MAX_COMMANDS} פקודות
 @msg	a toolbar name has at most {MAX_NAME} characters	לשם סרגל כלים יש לכל היותר {MAX_NAME} תווים
-@msg	a tracing's source image cannot leave its tracing	תמונת המקור של מעקב אינה יכולה לצאת מהמעקב שלה
+@msg	a tracing's source image cannot leave its tracing	לא ניתן להוציא את תמונת המקור מאובייקט עקיבת התמונה שלה
 	A two-finger rotate gesture on a trackpad rotates the canvas view.	מחוות סיבוב בשתי אצבעות על משטח מגע מסובבת את תצוגת משטח העבודה.
 	A two-finger tap on the canvas undoes, or switches between selection and drawing tools in the Touch workspace, and a three-finger tap redoes; neither works in Presentation Mode.	הקשה בשתי אצבעות על משטח העבודה מבטלת פעולה, או מחליפה בין כלי בחירה וציור בסביבת המגע, והקשה בשלוש אצבעות מבצעת מחדש; שתיהן אינן פועלות במצב מצגת.
 @msg	a type fill must be a color or a gradient	מילוי טקסט חייב להיות צבע או מעבר צבע
@@ -2218,7 +2218,7 @@ swatch	Black	שחור
 	Blend Mode	מצב מיזוג
 @msg	blend must be a mode name	blend חייב להיות שם מצב
 	Blend Options	אפשרויות מיזוג
-@msg	Blend Options is no longer open	'אפשרויות מיזוג' כבר אינו פתוח
+@msg	Blend Options is no longer open	תיבת הדו-שיח 'אפשרויות מיזוג' כבר אינה פתוחה
 	Blend Options…	אפשרויות מיזוג…
 	Blend Tool	כלי מיזוג
 	Blend Vertically	מיזוג אנכית
@@ -2429,8 +2429,8 @@ swatch	Brown	חום
 @msg	cannot assign to property '{key}': {why}	לא ניתן להקצות ערך למאפיין '{key}': {why}
 @msg	cannot assign to property '{name}': {why}	לא ניתן להקצות ערך למאפיין '{name}': {why}
 @msg	Cannot change GroupItem {_1}: it is hidden or locked	לא ניתן לשנות את GroupItem {_1}: הוא מוסתר או נעול
-@msg	Cannot change guides on PathItem {_1}: guides are locked	לא ניתן לשנות קווים מנחים ב-PathItem {_1}: הקווים המנחים נעולים
-@msg	Cannot clip GroupItem {_1}: its topmost object {_2} is hidden or locked	לא ניתן לחתוך את GroupItem {_1}: האובייקט העליון שלו {_2} מוסתר או נעול
+@msg	Cannot change guides on PathItem {_1}: guides are locked	לא ניתן לשנות את הגדרת קו העזר של PathItem {_1}: קווי העזר נעולים
+@msg	Cannot clip GroupItem {_1}: its topmost object {_2} is hidden or locked	לא ניתן להחיל מסכת חיתוך על GroupItem {_1}: האובייקט העליון שלו {_2} מוסתר או נעול
 @msg	cannot convert a Symbol value to a number	לא ניתן להמיר ערך Symbol למספר
 @msg	cannot convert a Symbol value to a string	לא ניתן להמיר ערך Symbol למחרוזת
 @msg	cannot convert the object to a primitive value	לא ניתן להמיר את האובייקט לערך פרימיטיבי
@@ -2455,7 +2455,7 @@ swatch	Brown	חום
 @msg	Cannot duplicate {name} {_1}	לא ניתן לשכפל את {name} {_1}
 @msg	Cannot edit page item {_1}	לא ניתן לערוך את פריט העמוד {_1}
 @msg	Cannot edit page item {_1}: it, or a layer or group it is in, is hidden or locked	לא ניתן לערוך את פריט העמוד {_1}: הוא, או שכבה או קבוצה שהוא נמצא בהן, מוסתרים או נעולים
-@msg	Cannot edit PathItem {_1}: guides are locked	לא ניתן לערוך את PathItem {_1}: הקווים המנחים נעולים
+@msg	Cannot edit PathItem {_1}: guides are locked	לא ניתן לערוך את PathItem {_1}: קווי העזר נעולים
 @msg	Cannot edit PathItem {_1}: it is on a locked artboard	לא ניתן לערוך את PathItem {_1}: הוא נמצא על משטח יצירה נעול
 @msg	Cannot edit PathItem {_1}: it, or a layer or group it is in, is hidden or locked	לא ניתן לערוך את PathItem {_1}: הוא, או שכבה או קבוצה שהוא נמצא בהן, מוסתרים או נעולים
 @msg	Cannot edit PathItem {_1}: {id} did not change the path	לא ניתן לערוך את PathItem {_1}: {id} לא שינה את הנתיב
@@ -2463,7 +2463,7 @@ swatch	Brown	חום
 @msg	Cannot edit {class} {_1}: it, or a layer or group it is in, is hidden or locked	לא ניתן לערוך את {class} {_1}: הוא, או שכבה או קבוצה שהוא נמצא בהן, מוסתרים או נעולים
 @msg	Cannot edit {name} {_1}: {why}	לא ניתן לערוך את {name} {_1}: {why}
 	Cannot End Line	אינו יכול לסיים שורה
-@msg	Cannot make PathItem {_1} a guide: it is a clipping path	לא ניתן להפוך את PathItem {_1} לקו מנחה: הוא נתיב חיתוך
+@msg	Cannot make PathItem {_1} a guide: it is a clipping path	לא ניתן להפוך את PathItem {_1} לקו עזר: הוא נתיב חיתוך
 @msg	cannot move an object into itself	לא ניתן להזיז אובייקט לתוך עצמו
 @msg	Cannot move PathItem {_1}: it is hidden or locked	לא ניתן להעביר את PathItem {_1}: הוא מוסתר או נעול
 @msg	Cannot move {name} {_1}	לא ניתן להעביר את {name} {_1}
@@ -2546,7 +2546,7 @@ swatch	Brown	חום
 	Changes made since it was last saved will be lost.	שינויים שנעשו מאז השמירה האחרונה יאבדו.
 	Changes the reference app's preferences	משנה את העדפות יישום הייחוס
 	Changes the width of a stroke along its length.	משנה את רוחב קו המתאר לאורכו.
-@msg	Changing guides on a path inside a compound path is not available yet	שינוי קווים מנחים בנתיב שבתוך נתיב מורכב עדיין אינו זמין
+@msg	Changing guides on a path inside a compound path is not available yet	שינוי הגדרת קו עזר של נתיב בתוך נתיב מורכב עדיין אינו זמין
 	Changing the width or height in the Transform panel, the Properties panel or the Control bar changes the other in proportion.	שינוי הרוחב או הגובה בחלונית שינוי צורה, בחלונית מאפיינים או בסרגל הבקרה משנה את הממד השני באופן יחסי.
 	Changing these settings changes how raster effects look when exported, flattened or expanded.	שינוי הגדרות אלו משנה את המראה של אפקטי רסטר בעת ייצוא, שיטוח או הרחבה.
 	Channel	ערוץ
@@ -5411,7 +5411,7 @@ swatch	Indigo	אינדיגו
 @msg	its objects are nested too deeply	האובייקטים שלו מקוננים לעומק רב מדי
 @msg	its page has text, and its layers have no text objects to put it in	בעמוד שלו יש טקסט, ובשכבות שלו אין אובייקטי טקסט להכניסו אליהם
 @msg	its path has no length	לנתיב שלו אין אורך
-@msg	its path has too many anchors for a bevel	לנתיב שלו יש יותר מדי נקודות עיגון עבור שיפוע
+@msg	its path has too many anchors for a bevel	בנתיב שלו יש יותר מדי נקודות עוגן ליצירת שיפוע קצה
 @msg	its path is too detailed for a bevel	הנתיב שלו מפורט מדי עבור שיפוע
 @msg	its plates are too large: more than {MAX_SAMPLES} pixels together	לוחות ההדפסה שלו גדולים מדי: יחד יותר מ-{MAX_SAMPLES} פיקסלים
 @msg	its plates are too large: {_1} plates of {w} × {h} pixels	לוחות ההדפסה שלו גדולים מדי: {_1} לוחות בגודל {w} × {h} פיקסלים
@@ -5515,7 +5515,7 @@ digits	Kannada	קנאדה
 	Kite	דלתון
 	Knife	סכין
 	Knockout Group	קבוצת חירור (Knockout Group)
-@msg	knockout groups with too many overlapping translucent elements are written as PDF knockout groups: their translucent elements knock out what they cover fully	קבוצות Knockout עם יותר מדי רכיבים שקופים למחצה חופפים נכתבות כקבוצות Knockout של PDF: הרכיבים השקופים למחצה שלהן מסתירים לגמרי את מה שהם מכסים
+@msg	knockout groups with too many overlapping translucent elements are written as PDF knockout groups: their translucent elements knock out what they cover fully	קבוצות חירור עם יותר מדי רכיבים שקופים למחצה החופפים זה לזה נכתבות כקבוצות חירור של PDF: הרכיבים השקופים למחצה שלהן מסתירים לחלוטין את מה שנמצא מתחתיהם באזור שהם מכסים
 @msg	knockout must be "on", "off", "neutral" or a bool, not {v}	knockout חייב להיות "on", "off", "neutral" או ערך בוליאני, לא {v}
 	Konkani	קונקאני
 	Korean Composition Settings	הגדרות עימוד לקוריאנית
@@ -6692,7 +6692,7 @@ liquify-kind	meshes	רשתות
 @msg	no saved theme called {name} (see colorTheme.list)	אין ערכת צבעים שמורה בשם {name} (ראו colorTheme.list)
 	No saved themes	אין ערכות נושא שמורות
 @msg	no saved themes	אין ערכות נושא שמורות
-@msg	no saved tracing presets to export	אין הגדרות מעקב קבועות מראש שמורות לייצוא
+@msg	no saved tracing presets to export	אין הגדרות קבועות מראש לעקיבת תמונה שנשמרו לייצוא
 @msg	no saved views	אין תצוגות שמורות
 	No saved views (View → New View…)	אין תצוגות שמורות (תצוגה ← תצוגה חדשה…)
 @msg	No saved views (View → New View…)	אין תצוגות שמורות (תצוגה ← תצוגה חדשה…)
@@ -6864,7 +6864,7 @@ liquify-kind	meshes	רשתות
 @msg	not a preferences file: {e}	אינו קובץ העדפות: {e}
 @msg	not a print presets file (format `{_1}`)	אינו קובץ הגדרות קבועות מראש להדפסה (תבנית `{_1}`)
 @msg	not a print presets file: {e}	אינו קובץ הגדרות קבועות מראש להדפסה: {e}
-@msg	not a proof setup file: {e}	אינו קובץ הגדרת הגהה: {e}
+@msg	not a proof setup file: {e}	אינו קובץ הגדרת הדמיית הדפסה: {e}
 @msg	not a PSD file	אינו קובץ PSD
 @msg	not a RegExp object	אינו אובייקט RegExp
 @msg	not a regular expression	אינו ביטוי רגולרי
@@ -6877,11 +6877,11 @@ liquify-kind	meshes	רשתות
 @msg	not a swatch library (.vcswatches or .gpl)	אינה ספריית דוגמיות צבע (.vcswatches או .gpl)
 @msg	not a swatch library (format `{_1}`)	אינה ספריית דוגמיות צבע (תבנית `{_1}`)
 @msg	not a swatch library: {e}	אינה ספריית דוגמיות צבע: {e}
-@msg	not a tracing presets file: {why}	אינו קובץ הגדרות מעקב קבועות מראש: {why}
+@msg	not a tracing presets file: {why}	אינו קובץ הגדרות קבועות מראש לעקיבת תמונה: {why}
 @msg	not a valid plug-in module: {0}	אינו מודול תוסף תקין: {0}
 @msg	not a valid SVGZ file: {e}	אינו קובץ SVGZ תקין: {e}
 @msg	not a VectorCraft file: {0}	אינו קובץ VectorCraft: {0}
-@msg	not a VectorCraft proof setup file	אינו קובץ הגדרת הגהה של VectorCraft
+@msg	not a VectorCraft proof setup file	אינו קובץ הגדרת הדמיית הדפסה של VectorCraft
 @msg	not a VectorCraft shortcut set (missing `overrides`)	אינה ערכת קיצורי דרך של VectorCraft (חסר `overrides`)
 @msg	not a WebAssembly binary (missing \\0asm header)	אינו קובץ בינארי של WebAssembly (חסרה כותרת \\0asm)
 @msg	not a Word document: its compound file has no WordDocument stream	אינו מסמך Word: לקובץ המורכב שלו אין זרם WordDocument
@@ -7142,7 +7142,7 @@ digits	Odia	אודיה
 @msg	only an object of the Global Edit other than the one it started from can be left out	ניתן להשמיט רק אובייקט בעריכה הגלובלית שאינו האובייקט שממנו היא התחילה
 @msg	only groups, layers, type and images have a Contents (Characters) row	רק לקבוצות, שכבות, טקסט ותמונות יש שורת 'תוכן (תווים)'
 @msg	only http, https and mailto URLs open in the browser, not “{url}”	רק כתובות http, https ו-mailto נפתחות בדפדפן, לא “{url}”
-@msg	Only Image Trace can make a tracing	רק עקיבת תמונה יכולה ליצור עקיבה
+@msg	Only Image Trace can make a tracing	רק הפקודה 'עקיבת תמונה' יכולה ליצור אובייקט עקיבת תמונה
 @msg	only interior mesh lines can be deleted	ניתן למחוק רק קווי רשת פנימיים
 @msg	Only linear dimensions are horizontal or vertical	רק מידות ליניאריות הן אופקיות או אנכיות
 @msg	only paths and compound paths can be aligned to the pixel grid	ניתן ליישר לרשת הפיקסלים רק נתיבים ונתיבים מורכבים
@@ -7518,7 +7518,7 @@ imageTrace	Outline	קו מתאר
 @id	pathfinder.add	pathfinder.add
 	Pathfinders:	מיזוגי צורות:
 @msg	PathPoint.selected = PathPointSelection.NOSELECTION is not available yet on PathItem {_1}: the group or compound path that holds it is selected	PathPoint.selected = PathPointSelection.NOSELECTION אינו זמין עדיין ב-PathItem {_1}: הקבוצה או הנתיב המורכב שמכילים אותו נבחרו
-@msg	PathPoint.selected = {s} is not available yet: only anchor points can be selected	PathPoint.selected = {s} אינו זמין עדיין: ניתן לבחור רק נקודות עיגון
+@msg	PathPoint.selected = {s} is not available yet: only anchor points can be selected	PathPoint.selected = {s} אינו זמין עדיין: ניתן לבחור רק נקודות עוגן
 @msg	PathPoints.add takes a path to at most {MAX_POINTS} points	PathPoints.add מגדיל נתיב עד {MAX_POINTS} נקודות לכל היותר
 @msg	paths contain invalid coordinates	הנתיבים מכילים קואורדינטות לא תקינות
 @msg	paths entry {i} needs path and ids (object ids no other entry has)	רשומת paths מס' {i} דורשת path ו-ids (מזהי אובייקטים שאין לאף רשומה אחרת)
@@ -8499,7 +8499,7 @@ liquify-kind	repeats	חזרות
 @msg	Revolve cap must be a boolean	סיבוב סביב ציר: cap חייב להיות ערך בוליאני
 @msg	Revolve edge must be left or right	סיבוב סביב ציר: edge חייב להיות left או right
 @msg	Revolve maps graphics onto its side: map them onto the front	סיבוב סביב ציר ממפה גרפיקה על הדופן שלו: מפה אותה על החזית
-@msg	Revolve on a group renders opaque members in Normal blending only; showing the shaded faces instead	סיבוב סביב ציר על קבוצה מציג חברים אטומים במיזוג רגיל בלבד; במקום זאת מוצגות הפאות המוצללות
+@msg	Revolve on a group renders opaque members in Normal blending only; showing the shaded faces instead	פעולת סיבוב סביב ציר על קבוצה מציגה רק אובייקטים אטומים במצב מיזוג רגיל; במקום זאת מוצגות הפאות המוצללות
 @msg	Revolve paint is too complex for this surface; reduce Segments or simplify the gradient	הצביעה של סיבוב סביב ציר מורכבת מדי עבור משטח זה; הפחת מקטעים או פשט את מעבר הצבע
 @msg	Revolve profile contains invalid coordinates	פרופיל הסיבוב סביב ציר מכיל קואורדינטות לא תקינות
 @msg	Revolve profile is too complex	פרופיל הסיבוב סביב ציר מורכב מדי
@@ -8609,7 +8609,7 @@ swatch	Rose	ורד
 	Ruby	רובי (Ruby)
 	Ruby…	רובי (Ruby)…
 	Rule:	כלל:
-@msg	ruler guides can't be isolated	לא ניתן לבודד קווים מנחים של הסרגל
+@msg	ruler guides can't be isolated	לא ניתן לבודד קווי עזר של הסרגל
 	Ruler Origin	ראשית סרגלים
 @msg	rulerPAR must be from 0.1 to 10	rulerPAR חייב להיות בין 0.1 ל-10
 	Run	הפעלה
@@ -8726,7 +8726,7 @@ swatch	Sand	חול
 	Saved names can only be edited in the document this dialog was opened for.	ניתן לערוך שמות שמורים רק במסמך שעבורו נפתחה תיבת דו-שיח זו.
 @msg	saved panel layout is invalid; reset the workspace first	פריסת החלוניות השמורה אינה תקינה; יש לאפס תחילה את סביבת העבודה
 	Saved Proof Setups	הגדרות הדמיית הדפסה שמורות
-@msg	saved proof setups need the preferences folder, which this run doesn't have	הגדרות הגהה שמורות דורשות את תיקיית ההעדפות, שאינה זמינה בהפעלה זו
+@msg	saved proof setups need the preferences folder, which this run doesn't have	הגדרות הדמיית הדפסה שמורות דורשות את תיקיית ההעדפות, שאינה זמינה בהפעלה זו
 	Saved recovery data for {title}	נשמרו נתוני שחזור עבור {title}
 @msg	Saved recovery data for {title}	נשמרו נתוני שחזור עבור {title}
 	Saved Selection 1	בחירה שמורה 1
@@ -10373,7 +10373,7 @@ file-filter	Templates	תבניות
 @msg	the file's variable library was partly read (entries skipped: {_1}): the Variables panel lists the rest	ספריית המשתנים של הקובץ נקראה חלקית (רשומות שדולגו: {_1}): חלונית המשתנים מציגה את השאר
 @msg	the file's variables and data sets weren't read (variables: {variables}, data sets: {data_sets}): the Variables panel doesn't list them	המשתנים וערכות הנתונים של הקובץ לא נקראו (משתנים: {variables}, ערכות נתונים: {data_sets}): חלונית המשתנים אינה מציגה אותם
 @msg	the file's version {v} is newer than this version of VectorCraft reads ({TRACE_PRESET_VERSION})	גרסת הקובץ {v} חדשה יותר ממה שגרסה זו של VectorCraft קוראת ({TRACE_PRESET_VERSION})
-@msg	the file's {added} new presets would make more than {TRACE_PRESET_MAX_COUNT} saved tracing presets: delete some first	{added} ההגדרות הקבועות מראש החדשות בקובץ ייצרו יותר מ-{TRACE_PRESET_MAX_COUNT} הגדרות מעקב קבועות מראש שמורות: יש למחוק תחילה חלק מהן
+@msg	the file's {added} new presets would make more than {TRACE_PRESET_MAX_COUNT} saved tracing presets: delete some first	הוספת {added} ההגדרות הקבועות מראש שבקובץ תגרום לחריגה מהמגבלה של {TRACE_PRESET_MAX_COUNT} הגדרות שמורות לעקיבת תמונה: יש למחוק תחילה חלק מהן
 @msg	the files come to more than 1 GB: add fewer at a time	הקבצים מסתכמים ביותר מ-1 ג"ב: יש להוסיף פחות קבצים בכל פעם
 @msg	the Find text is empty	טקסט החיפוש ריק
 @msg	the first argument of DataView must be an ArrayBuffer	הארגומנט הראשון של DataView חייב להיות ArrayBuffer
@@ -10431,7 +10431,7 @@ file-filter	Templates	תבניות
 @msg	the image is on a layer with an opacity mask, which would hide the results	התמונה נמצאת בשכבה עם מסכת אטימות, שהייתה מסתירה את התוצאות
 @msg	the image is on a layer with effects of its own, which would apply to the results	התמונה נמצאת בשכבה עם אפקטים משלה, שהיו חלים על התוצאות
 @msg	the image is on a layer with fills or strokes of its own, which would apply to the results	התמונה נמצאת בשכבה עם מילויים או קווי מתאר משלה, שהיו חלים על התוצאות
-@msg	The image is the source art of a tracing	התמונה היא גרפיקת המקור של עקיבה
+@msg	The image is the source art of a tracing	התמונה היא גרפיקת המקור של אובייקט עקיבת תמונה
 @msg	the image is too large to change	התמונה גדולה מכדי לשנות אותה
 @msg	the image is too large to draw	התמונה גדולה מכדי לצייר אותה
 @msg	The image is {_1} × {_2} pixels, more than {LARGE_TRACE_SIDE} on a side: it is traced, but more slowly. A lower-fidelity preset or a smaller copy of the image traces faster.	התמונה היא בגודל {_1} × {_2} פיקסלים, יותר מ-{LARGE_TRACE_SIDE} לצד: מתבצעת עקיבה, אך לאט יותר. ערכה בדיוק נמוך יותר או עותק קטן יותר של התמונה יבצעו עקיבה מהר יותר.
@@ -10628,7 +10628,7 @@ file-filter	Templates	תבניות
 @msg	the path has no open subpath	לנתיב אין תת-נתיב פתוח
 @msg	the path has no point to continue from	לנתיב אין נקודה להמשיך ממנה
 @msg	the path has no segments to measure	לנתיב אין מקטעים למדידה
-@msg	the path has no {key} to overprint	לנתיב אין {key} להדפסת-יתר
+@msg	the path has no {key} to overprint	לנתיב אין {key} להדפסת-על
 @msg	the path is empty	הנתיב ריק
 @msg	the path is hidden or locked, or cannot be selected here	הנתיב מוסתר או נעול, או שלא ניתן לבחור אותו כאן
 @msg	the path is locked or hidden	הנתיב נעול או מוסתר
@@ -10916,8 +10916,8 @@ file-filter	Templates	תבניות
 @msg	the top object must be a path	האובייקט העליון חייב להיות נתיב
 @msg	the top object must be a path, compound path or text object to use as a clipping mask	האובייקט העליון חייב להיות נתיב, נתיב מורכב או אובייקט טקסט כדי לשמש כמסכת חיתוך
 @msg	the trace was cancelled	העקיבה בוטלה
-@msg	the tracing has no recorded options	לעקיבה אין אפשרויות מתועדות
-@msg	the tracing's options are damaged	האפשרויות של העקיבה פגומות
+@msg	the tracing has no recorded options	לאובייקט עקיבת התמונה אין אפשרויות מתועדות
+@msg	the tracing's options are damaged	האפשרויות של אובייקט עקיבת התמונה פגומות
 @msg	the trailer has no size	לסיומת הקובץ (Trailer) אין גודל
 @msg	the Transform dialog is closed	תיבת הדו-שיח 'שינוי צורה' סגורה
 @msg	the Transform dialog was replaced	תיבת הדו-שיח 'שינוי צורה' הוחלפה
@@ -11316,7 +11316,7 @@ file-filter	Tracing presets	הגדרות קבועות מראש לעקיבה
 @msg	TracingOptions requires fills or strokes	TracingOptions דורש מילויים או קווי מתאר
 @msg	TracingOptions.loadFromPreset: no built-in or saved preset has that name	TracingOptions.loadFromPreset: אין ערכה מובנית או שמורה בשם זה
 @msg	TracingOptions.palette must be a string	TracingOptions.palette חייב להיות מחרוזת
-@msg	TracingOptions.tracingMode has no value for this tracing's mode	ל-TracingOptions.tracingMode אין ערך עבור המצב של עקיבה זו
+@msg	TracingOptions.tracingMode has no value for this tracing's mode	ל-TracingOptions.tracingMode אין ערך עבור מצב העקיבה של אובייקט זה
 @msg	TracingOptions.tracingMode must be a TracingModeType value	TracingOptions.tracingMode חייב להיות ערך TracingModeType
 @msg	TracingOptions.{method} needs a preset name, as a string	TracingOptions.{method} דורש שם ערכה, כמחרוזת
 @msg	TracingOptions.{method}: a preset name cannot hold / \\ : or control characters	TracingOptions.{method}: שם ערכה אינו יכול להכיל / \\ : או תווי בקרה
@@ -11449,7 +11449,7 @@ liquify-kind	type	טקסט
 	Type on a Path	טקסט על נתיב
 @msg	type on a path in a thread cannot be centered on its top or bottom: {frames}	לא ניתן למרכז טקסט על נתיב בתוך שרשור בחלקו העליון או התחתון: {frames}
 @msg	type on a path in a thread cannot use Dynamic Text: {frames}	טקסט על נתיב בתוך שרשור אינו יכול להשתמש בטקסט דינמי: {frames}
-@msg	type on a path keeps at least two anchors on its path, within the canvas (object {id})	טקסט על נתיב שומר לפחות שתי נקודות עיגון על הנתיב שלו, בתוך הקנבס (אובייקט {id})
+@msg	type on a path keeps at least two anchors on its path, within the canvas (object {id})	טקסט על נתיב שומר לפחות שתי נקודות עוגן על הנתיב שלו, בתוך הקנבס (אובייקט {id})
 	Type on a Path Options	אפשרויות טקסט על נתיב
 	Type on a Path Options…	אפשרויות טקסט על נתיב…
 	Type on a Path Tool	כלי הטקסט על נתיב
@@ -11643,7 +11643,7 @@ variable-kind	Unknown	לא ידוע
 @msg	unknown preset `{name}` (see webExport.presets.list)	ערכה מוגדרת מראש לא ידועה `{name}` (ראו webExport.presets.list)
 @msg	unknown preset `{name}`: not a built-in or saved preset (see imageTrace.presets)	הגדרה קבועה מראש לא מוכרת `{name}`: אינה הגדרה מובנית או שמורה (ראו imageTrace.presets)
 @msg	unknown profile {id} (see stroke.widthProfile.list)	פרופיל לא מוכר {id} (ראו stroke.widthProfile.list)
-@msg	unknown proof target `{target}`	יעד הגהה לא ידוע `{target}`
+@msg	unknown proof target `{target}`	יעד הדמיית הדפסה לא ידוע `{target}`
 @msg	unknown proof target `{t}`	יעד הגהה לא מוכר `{t}`
 @msg	unknown quotes key `{k}` (double, single)	מפתח quotes לא מוכר `{k}` (double, single)
 @msg	unknown reduction `{reduction}` (selective, perceptual, adaptive, web, gray, blackWhite, uniform or document)	הפחתת צבעים לא מוכרת `{reduction}` (selective, perceptual, adaptive, web, gray, blackWhite, uniform או document)
@@ -12557,7 +12557,7 @@ variable-list-two	{0}, {1}	{0} ו{1}
 @plural	{shown} of {n} result. Keep typing to narrow them.|{shown} of {n} results. Keep typing to narrow them.	{shown} מתוך {n} תוצאה. ניתן להמשיך להקליד לצמצום הרשימה.|{shown} מתוך {n} תוצאות. ניתן להמשיך להקליד לצמצום הרשימה.|{shown} מתוך {n} תוצאות. ניתן להמשיך להקליד לצמצום הרשימה.
 	{size} — {file}	{size} — {file}
 	{size}, within {target}	{size}, בטווח {target}
-@msg	{source} is not a gradient	{source} אינו מעבר צבעים
+@msg	{source} is not a gradient	{source} אינו מעבר צבע
 @msg	{status} ({e})	{status} ({e})
 @msg	{std} files are CMYK, and the file would have colours in {_1}	קובצי {std} הם CMYK, והקובץ היה מכיל צבעים ב-{_1}
 @msg	{std} files embed their fonts, and the file would have one that isn't	קובצי {std} מטמיעים את הגופנים שלהם, ובקובץ היה גופן שאינו מוטמע
@@ -12569,7 +12569,7 @@ variable-list-two	{0}, {1}	{0} ו{1}
 @msg	{tool} isn't in a toolbar group of several tools	{tool} אינו בקבוצת סרגל כלים של מספר כלים
 	{tool} Options	אפשרויות {tool}
 	{tool} Tool Options	אפשרויות כלי {tool}
-@msg	{TRACE_PRESET_MAX_COUNT} tracing presets are saved, the most there can be: delete one first	שמורות {TRACE_PRESET_MAX_COUNT} הגדרות קבועות מראש של עקיבה, המספר המרבי האפשרי: יש למחוק אחת קודם
+@msg	{TRACE_PRESET_MAX_COUNT} tracing presets are saved, the most there can be: delete one first	כבר שמורות {TRACE_PRESET_MAX_COUNT} הגדרות קבועות מראש לעקיבת תמונה, המספר המרבי האפשרי: יש למחוק אחת תחילה
 	{type}; {uses}	{type}; {uses}
 @msg	{ty} brushes need selected art (or params.{k})	מברשות {ty} דורשות גרפיקה נבחרת (או params.{k})
 @msg	{var_key} must be 0 or more	{var_key} חייב להיות 0 ומעלה

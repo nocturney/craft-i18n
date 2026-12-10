@@ -534,6 +534,15 @@ draft list cannot name an override of a shared string. One more row from that fi
 catalog does. The app's 56 `@msgplural` rows are not carried over, since the catalog format has no
 `@msgplural` context, and neither is one `@msg` row whose unclosed `{` can never match.
 
+## VectorCraft: Hebrew technical message terminology review (2026-12-10)
+
+32 existing `@msg` translations introduced by @dotCooCoo in
+[craft-i18n#720](https://github.com/storytold/craft-i18n/pull/720) were refined by
+@nocturney with ChatGPT assistance, from the official English source
+(`vectorcraft@9b3fc0948ddee49e1bc4bc2394e3fb838d48f133`) and established Hebrew catalog terms.
+Original clean-room credit, source/context keys, placeholders and draft entries are retained.
+No new coverage is claimed. Independent native-speaker and live RTL review are pending.
+
 ## VectorCraft: remaining Hebrew rows (2026-12-10)
 
 2,388 rows of `locales/he/vectorcraft.tsv` (666 interface rows and 1,722 `@msg` rows) are strings the
