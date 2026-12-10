@@ -546,4 +546,4 @@ their `common.tsv`, and a draft list cannot name an override of a shared string.
 
 ## WordCraft: file, table and agent interface (2026-12-10)
 
-9 Hebrew rows were independently drafted from the English source in WordCraft at `af3f30239d56195a8c79d56dfd026d53e088e2d4` with ChatGPT assistance, using existing Hebrew catalog terminology. No other product localization was consulted or copied. No native-speaker review is claimed. 9 rows are listed as drafts; the remaining 0 are shared keys in another locale and cannot be listed as app drafts.
+ChatGPT independently drafted these 9 Hebrew rows from the English source in WordCraft at `af3f30239d56195a8c79d56dfd026d53e088e2d4`, using existing Hebrew catalog terminology; @nocturney is the submitting contributor. No separate human translator is recorded for these additions. No other product localization was consulted or copied. No native-speaker review is claimed. 9 rows are listed as drafts; the remaining 0 are shared keys in another locale and cannot be listed as app drafts.
