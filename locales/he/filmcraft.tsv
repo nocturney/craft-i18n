@@ -3216,3 +3216,7 @@
 	Enable spatial adaptive quantization	הפעלת כימות מרחבי מסתגל
 	Lookahead	ניתוח פריימים מראש
 	Enable lookahead frame analysis	הפעלת ניתוח פריימים מראש
+
+# FilmCraft effect selection recovery notices (2026-12-10)
+	Eyedropper: the clip's effects changed; arm it again	טפטפת: האפקטים של הקליפ השתנו; יש להפעיל אותה מחדש
+	The clip's effects changed while the LUT was chosen; the LUT was not set.	האפקטים של הקליפ השתנו במהלך בחירת ה-LUT; ה-LUT לא הוחל.
