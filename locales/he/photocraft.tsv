@@ -105,7 +105,6 @@
 	Adaptive Wide Angle	זווית רחבה אדפטיבית
 	Adaptive Wide Angle isn't open	זווית רחבה אדפטיבית אינה פתוחה
 	Adaptive Wide Angle…	זווית רחבה אדפטיבית…
-	Add	הוסף
 	Add a layer style	הוסף סגנון שכבה
 	Add a mask  (from the selection; {key} inverts)	הוסף מסכה  (מהבחירה; {key} הופך)
 	Add a mask  (from the selection; ⌥ inverts)	הוסף מסכה  (מהבחירה; ⌥ הופך)
@@ -572,7 +571,6 @@ fontWeight	Bold	מודגש
 	Centre the gradient (offset 0, 0)	מרכז את מעבר הצבעים (היסט 0, 0)
 	Chalk & Charcoal	גיר ופחם
 	Chalk Area	אזור גיר
-	Change	שנה
 	Change All	שנה הכול
 	Change Find	שנה חיפוש
 	Change Panel Group	שנה קבוצת פאנלים
@@ -582,7 +580,7 @@ fontWeight	Bold	מודגש
 	Changes have not been saved.	השינויים לא נשמרו.
 	Changes Saved	השינויים נשמרו
 	Changes undone.	השינויים בוטלו.
-	Change…	שנה…
+	Change…	שינוי…
 	Channel	ערוץ
 	Channel Color	צבע ערוץ
 	Channel Mixer	מערבל ערוצים
@@ -692,13 +690,12 @@ fontWeight	Bold	מודגש
 	Clone source {n} ({key}-click with Clone Stamp to set)	מקור שכפול {n} ‏({key}-לחיצה עם חותמת השכפול כדי להגדיר)
 	Clone Stamp	חותמת שכפול
 	Clone Stamp Tool	כלי חותמת שכפול
-	Close	סגור
 	Close All	סגור הכול
 	Close Others	סגור את האחרים
 	Close Panel	סגור פאנל
 	Close Style Options	סגור אפשרויות סגנון
 	Close Tab Group	סגור קבוצת כרטיסיות
-	Close Window	סגור חלון
+	Close Window	סגירת חלון
 	Clouds	עננים
 	Clumped	מגובש
 	Cmd	Cmd
@@ -874,7 +871,6 @@ cameraRaw	Color Grading	דירוג צבע
 	Cooling80	קירור 80
 	Cooling82	קירור 82
 	Copper	נחושת
-	Copy	העתק
 	Copy Color as HTML	העתק צבע כ-HTML
 	Copy Color's Hex Code	העתק את קוד ה-Hex של הצבע
 	Copy Complete Stroke	העתק קו מתאר מלא
@@ -924,7 +920,6 @@ cameraRaw	Color Grading	דירוג צבע
 	Crack Depth	עומק סדקים
 	Crack Spacing	ריווח סדקים
 	Craquelure	סדקים (Craquelure)
-	Create	צור
 	Create a new count group	צור קבוצת ספירה חדשה
 	Create a new custom frame	צור מסגרת מותאמת אישית חדשה
 	Create a new document or open an existing file.	צור מסמך חדש או פתח קובץ קיים.
@@ -977,7 +972,7 @@ cameraRaw	Color Grading	דירוג צבע
 	Create Warped Text	צור טקסט מעוות
 	Create warped text	צור טקסט מעוות
 	Create Work Path	צור נתיב עבודה
-	Create…	צור…
+	Create…	יצירה…
 	Credit	קרדיט
 	Crisp	קריספי
 	Crop and Straighten Photos	חיתוך ויישור תמונות
@@ -1027,7 +1022,6 @@ cameraRaw	Color Grading	דירוג צבע
 	Custom Shape Tool	כלי צורה מותאמת אישית
 	Custom Shapes	צורות מותאמות אישית
 	Custom…	מותאם אישית…
-	Cut	גזור
 	Cutout	גזירה (Cutout)
 	Cw	עם כיוון השעון
 	Cyan	ציאן
@@ -1112,7 +1106,6 @@ cameraData	Date Taken	תאריך צילום
 	Defringe…	הסרת שוליים…
 	Degrees	מעלות
 	Dehaze	הסרת אובך (Dehaze)
-	Delete	מחק
 	Delete All Empty Layers	מחק את כל השכבות הריקות
 	Delete Anchor Point Tool	כלי מחיקת נקודת עוגן
 	Delete and Fill Selection	מחק ומלא בחירה
@@ -1348,7 +1341,6 @@ cameraData	Date Taken	תאריך צילום
 @id	edit.transform.scale	קנה מידה
 	Edits	עריכות
 	Edits that change the whole document, such as a layer's blend mode, opacity or visibility, redraw all of it.	עריכות שמשנות את כל המסמך, כגון מצב המיזוג, האטימות או מצב התצוגה של שכבה, מציירות אותו מחדש במלואו.
-	Edit…	ערוך…
 	Effect	אפקט
 	Effect cache mb	מטמון אפקטים (MB)
 	Efficiency	יעילות
@@ -2697,7 +2689,6 @@ layerLabel	No Color	בלי צבע
 	Opacity must be between 0% and 100%.	האטימות חייבת להיות בין 0% ל-100%.
 	Opacity Threshold	סף אטימות
 	Opacity:	אטימות:
-	Open	פתח
 	Open a document to define variables.	פתח מסמך כדי להגדיר משתנים.
 	Open a document to select a color range.	פתח מסמך כדי לבחור טווח צבעים.
 	Open a document to select a colour range.	פתח מסמך כדי לבחור טווח צבעים.
@@ -2711,7 +2702,7 @@ layerLabel	No Color	בלי צבע
 	Open Document…	פתח מסמך…
 	Open Download Page	פתח עמוד הורדה
 	Open EXR Parts…	פתח חלקי EXR…
-	Open File	פתח קובץ
+	Open File	פתיחת קובץ
 	Open Folder	פתח תיקייה
 	Open Image	פתח תמונה
 	Open paths use centered strokes	נתיבים פתוחים משתמשים בקווי מתאר ממורכזים
@@ -2806,7 +2797,6 @@ cameraRaw	Orange	כתום
 	Paragraph Styles Panel	פאנל סגנונות פסקה
 	Parallel	מקביל
 	Pass Through	מעבר דרך (Pass Through)
-	Paste	הדבק
 	Paste Complete Stroke	הדבק קו מתאר מלא
 	Paste Fill	הדבק מילוי
 	Paste in Place	הדבק במקום
@@ -3188,7 +3178,6 @@ fontWeight	Regular	רגיל
 	Remember this choice for future images	זכור בחירה זו לתמונות עתידיות
 	Remember to turn off the printer's own colour management in Print Settings…	זכור לכבות את ניהול הצבע של המדפסת עצמה בהגדרות הדפסה…
 	Remember workspace changes	זכור שינויי סביבת עבודה
-	Remove	הסר
 	Remove after each stroke	בצע הסרה לאחר כל משיכת מברשת
 	Remove All	הסר הכול
 	Remove All Pins	הסר את כל הסיכות
@@ -3206,7 +3195,6 @@ fontWeight	Regular	רגיל
 	Remove Warp Split	הסר פיצול עיוות
 	Remove White Matte	הסר השפעת רקע לבן משולי השכבה
 	Remove {name} from Recent	הסר את {name} מהרשימה האחרונה
-	Rename	שנה שם
 	Rename Brush	שנה שם מברשת
 	Rename Brush…	שנה שם מברשת…
 	Rename Channel…	שנה שם ערוץ…
@@ -3218,7 +3206,6 @@ fontWeight	Regular	רגיל
 	Rename Path…	שנה שם נתיב…
 	Rename Tool Preset	שנה שם ערכת כלי
 	Rename Tool Preset…	שנה שם ערכת כלי…
-	Rename…	שנה שם…
 	Render	עיבוד (Render)
 	Render Video	עיבוד וידאו
 	Render Video…	עיבוד וידאו…
@@ -3376,12 +3363,10 @@ cameraRaw	Roughness	גסות
 	Saturate	הגבר רוויה
 	Saturation	רוויה
 	Saturation Jitter	ריצוד רוויה
-	Save	שמור
 	Save a Copy	שמור עותק
 	Save a Copy…	שמור עותק…
 	Save a list of these shortcuts as a web page	שמור רשימה של קיצורים אלה כעמוד אינטרנט
 	Save Actions…	שמור פעולות…
-	Save As	שמור בשם
 	Save as PDF	שמור כ-PDF
 	Save As Preset	שמור כערכה קבועה מראש
 	Save As…	שמור בשם…
@@ -4365,10 +4350,8 @@ cameraRaw	Yellow	צהוב
 	Zoom	תקריב
 navigator	Zoom	תקריב
 	Zoom clicked point to center	תקרב את הנקודה שנלחצה למרכז
-	Zoom In	הגדל תצוגה
 	Zoom in	הגדל תצוגה
 	Zoom In (hold, drag to scrub)	הגדל תצוגה (החזק, גרור לכיוון)
-	Zoom Out	הקטן תצוגה
 	Zoom out	הקטן תצוגה
 	Zoom Out (hold)	הקטן תצוגה (החזק)
 	Zoom resizes windows	תקריב משנה גודל חלונות
