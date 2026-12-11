@@ -1249,7 +1249,7 @@ swatch	[Registration]	[רישום (Registration)]
 @msg	a layer cannot go into itself	שכבה אינה יכולה להיכנס לתוך עצמה
 @msg	a layer couldn't be read	לא ניתן היה לקרוא שכבה
 @msg	a layer goes above or below another layer, not a document	שכבה ממוקמת מעל שכבה אחרת או מתחתיה, לא מעל מסמך או מתחתיו
-@msg	a layer of the .pcraft document doesn't cover its canvas	שכבה במסמך ה-.pcraft אינה מכסה את הקנבס שלו
+@msg	a layer of the .pcraft document doesn't cover its canvas	שכבה במסמך ה-.pcraft אינה מכסה את משטח העבודה שלו
 @msg	a layer of the PSD file is too large to read	שכבה בקובץ ה-PSD גדולה מכדי להיקרא
 @msg	a layer's form box isn't an array	תיבת הטופס של שכבה אינה מערך
 @msg	a layer's form can't be read	לא ניתן לקרוא את הטופס של שכבה
@@ -2519,7 +2519,7 @@ swatch	Brown	חום
 	Center on Top	מרכוז בראש
 	Center-Justified Tab	טאב ממורכז
 	Centerline	קו מרכז
-@msg	centerPoint is outside the canvas	centerPoint נמצא מחוץ לקנבס
+@msg	centerPoint is outside the canvas	centerPoint נמצא מחוץ למשטח העבודה
 	Central European	מרכז אירופאית
 	Chalk & Charcoal	גיר ופחם
 	Chalk & Charcoal…	גיר ופחם…
@@ -4221,7 +4221,7 @@ arrowhead	Feather	נוצה
 	File Format:	תבנית קובץ:
 	File Formats	תבניות קובץ
 	File Info	פרטי קובץ
-	File Info can only change the document it was opened for.	פרטי קובץ יכול לשנות רק את המסמך שעבורו נפתח.
+	File Info can only change the document it was opened for.	ניתן לשנות את פרטי הקובץ רק במסמך שעבורו נפתחה תיבת הדו-שיח.
 	File Info Dialog	תיבת דו-שיח של פרטי קובץ
 	File Name and Date	שם קובץ ותאריך
 @msg	file name too long to zip: {_1}	שם הקובץ ארוך מדי לדחיסת ZIP: {_1}
@@ -4885,7 +4885,7 @@ digits	Gurmukhi	גורמוקהי
 	Heal	ריפוי
 	Health Check	בדיקת תקינות
 	Health Fill	מילוי חיים
-	Heavy Blur	טשטוש כבד
+	Heavy Blur	טשטוש חזק
 	Heavy Ink	דיו כבד
 @msg	HEIC and HEIF images can't be opened in this build	לא ניתן לפתוח תמונות HEIC ו-HEIF בגרסת build זו
 	Height/Width	גובה/רוחב
@@ -5311,7 +5311,7 @@ swatch	Indigo	אינדיגו
 @msg	invalid object id {value}: expected a non-negative integer	מזהה אובייקט לא תקין {value}: נדרש מספר שלם אי-שלילי
 @msg	invalid object id {v}: expected a non-negative integer	מזהה אובייקט לא תקין {v}: נדרש מספר שלם אי-שלילי
 @msg	Invalid panel layout; restored the default dock	פריסת חלוניות לא תקינה; שוחזר העיגון שבברירת המחדל
-	Invalid panel layout; restored the default dock	פריסת הפאנלים אינה חוקית; אזור העגינה שוחזר לברירת המחדל
+	Invalid panel layout; restored the default dock	פריסת חלוניות לא תקינה; שוחזר העיגון שבברירת המחדל
 @msg	invalid parameter name {k}	שם פרמטר לא תקין {k}
 @msg	invalid parameters for `{cmd}`: {msg}	פרמטרים לא תקינים עבור `{cmd}`: {msg}
 @msg	invalid pattern tile choice	בחירת אריח דוגמת מילוי לא תקינה
@@ -5913,7 +5913,7 @@ digits	Malayalam	מליאלאם
 @msg	Map Art maps symbols onto Extrude & Bevel (Classic) and Revolve (Classic)	מיפוי גרפיקה ממפה סמלים על משיכה ושיפוע קצה (קלאסי) ועל סיבוב סביב ציר (קלאסי)
 	Map Art surface	משטח מיפוי גרפיקה
 	Map Art…	מיפוי גרפיקה…
-	Map Graphic	גרפיקת מיפוי
+	Map Graphic	מיפוי גרפיקה
 	Map Markers	סמני מפה
 	Mapped graphic	גרפיקה ממופה
 	Mapped graphics	גרפיקות ממופות
@@ -7669,7 +7669,7 @@ swatch	Pink	ורוד
 	Place Symbol Instance	מיקום מופע סמל
 	Place the pages with the placement again	מיקום שוב את העמודים עם המיקום
 	Place:	מקום:
-@msg	placed art lies outside the canvas	הגרפיקה הממוקמת נמצאת מחוץ לקנבס
+@msg	placed art lies outside the canvas	הגרפיקה הממוקמת נמצאת מחוץ למשטח העבודה
 	Placed Document	מסמך ממוקם
 	Placed Documents	מסמכים ממוקמים
 liquify-kind	placed documents	מסמכים ממוקמים
@@ -8004,8 +8004,8 @@ swatch	Radial White, Black	מעגלי לבן, שחור
 @msg	Ran {name}	{name} הופעל
 	Random	אקראי
 	Randomize Colors	ערבב צבעים באקראי
-	Randomize Fill Colors	צבעי מילוי אקראיים
-	Randomize Fill Colors…	צבעי מילוי אקראיים…
+	Randomize Fill Colors	הקצאה אקראית של צבעי מילוי
+	Randomize Fill Colors…	הקצאה אקראית של צבעי מילוי…
 	Randomize Opacity	אטימות אקראית
 	Randomize Opacity…	אטימות אקראית…
 	Randomly change color order	שינוי סדר צבעים באקראי
@@ -9017,7 +9017,7 @@ liquify-tool	Scallop	סלסול
 	Select art of {row}	בחירת הגרפיקה של {row}
 	Select art to make a scatter, art or pattern brush.	יש לבחור גרפיקה כדי ליצור מברשת פיזור, אומנות או דוגמת מילוי.
 @msg	select artwork (or a colour group) to recolor	יש לבחור גרפיקה (או קבוצת צבעים) לצביעה מחדש
-	Select Artwork on Canvas	בחירת גרפיקה בקנבס
+	Select Artwork on Canvas	בחירת גרפיקה במשטח העבודה
 @msg	select artwork to add its colours	יש לבחור גרפיקה כדי להוסיף את הצבעים שלה
 	Select artwork to apply effects	יש לבחור גרפיקה להחלת אפקטים
 @msg	select artwork to make a group of its colours	יש לבחור גרפיקה כדי ליצור קבוצה מהצבעים שלה
@@ -9206,7 +9206,7 @@ liquify-tool	Scallop	סלסול
 	Set New Art Appearance	הגדרת מראה לגרפיקה חדשה
 	Set Options	אפשרויות ערכה
 	Set Options…	אפשרויות ערכה…
-	Set Panel View	הגדרת תצוגת פאנל
+	Set Panel View	הגדרת תצוגת חלונית
 	Set Preference	הגדרת העדפה
 	Set Saved State	הגדרת מצב שמור
 	Set Selection	הגדרה בחירה
@@ -9337,7 +9337,7 @@ antiAlias	Sharp	חד
 	Show Harmony	הצגת הרמוניה
 	Show Hex Field	הצגת שדה Hex
 	Show Hidden Characters	הצגת תווים מוסתרים
-	Show Hidden Panels at Edge	הצגת פאנלים מוסתרים בקצה
+	Show Hidden Panels at Edge	הצגת חלוניות מוסתרות בקצה
 	Show Images in Outline Mode	הצגת תמונות במצב קווי מתאר
 	Show Import Options	הצגת אפשרויות ייבוא
 	Show in Browser	הצגה בדפדפן
@@ -9777,8 +9777,8 @@ effect	Soft	רך
 	Stencil Bridges…	גשרי שבלונה…
 	Step	צעד
 @msg	step	צעד
-	Step and Repeat	צעד וחזרה
-	Step and Repeat…	צעד וחזרה…
+	Step and Repeat	שכפול במרווחים קבועים
+	Step and Repeat…	שכפול במרווחים קבועים…
 	Step Backward	צעד אחורה
 	Step by Step	צעד אחר צעד
 	Step Forward	צעד קדימה
@@ -10106,8 +10106,8 @@ file-filter	Templates	תבניות
 @msg	that object is not in the overlap	אובייקט זה אינו בחפיפה
 @msg	that plug-in isn't disabled (see plugin.safeMode)	תוסף זה אינו מושבת (ראו plugin.safeMode)
 @msg	the .pcraft document has no full-size image or preview, and its layers can't be combined: {reason}	למסמך ה-.pcraft אין תמונה בגודל מלא או תצוגה מקדימה, ולא ניתן לשלב את השכבות שלו: {reason}
-@msg	the .pcraft document's canvas of {w} × {h} pixels is empty	הקנבס של מסמך ה-.pcraft, בגודל {w} × {h} פיקסלים, ריק
-@msg	the .pcraft document's full-size image is {_1} × {_2} pixels, not {w} × {h} as its canvas	התמונה בגודל מלא של מסמך ה-.pcraft היא בגודל {_1} × {_2} פיקסלים, ולא {w} × {h} כמו הקנבס שלו
+@msg	the .pcraft document's canvas of {w} × {h} pixels is empty	משטח העבודה של מסמך ה-.pcraft, בגודל {w} × {h} פיקסלים, ריק
+@msg	the .pcraft document's full-size image is {_1} × {_2} pixels, not {w} × {h} as its canvas	התמונה בגודל מלא של מסמך ה-.pcraft היא בגודל {_1} × {_2} פיקסלים, ולא {w} × {h} פיקסלים כמו משטח העבודה שלו
 @msg	the .pcraft document's preview isn't a PNG image	התצוגה המקדימה של מסמך ה-.pcraft אינה תמונת PNG
 @msg	the .pcraft document's {what} isn't a PNG image	ה-{what} של מסמך ה-.pcraft אינו תמונת PNG
 @msg	the 3D dialog is gone	תיבת הדו-שיח של 3D כבר אינה קיימת
@@ -10209,7 +10209,7 @@ file-filter	Templates	תבניות
 	The color of the tile edge and the dashed swatch bounds shown while you edit a pattern.	צבע קצה האריח וגבולות הדוגמית המקווקווים המוצגים בזמן עריכת דוגמת מילוי.
 	The color of user and object slice outlines and their number boxes; auto slices use a dimmer shade of it.	הצבע של קווי המתאר של גזירי משתמש ואובייקט ושל תיבות המספרים שלהם; גזירים אוטומטיים משתמשים בגוון חלש יותר שלו.
 @msg	the Color Picker is not open	בורר הצבעים אינו פתוח
-@msg	the combined layers don't fit the canvas	השכבות המשולבות אינן נכנסות בקנבס
+@msg	the combined layers don't fit the canvas	השכבות המשולבות אינן נכנסות במשטח העבודה
 @msg	the command gave no name	הפקודה לא סיפקה שם
 @msg	the command made no object	הפקודה לא יצרה אובייקט
 @msg	the composite fonts in the placed art and document cannot stand together	הגופנים המורכבים בגרפיקה הממוקמת ובמסמך אינם יכולים לדור יחד
@@ -10924,7 +10924,7 @@ file-filter	Templates	תבניות
 @msg	the Transform Each dialog is closed	תיבת הדו-שיח 'שינוי צורה לכל אחד' סגורה
 @msg	the transformation has a value too large for a number	בשינוי הצורה יש ערך גדול מדי עבור מספר
 @msg	the transformation is singular and would flatten the object	שינוי הצורה סינגולרי והיה משטיח את האובייקט
-@msg	the transformation would take the object past the canvas	שינוי הצורה היה מוציא את האובייקט אל מחוץ לקנבס
+@msg	the transformation would take the object past the canvas	שינוי הצורה היה מוציא את האובייקט אל מחוץ למשטח העבודה
 @msg	the two frames are already in one story: the link would make a loop or reorder it	שתי המסגרות כבר נמצאות ברצף טקסט אחד: הקישור היה יוצר לולאה או משנה את סדרו
 @msg	the two paths have the same outline	לשני הנתיבים יש אותו קו מתאר
 @msg	the type holds more than {MAX_TEXT_TOTAL} bytes of text	הטקסט מכיל יותר מ-{MAX_TEXT_TOTAL} בתים
@@ -11449,7 +11449,7 @@ liquify-kind	type	טקסט
 	Type on a Path	טקסט על נתיב
 @msg	type on a path in a thread cannot be centered on its top or bottom: {frames}	לא ניתן למרכז טקסט על נתיב בתוך שרשור בחלקו העליון או התחתון: {frames}
 @msg	type on a path in a thread cannot use Dynamic Text: {frames}	טקסט על נתיב בתוך שרשור אינו יכול להשתמש בטקסט דינמי: {frames}
-@msg	type on a path keeps at least two anchors on its path, within the canvas (object {id})	טקסט על נתיב שומר לפחות שתי נקודות עוגן על הנתיב שלו, בתוך הקנבס (אובייקט {id})
+@msg	type on a path keeps at least two anchors on its path, within the canvas (object {id})	טקסט על נתיב שומר לפחות שתי נקודות עוגן על הנתיב שלו, בתוך משטח העבודה (אובייקט {id})
 	Type on a Path Options	אפשרויות טקסט על נתיב
 	Type on a Path Options…	אפשרויות טקסט על נתיב…
 	Type on a Path Tool	כלי הטקסט על נתיב
@@ -12591,7 +12591,7 @@ variable-list-two	{0}, {1}	{0} ו{1}
 @msg	{what} is not a function	{what} אינה פונקציה
 @msg	{what} is not available yet	{what} אינו זמין עדיין
 @msg	{what} is not iterable	{what} אינו ניתן לאיטרציה
-@msg	{what} is outside the canvas	{what} נמצא מחוץ לקנבס
+@msg	{what} is outside the canvas	{what} נמצא מחוץ למשטח העבודה
 @msg	{what} is too long	{what} ארוך מדי
 @msg	{what} must be 0 or from {MIN_PAPER} to {MAX_PAPER}	{what} חייב להיות 0 או מ-{MIN_PAPER} עד {MAX_PAPER}
 @msg	{what} must be a color object	{what} חייב להיות אובייקט צבע

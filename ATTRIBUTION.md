@@ -562,3 +562,14 @@ catalog terminology (VectorCraft source `8a87aaac39870eb7779b4199013e817dc8d8e9e
 The original clean-room contribution and credit are retained. This is a wording correction,
 not new coverage; all source/context keys and existing draft entries are unchanged.
 Independent native-speaker and live RTL review are pending.
+
+## VectorCraft: Hebrew workspace and command wording follow-up (2026-12-11)
+
+11 more interface labels and nine existing `@msg` translations introduced by @dotCooCoo
+in [craft-i18n#720](https://github.com/storytold/craft-i18n/pull/720) were refined by
+@nocturney with ChatGPT assistance from the English source (`vectorcraft@aa0db8d1508863b689b34109219fbcb9cca8a385`)
+and established Hebrew catalog terminology. One of the nine messages was already edited above;
+this follow-up therefore adds 19 distinct wording corrections, for 74 in total in #723.
+Physical packaging panels were distinguished from UI panels. All original credit, source keys,
+placeholders and draft entries are retained. No new coverage or native-speaker review is claimed;
+independent native-speaker and live RTL validation are pending.
