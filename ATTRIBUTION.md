@@ -551,3 +551,7 @@ their `common.tsv`, and a draft list cannot name an override of a shared string.
 ## FilmCraft: Hebrew effect selection recovery notices (2026-12-10)
 
 Two additional original Hebrew rows by @nocturney (ChatGPT-assisted), from FilmCraft at `a8cd4562540f1298bc172e3b51acac5076600852`: `crates/ui-egui/src/panels/eyedropper.rs` and `crates/ui-egui/src/panels/effect_controls/values.rs`. The app source establishes the meaning; no other locale wording was used. Existing rows retained. Both are listed as Drafts; native-speaker and installed RTL review pending.
+
+## FilmCraft: Hebrew stabilization controls and status (2026-12-11)
+
+Three original Hebrew rows by @nocturney with ChatGPT assistance, independently drafted from the English in FilmCraft at `649f2768dcfa3dfd41bbff4d8b8321d9b7393ab0`: `crates/ui-egui/src/panels/effect_controls.rs` and `crates/ui-egui/src/app/frame.rs`. Existing Hebrew rows and credits retained. All three are listed as Drafts; independent native-speaker and installed RTL review remain pending.

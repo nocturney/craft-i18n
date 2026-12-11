@@ -3220,3 +3220,8 @@
 # FilmCraft effect selection recovery notices (2026-12-10)
 	Eyedropper: the clip's effects changed; arm it again	טפטפת: האפקטים של הקליפ השתנו; יש להפעיל אותה מחדש
 	The clip's effects changed while the LUT was chosen; the LUT was not set.	האפקטים של הקליפ השתנו במהלך בחירת ה-LUT; ה-LUT לא הוחל.
+
+# FilmCraft stabilization controls and status (2026-12-11)
+	Stabilize	ייצוב
+	Stabilizing	ייצוב
+	Needs analysis	נדרש ניתוח
