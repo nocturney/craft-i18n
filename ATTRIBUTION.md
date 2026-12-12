@@ -567,3 +567,11 @@ existing row is unchanged; the rows by Hagai Baram (@hrb9) and the other contrib
 their wording. AI assistance is not stated for these rows, and no native-speaker review of them is recorded.
 2,372 of them are listed in `drafts/he/vectorcraft.tsv`; the other 16 are strings that other locales hold in
 their `common.tsv`, and a draft list cannot name an override of a shared string.
+
+## Hebrew DeckCraft — 517-source parity batch (2026-12-12)
+
+- Scope: 517 active DeckCraft source entries identified through craft-i18n PR #742 and checked against the current DeckCraft source tree.
+- Source revision: DeckCraft main at 720c81d.
+- Method: Hebrew wording drafted independently from the English source strings and relevant DeckCraft code context; no Polish translation wording was copied.
+- Status: AI-assisted draft by ChatGPT (OpenAI). All 517 entries are also listed in drafts/he/deckcraft.tsv; native-speaker review and in-app RTL review remain pending.
+- Scope boundary: translation catalog and draft tracking only; no runtime locale offer, UI code, version pin, or release setting changed.
