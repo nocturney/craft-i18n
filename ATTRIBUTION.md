@@ -555,4 +555,4 @@ speaker, and are listed in `drafts/hi/common.tsv`.
 
 ## FilmCraft: Hebrew system information dialog (2026-12-12)
 
-Nine original Hebrew translations from the official English source in [FilmCraft #6005](https://github.com/storytold/filmcraft/pull/6005), checked at `filmcraft@f7a4084618d760aafe7b594de3e9016644325199`, drafted with ChatGPT assistance from English meaning without consulting another product localization (clean room). Independent native-speaker and rendered RTL review pending; all nine keys are listed in `drafts/he/filmcraft.tsv`.
+Nine original Hebrew translations from the official English source in [FilmCraft #6005](https://github.com/storytold/filmcraft/pull/6005), checked at `filmcraft@f7a4084618d760aafe7b594de3e9016644325199`, AI-authored by ChatGPT for the contributing account nocturney, from the English meaning without consulting another product localization (clean room); no human translation authorship is claimed. Independent native-speaker and rendered RTL review pending; all nine keys are listed in `drafts/he/filmcraft.tsv`.
