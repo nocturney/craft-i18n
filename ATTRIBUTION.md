@@ -570,8 +570,9 @@ their `common.tsv`, and a draft list cannot name an override of a shared string.
 
 ## Hebrew DeckCraft — 517-source parity batch (2026-12-12)
 
-- Scope: 517 active DeckCraft source entries identified through craft-i18n PR #742 and checked against the current DeckCraft source tree.
+- Scope: 517 active DeckCraft source keys identified through craft-i18n PR #742 and checked against the current DeckCraft source tree.
 - Source revision: DeckCraft main at 720c81d.
+- Placement: 514 DeckCraft-specific rows in `locales/he/deckcraft.tsv` and `drafts/he/deckcraft.tsv`; three shared rows (`Checkerboard`, `To`, `User`) in `locales/he/common.tsv` and `drafts/he/common.tsv`.
 - Method: Hebrew wording drafted independently from the English source strings and relevant DeckCraft code context; no Polish translation wording was copied.
-- Status: AI-assisted draft by ChatGPT (OpenAI). All 517 entries are also listed in drafts/he/deckcraft.tsv; native-speaker review and in-app RTL review remain pending.
+- Status: AI-assisted drafts by ChatGPT (OpenAI); native-speaker review and in-app RTL review remain pending.
 - Scope boundary: translation catalog and draft tracking only; no runtime locale offer, UI code, version pin, or release setting changed.
