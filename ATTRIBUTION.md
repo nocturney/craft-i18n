@@ -451,3 +451,14 @@ Written by Lucas Batista (@batistalucasv) with AI assistance from the plain mean
 ## Hebrew WordCraft active interface additions
 
 45 additional WordCraft rows identified by comparing the English keys in craft-i18n#668 with the existing Hebrew catalogs and open contributions, verified against `wordcraft@300672c538703d08436e67bc871eee78f5612e86`. Written by @nocturney with ChatGPT (OpenAI) AI assistance from the plain meaning of the English and the existing Craft Hebrew terminology; no third-party product localisation was consulted. Native-speaker review is pending. The rows are listed in `drafts/he/wordcraft.tsv`. Existing catalog rows and contributor credits are unchanged.
+
+## Hebrew WordCraft paragraph dialog (2026-12-15)
+
+Twelve previously uncovered English labels and the range validation message in
+WordCraft’s paragraph dialog, from the pinned craft-libs SDK
+`823197fcff9ec689f6e09abca9d6976f64f06f84`,
+`crates/text/src/ui/character/paragraph_dialog.rs`. Original Hebrew wording
+was authored by ChatGPT (OpenAI), for the contributing account nocturney,
+from English source meaning and code context (clean room). No other
+product’s translation assets were used. The entries remain drafts pending
+independent native-speaker review and rendered RTL verification.

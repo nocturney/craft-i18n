@@ -2639,3 +2639,15 @@ preview	Title	כותרת
 	Word template	תבנית Word
 	set your name in File › Options	יש להגדיר את שמך תחת קובץ › אפשרויות
 	{status} (not compared: {items})	{status} (לא נכלל בהשוואה: {items})
+	1.5 lines	שורה וחצי
+	After text	אחרי הטקסט
+	At	ערך
+	Before text	לפני הטקסט
+	By	במידה של
+	Hanging	כניסה תלויה
+	Justify low	יישור לשני הצדדים בהרחבה מזערית
+	Multiple	מרובה
+	Sample Text	טקסט לדוגמה
+	Spacing after	ריווח אחרי
+	Spacing before	ריווח לפני
+	{field} must be from {min} to {max}	הערך בשדה {field} חייב להיות בין {min} ל-{max}
