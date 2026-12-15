@@ -389,3 +389,7 @@ review have not been recorded.
 ### Follow-up: Hebrew document-context messages (2026-12-15)
 
 Two additional draft translations by @nocturney, with ChatGPT assistance, independently from the English source in storytold/pdfcraft@100bfd1d02f1db7c76885950894ff7a2de8c6a29 (crates/ui-egui/src/editing.rs:802 and commands.rs:435). All 27 contributions in this PR are listed as Drafts; no independent native-speaker or rendered RTL review is recorded. Original attribution retained.
+
+### Follow-up: Hebrew Copy availability (2026-12-15)
+
+Two additional draft translations by @nocturney, with ChatGPT assistance, written independently from the English source at storytold/pdfcraft@627ce5cfcebe826fdcb628c0d38d7c857300e29d (crates/ui-egui/src/commands.rs:443,445). The messages distinguish a form-preparation restriction from a missing selection. All 29 contributions in this PR remain Drafts; independent human and rendered RTL review have not been recorded.
