@@ -385,3 +385,7 @@ catalogs, with the same AI-assisted origin and no native-speaker review.
 Written independently from English source meanings; keys checked against the
 shared catalog. Independent native-speaker review and live right-to-left GUI
 review have not been recorded.
+
+### Follow-up: Hebrew document-context messages (2026-12-15)
+
+Two additional draft translations by @nocturney, with ChatGPT assistance, independently from the English source in storytold/pdfcraft@100bfd1d02f1db7c76885950894ff7a2de8c6a29 (crates/ui-egui/src/editing.rs:802 and commands.rs:435). All 27 contributions in this PR are listed as Drafts; no independent native-speaker or rendered RTL review is recorded. Original attribution retained.
