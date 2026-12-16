@@ -935,3 +935,31 @@
 @id	common.close	סגירה
 @plural	{n} font source couldn't be loaded|{n} font sources couldn't be loaded	לא ניתן היה לטעון {n} מקור גופנים|לא ניתן היה לטעון {n} מקורות גופנים|לא ניתן היה לטעון {n} מקורות גופנים
 @plural	{n} style installed|{n} styles installed	{n} סגנון מותקן|{n} סגנונות מותקנים|{n} סגנונות מותקנים
+	Duplicates	כפילויות
+	Fonts that are in your library's folders more than once: the same font in several files, for example in two project folders. Tick the copies you want to delete. Fonts installed on this computer are not listed.	גופנים שמופיעים יותר מפעם אחת בתיקיות הספרייה: אותו גופן בכמה קבצים, למשל בשתי תיקיות פרויקט. יש לסמן את העותקים המיועדים למחיקה. גופנים המותקנים במחשב זה אינם מופיעים ברשימה.
+@plural	{n} font|{n} fonts	{n} גופן|{n} גופנים|{n} גופנים
+@plural	{n} extra copy|{n} extra copies	{n} עותק נוסף|{n} עותקים נוספים|{n} עותקים נוספים
+	{fonts} with {copies}	{fonts} עם {copies}
+	Tick All but the Oldest Copy	סימון כל העותקים מלבד הישן ביותר
+	Untick All	ביטול כל הסימונים
+@plural	Delete {n} Ticked File…|Delete {n} Ticked Files…	מחיקת {n} קובץ מסומן…|מחיקת {n} קבצים מסומנים…|מחיקת {n} קבצים מסומנים…
+	No font is in your library's folders more than once.	אין גופנים המופיעים יותר מפעם אחת בתיקיות הספרייה.
+	Show {file} in its folder	הצגת {file} בתיקייה שלו
+	changed {date}	שונה בתאריך {date}
+	The ticked files hold the last copy of {fonts}. Untick one copy of each to keep it.	הקבצים המסומנים מכילים את העותק האחרון של {fonts}. יש לבטל את הסימון של עותק אחד מכל גופן כדי לשמור עליו.
+	Nothing was deleted: the ticked files hold the last copy of {fonts}.	לא נמחק דבר: הקבצים המסומנים מכילים את העותק האחרון של {fonts}.
+	Nothing was deleted: these files are not fonts in your library's folders: {files}	לא נמחק דבר: הקבצים הבאים אינם קובצי גופנים בתיקיות הספרייה: {files}
+	Nothing was deleted: the last deletion is still under way.	לא נמחק דבר: פעולת המחיקה הקודמת עדיין מתבצעת.
+	Nothing was deleted: active fonts in these files can't be deactivated now. {reason}	לא נמחק דבר: לא ניתן להשבית כעת את הגופנים הפעילים בקבצים אלה. {reason}
+@plural	Deleted {n} file.|Deleted {n} files.	נמחק {n} קובץ.|נמחקו {n} קבצים.|נמחקו {n} קבצים.
+	{file} wasn't deleted: {error}	הקובץ {file} לא נמחק: {error}
+	Delete Fonts	מחיקת גופנים
+@plural	Delete {n} duplicate font file?|Delete {n} duplicate font files?	למחוק {n} קובץ גופן כפול?|למחוק {n} קובצי גופנים כפולים?|למחוק {n} קובצי גופנים כפולים?
+@plural	From your folders: {n} file|From your folders: {n} files	מתיקיות הספרייה: {n} קובץ|מתיקיות הספרייה: {n} קבצים|מתיקיות הספרייה: {n} קבצים
+	These files are deleted from your disk permanently. They don't go to the Trash, and this can't be undone.	קבצים אלה יימחקו מהדיסק לצמיתות. הם לא יועברו לאשפה, ולא ניתן לבטל פעולה זו.
+	These files are deleted from your disk permanently. They don't go to the Recycle Bin, and this can't be undone.	קבצים אלה יימחקו מהדיסק לצמיתות. הם לא יועברו לסל המיחזור, ולא ניתן לבטל פעולה זו.
+@plural	{n} file will be deleted permanently. Are you sure?|{n} files will be deleted permanently. Are you sure?	{n} קובץ יימחק לצמיתות. להמשיך?|{n} קבצים יימחקו לצמיתות. להמשיך?|{n} קבצים יימחקו לצמיתות. להמשיך?
+@plural	Yes, Delete {n} File|Yes, Delete {n} Files	כן, למחוק {n} קובץ|כן, למחוק {n} קבצים|כן, למחוק {n} קבצים
+	Duplicate Files…	קבצים כפולים…
+	Untick All Copies	ביטול הסימון של כל העותקים
+	Delete Ticked Copies…	מחיקת עותקים מסומנים…

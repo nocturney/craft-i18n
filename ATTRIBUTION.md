@@ -664,3 +664,12 @@ are listed as Drafts; word-id rows are outside the Drafts converter.
 Eight typography wording refinements to the original 874-row catalog by @nocturney with ChatGPT
 (AI-assisted), from the official English source and context in apps/fontcraft/src/words.rs.
 Existing translator credit is retained; independent native-speaker and rendered RTL review pending.
+
+## Hebrew FontCraft duplicate-file settings
+
+28 original Hebrew rows for duplicate-file settings, commands, permanent-deletion
+confirmation and safety/refusal messages, by @nocturney with ChatGPT (AI-assisted),
+written from the plain meaning of official English source at
+fontcraft@618dd409e3ad743ac2d20855c4e73dfd03d13993 (words.rs and library/commands.rs).
+No other product localisation was consulted or copied. 28 eligible rows are
+listed as Drafts; independent native-speaker review and rendered RTL validation pending.

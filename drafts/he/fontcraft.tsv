@@ -833,3 +833,31 @@
 @plural	{n} symbol, maths or emoji font hidden|{n} symbol, maths and emoji fonts hidden
 @plural	{n} font source couldn't be loaded|{n} font sources couldn't be loaded
 @plural	{n} style installed|{n} styles installed
+	Duplicates
+	Fonts that are in your library's folders more than once: the same font in several files, for example in two project folders. Tick the copies you want to delete. Fonts installed on this computer are not listed.
+@plural	{n} font|{n} fonts
+@plural	{n} extra copy|{n} extra copies
+	{fonts} with {copies}
+	Tick All but the Oldest Copy
+	Untick All
+@plural	Delete {n} Ticked File…|Delete {n} Ticked Files…
+	No font is in your library's folders more than once.
+	Show {file} in its folder
+	changed {date}
+	The ticked files hold the last copy of {fonts}. Untick one copy of each to keep it.
+	Nothing was deleted: the ticked files hold the last copy of {fonts}.
+	Nothing was deleted: these files are not fonts in your library's folders: {files}
+	Nothing was deleted: the last deletion is still under way.
+	Nothing was deleted: active fonts in these files can't be deactivated now. {reason}
+@plural	Deleted {n} file.|Deleted {n} files.
+	{file} wasn't deleted: {error}
+	Delete Fonts
+@plural	Delete {n} duplicate font file?|Delete {n} duplicate font files?
+@plural	From your folders: {n} file|From your folders: {n} files
+	These files are deleted from your disk permanently. They don't go to the Trash, and this can't be undone.
+	These files are deleted from your disk permanently. They don't go to the Recycle Bin, and this can't be undone.
+@plural	{n} file will be deleted permanently. Are you sure?|{n} files will be deleted permanently. Are you sure?
+@plural	Yes, Delete {n} File|Yes, Delete {n} Files
+	Duplicate Files…
+	Untick All Copies
+	Delete Ticked Copies…
