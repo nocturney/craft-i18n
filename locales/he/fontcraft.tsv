@@ -86,7 +86,7 @@
 	Blackletter	גופן גותי
 	Block	בלוק
 	Blocked: the system ships a font with this name, so this one can't be activated.	חסום: המערכת מספקת גופן בשם זה, ולכן לא ניתן להפעיל גופן זה.
-	Body text with dates and numbers, where lining figures would stand out.	טקסט גוף עם תאריכים ומספרים, שבהם ספרות מיושרות עלולות לבלוט מדי.
+	Body text with dates and numbers, where lining figures would stand out.	גוף הטקסט עם תאריכים ומספרים, שבו ספרות בגובה אותיות רישיות עלולות לבלוט מדי.
 	Borders, dividers and decoration in display and invitation work.	גבולות, מפרידים וקישוטים בעיצובי ראווה והזמנות.
 	Bottom bar	סרגל תחתון
 	Browse Free Fonts	עיון בגופנים חינמיים
@@ -98,9 +98,9 @@
 	Can't be used: the file is damaged.	לא ניתן לשימוש: הקובץ פגום.
 	Can't show {file} in its folder: the file is gone.	לא ניתן להציג את {file} בתיקייה שלו: הקובץ אינו קיים עוד.
 	Capital spacing	ריווח אותיות רישיות
-	Capitals & case	אותיות גדולות ורישיות
-	Capitals to petite capitals	אותיות גדולות לרישיות זעירות
-	Capitals to small capitals	אותיות גדולות לרישיות קטנות
+	Capitals & case	רישיות וצורות אותיות
+	Capitals to petite capitals	המרת רישיות לרישיות זעירות
+	Capitals to small capitals	המרת רישיות לרישיות קטנות
 	Case-sensitive forms	צורות תלויות רישיות
 	Centre	מרכז
 	Centred East Asian punctuation	פיסוק מרוכז לכתבי מזרח אסיה
@@ -270,8 +270,8 @@
 	Forget Missing Fonts	הסרת מעקב אחר גופנים חסרים
 	Format	פורמט
 	Formulas and scientific text.	נוסחאות וטקסט מדעי.
-	Foundry	בית יציקה
-	Foundry: {name}	בית יציקה: {name}
+	Foundry	יצרן גופנים
+	Foundry: {name}	יצרן הגופן: {name}
 	Fractions	שברים
 	Full-width forms	צורות ברוחב מלא
 	Gathers every alternate shape the font has for a character, so a layout app can offer them one by one.	מרכז כל צורה חלופית שיש לגופן עבור תו, כדי שיישום עימוד יוכל להציע אותן אחת אחת.
@@ -300,7 +300,7 @@
 	Handwritten	כתב יד
 	Hangul	הנגול
 	Hanja to Hangul	האנג'ה להנגול
-	Has italics	כולל הטיה (Italic)
+	Has italics	כולל סגנון נטוי
 	Headings, labels and acronyms set all in capitals.	כותרות, תוויות וראשי תיבות שכולם באותיות רישיות.
 	Headlines and display lines set large in capitals.	כותרות ושורות ראווה גדולות באותיות רישיות.
 	Heavy	כבד
@@ -391,7 +391,7 @@
 	Ligatures & contextual	ליגטורות והקשר
 	Light	דק (Light)
 	Line-end alternates	חלופות לסוף שורה
-	Lining figures	ספרות מיושרות לגובה
+	Lining figures	ספרות בגובה אותיות רישיות
 	Logos, headlines and display lines with a playful, even look.	לוגואים, כותרות ושורות ראווה במראה אחיד וקליל.
 	Look	מראה
 	Looking for font caches…	איתור מטמוני גופנים…

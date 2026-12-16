@@ -831,3 +831,5 @@
 @plural	{n} style couldn't be activated|{n} styles couldn't be activated
 @plural	{n} style|{n} styles
 @plural	{n} symbol, maths or emoji font hidden|{n} symbol, maths and emoji fonts hidden
+@plural	{n} font source couldn't be loaded|{n} font sources couldn't be loaded
+@plural	{n} style installed|{n} styles installed
